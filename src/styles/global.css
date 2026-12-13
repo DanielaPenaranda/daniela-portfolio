@@ -559,7 +559,9 @@ html:has(.subbar){scroll-padding-top:150px}
 }
 
 /* About · Certifications and training (13 dic, lab): school logos as the visual anchor, the course name as the heading. Logos are decorative (alt=""): the school is written in text. ~22 KB of PNG for all seven, lazy loaded. */
-.cert-grid{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:24px}
+.cert-grid{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+@media (max-width:960px){.cert-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.cert-grid{grid-template-columns:1fr}}
 .cert-grid .cert{padding:32px}
 .cert-grid .cert h3{font-size:1.125rem}
 .cert-grid .cert p{font-size:1rem;color:var(--muted-strong)}
