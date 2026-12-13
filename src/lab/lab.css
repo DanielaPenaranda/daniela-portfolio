@@ -27,3 +27,8 @@
 
 /* F · role above the title as plain text, not a chip: fewer pills next to Menu and Let's talk, clearer hierarchy (13 dic) */
 [data-v=f] .c .hero .eyebrow{background:none;border:0;border-radius:0;padding:0;font-size:1.125rem;font-weight:600;letter-spacing:0;color:var(--ink)!important}
+
+/* F · smile vs skill tags (13 dic): a touch lighter, and on mobile it sits lower, under the tags instead of behind them */
+[data-v=f] .c .hero::before{opacity:.6}
+@media (max-width:900px){[data-v=f] .c .hero::before{bottom:-45%}}
+[data-v=f] .c .hero ~ section{position:relative}
