@@ -13,6 +13,7 @@ const pairs: [string, string][] = [
   ['/work/ai-voice-agent/', '/es/proyectos/ai-voice-agent/'],
   ['/work/accessibility/', '/es/proyectos/accessibility/'],
   ['/work/real-time-tracking/', '/es/proyectos/real-time-tracking/'],
+  ['/work/publisher-dashboard/', '/es/proyectos/publisher-dashboard/'],
 ];
 const toEs = new Map(pairs);
 const toEn = new Map(pairs.map(([en, es]) => [es, en]));
@@ -38,7 +39,7 @@ export const ui = {
     contact: 'Contact', emailApp: ', opens your email app', copy: 'Copy email', write: 'Write to me', emailLabel: 'Email', copied: 'Copied', copiedMsg: 'Email address copied',
     availability: 'Open to new opportunities · Madrid, Barcelona or remote in Europe',
     footer: 'Designed by me, built with Claude Code. Free of trackers.', footerNav: 'Footer',
-    legal: 'Legal', privacy: 'Privacy', a11y: 'Accessibility & Ecodesign', top: 'Back to top',
+    legal: 'Legal', privacy: 'Privacy', a11y: 'Accessibility and ecodesign', top: 'Back to top',
     readCase: 'Read the case', myRole: 'My role.', in: ', in ',
     languageName: { ES: 'Spanish', FR: 'French', EN: 'English' } as Record<string, string>,
     translated: (l: string) => ` · translated from ${l}`,

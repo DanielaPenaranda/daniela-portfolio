@@ -1,0 +1,9 @@
+---
+import Page from '../../../layouts/Page.astro';
+import { withoutNotes } from '../../../lib/notes';
+import body from '../../../fragments/es/work-publisher-dashboard.html?raw';
+---
+<Page title="Panel para editores · Caso de estudio · Daniela Peñaranda" description="Cómo alineé a toda una startup sobre el problema real y rehíce la estructura del panel de Poool mientras pasaba de 10 a 80 clientes." type="article" current="work" sub={{ client: "Poool", name: "Panel para editores" }}>
+  <Fragment set:html={withoutNotes(body)} />
+</Page>
+<script src="../../../scripts/case-index.js"></script>

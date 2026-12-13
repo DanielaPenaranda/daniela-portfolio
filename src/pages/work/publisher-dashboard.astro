@@ -1,0 +1,9 @@
+---
+import Page from '../../layouts/Page.astro';
+import { withoutNotes } from '../../lib/notes';
+import body from '../../fragments/work-publisher-dashboard.html?raw';
+---
+<Page title={"Publisher dashboard · Case study · Daniela Peñaranda"} description={"How I aligned a whole startup on the real problem, then rebuilt the structure of Poool’s publisher dashboard as it grew from 10 to 80 clients."} type="article" current="work" sub={{ client: 'Poool', name: 'Publisher dashboard' }}>
+  <Fragment set:html={withoutNotes(body)} />
+</Page>
+<script src="../../scripts/case-index.js"></script>
