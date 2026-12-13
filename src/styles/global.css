@@ -504,3 +504,7 @@ html:has(.subbar){scroll-padding-top:150px}
 .copy-email .ce-ico,.copy-email .ce-ok{display:inline-flex}.copy-email .ce-ok,.copy-email.is-done .ce-ico{display:none}.copy-email.is-done .ce-ok{display:inline-flex}
 .copy-email.is-done{background:var(--ink)!important;border-color:var(--ink)!important;color:#fff!important}
 [hidden]{display:none!important}
+
+/* Supporting text at 16px (metadata, labels, captions, quote attributions): a darker grey than --muted so it stays readable at the minimum size. Navigation keeps --muted for its current/other states. */
+:root{--muted-strong:#3F434A}
+.label,.kicker,.eyebrow,.meta,.role,.gr-meta,.press-meta,.small,.when,.gloss,.cs-small,.pg-caption,.next-k,.st p,.stat span,.who small,.quote footer,.cs-quote footer,.cs-img>span,.ph-img>span,.pg-photo>span,dt,dd,th{color:var(--muted-strong)!important}
