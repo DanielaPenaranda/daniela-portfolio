@@ -60,7 +60,7 @@
 /* H5, small item titles inside grids, timeline and certifications */
 [data-v=f] .c .pg-item h3,[data-v=f] .c .cert-grid .cert h3,[data-v=f] .c .pg-time h3{font-size:var(--fs-lg);line-height:var(--lh-ui);letter-spacing:var(--ls-h4);font-weight:var(--fw-bold)}
 /* Figures */
-[data-v=f] .c .stat b,[data-v=f] .c .st b,[data-v=f] .c .cs-results b,[data-v=f] .c .cs-stats b,[data-v=f] .c .bp-stats dt{font-size:var(--fs-figure);line-height:var(--lh-display);letter-spacing:var(--ls-display);font-weight:var(--fw-bold);color:var(--navy)}
+[data-v=f] .c .stat b,[data-v=f] .c .st b,[data-v=f] .c .cs-results b,[data-v=f] .c .cs-stats b,[data-v=f] .c .bp-stats dt{font-size:var(--fs-figure);line-height:var(--lh-heading);letter-spacing:var(--ls-h2);font-weight:var(--fw-bold);color:var(--ink);white-space:normal;text-wrap:balance}
 /* Quotes from people */
 [data-v=f] .c .voices .qc blockquote,[data-v=f] .c .quote blockquote,[data-v=f] .c .cs-quote{font-size:var(--fs-lg);line-height:var(--lh-quote);font-weight:var(--fw-medium);letter-spacing:var(--ls-text);color:var(--ink);text-wrap:pretty}
 /* Eyebrows. Hero role in ink, every other kicker and label in muted */
