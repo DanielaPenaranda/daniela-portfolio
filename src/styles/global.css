@@ -2,7 +2,7 @@
    Ported from the design canvas (Direction C). Tokens: --bg, --ink, --muted, --line, --surf, --soft, --navy, --sage. */
 *{box-sizing:border-box}
 body{margin:0}
-.c{--bg:#FAFAF8;--ink:#0E1013;--muted:#5B5F67;--line:#E6E6E1;--surf:#FFFFFF;--soft:#F2F2EE;--navy:#0B1452;--lav:#E9EAFF;--lav2:#7C82F5;--sage:#E3EADB;
+.c{--bg:#FAFAF8;--ink:#0E1013;--muted:#5B5F67;--line:#E6E6E1;--surf:#FFFFFF;--soft:#F2F2EE;--navy:#0B1452;--lav:#E9EAFF;--lav2:#7C82F5;--sage:#E3EADB;--line-strong:#6B6E76;
 background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;-webkit-font-smoothing:antialiased}
 .c a{color:inherit}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -151,8 +151,8 @@ h1,h2,h3{text-wrap:balance}
 .c{--measure:680px}
 .hero h1,.hero .lead,.head h2,.head p{max-width:var(--measure)}
 .hero h1{text-wrap:pretty}
-.btn-s,.more,.go{border-color:#868991}
-.lift:hover,.lift:focus-within,.cell-row .li:hover{border-color:#868991}
+.btn-s,.more,.go{border-color:var(--line-strong)}
+.lift:hover,.lift:focus-within,.cell-row .li:hover{border-color:var(--line-strong)}
 .call{inset:64px 40px auto 40px}
 .check{inset:64px 40px 40px 40px}
 .foot a{display:inline-flex;align-items:center;min-height:44px;padding:0 4px}
@@ -276,8 +276,8 @@ main>.cs-img{margin-top:120px}
 .next-k{font-weight:600;color:var(--muted)}
 .next-t{font-size:1.75rem;font-weight:700;letter-spacing:-.8px;line-height:1.15}
 .next-d{font-size:1.125rem;line-height:1.6;color:var(--muted)}
-.next-go{margin-top:16px;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border:1px solid #868991;border-radius:999px;font-weight:600}
-.next-card:hover,.next-card:focus-visible{border-color:#868991}
+.next-go{margin-top:16px;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border:1px solid var(--line-strong);border-radius:999px;font-weight:600}
+.next-card:hover,.next-card:focus-visible{border-color:var(--line-strong)}
 .next-card:hover .next-go,.next-card:focus-visible .next-go{background:var(--ink);border-color:var(--ink);color:#fff}
 .cs-body{max-width:none}
 @media (max-width:960px){.pg-split,.pg-grid3,.pg-grid2,.cs-signals,.cs-facts,.cs-results,.cs-stats,.bp-stats,.gr-pair,.next-grid,.voices:not(section){grid-template-columns:1fr}
@@ -338,7 +338,7 @@ header.nav>.wrap{position:relative}
 .contact p,.contact .kicker{color:var(--muted)!important}
 .contact .btn-p{background:var(--ink)!important;color:#fff!important}
 .contact .btn-p:hover{background:var(--navy)!important}
-.contact .btn-li{background:var(--surf)!important;border:1px solid #868991!important;color:var(--ink)!important}
+.contact .btn-li{background:var(--surf)!important;border:1px solid var(--line-strong)!important;color:var(--ink)!important}
 .contact .btn-li:hover{background:var(--soft)!important;border-color:var(--ink)!important}
 .c a:focus-visible,.c button:focus-visible,.c summary:focus-visible,.c [tabindex]:focus-visible{outline:3px solid var(--ink)!important;outline-offset:2px!important;box-shadow:0 0 0 2px #fff!important}
 .foot nav{display:flex;flex-wrap:wrap;gap:8px 24px}
@@ -408,7 +408,7 @@ html:has(.subbar){scroll-padding-top:150px}
 .c .sub-client{font-weight:500;color:var(--ink);white-space:nowrap;flex:none}
 .press{position:relative}
 .press .btn-s::after{content:"";position:absolute;inset:0;border-radius:24px}
-.press:hover,.press:focus-within{background:var(--soft);border-color:#868991}
+.press:hover,.press:focus-within{background:var(--soft);border-color:var(--line-strong)}
 .press:hover .btn-s,.press:focus-within .btn-s{background:var(--ink);border-color:var(--ink);color:#fff}
 @media (prefers-reduced-motion:no-preference){.press{transition:transform .2s ease,background-color .2s ease}.press:hover,.press:focus-within{transform:translateY(-2px)}}
 .c .pg-split{align-items:start}
@@ -428,7 +428,7 @@ html:has(.subbar){scroll-padding-top:150px}
 @media (max-width:960px){.c .pg-time+.voices{margin-top:56px}}
 .c .gr-link{position:relative}
 .c .gr-link .btn-s::after{content:"";position:absolute;inset:0;border-radius:inherit}
-.c .gr-link:hover,.c .gr-link:focus-within{background:var(--soft);border-color:#868991}
+.c .gr-link:hover,.c .gr-link:focus-within{background:var(--soft);border-color:var(--line-strong)}
 .c .gr-link:hover .btn-s,.c .gr-link:focus-within .btn-s{background:var(--ink)!important;border-color:var(--ink)!important;color:#fff!important}
 @media (prefers-reduced-motion:no-preference){.c .gr-link{transition:transform .2s ease,background-color .2s ease}.c .gr-link:hover,.c .gr-link:focus-within{transform:translateY(-2px)}}
 @media (max-width:640px){
@@ -544,10 +544,16 @@ html:has(.subbar){scroll-padding-top:150px}
 .c .menu[open]>summary{background:var(--soft)!important;border-color:var(--ink)!important;color:var(--ink)!important}
 /* Touch screens keep :hover after a tap (sticky hover), which left Menu black after closing. No hover look where there is no hover. */
 @media (hover:none){
- .c .menu:not([open])>summary.btn-s:hover{background:var(--surf)!important;border-color:#868991!important;color:var(--ink)!important}
+ .c .menu:not([open])>summary.btn-s:hover{background:var(--surf)!important;border-color:var(--line-strong)!important;color:var(--ink)!important}
  .c .nav .btn-p:hover{background:var(--ink)!important;color:#fff!important;box-shadow:none}
 }
 
 /* About: Dali video (13 dic). Ecodesign: 0.8 MB H.264, 576×720, no sound, no autoplay; preload none, so only the 32 KB poster loads until someone presses play. Native controls (keyboard and screen reader ready). */
 .pg-video video{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:24px;background:var(--sage)}
 @media print{.pg-video video{display:none}}
+
+/* Desktop nav hover (13 dic): with a transparent header the soft fill alone vanished. Hover now looks like a secondary button:
+   white fill + the line-strong ring (#6B6E76, 3:1 or more on every background: off-white, sage header, smile). Inset shadow, so nothing shifts. */
+@media (hover:hover){
+  .c .links a:not(.btn):hover,.c .links a[aria-current]:not(.btn):hover,.c .langsel>summary:hover,.c .langsel[open]>summary{background:var(--surf);box-shadow:inset 0 0 0 1px var(--line-strong)}
+}
