@@ -1,8 +1,9 @@
 ---
 import Page from '../../layouts/Page.astro';
+import { withoutNotes } from '../../lib/notes';
 import body from '../../fragments/work-real-time-tracking.html?raw';
 ---
 <Page title={"Real-time tracking · Case study · Daniela Peñaranda"} description={"A client asked for an ordering platform. Research showed the real problem inside the company, so we redesigned the information system behind the service."} type="article" current="work" sub={{ client: 'Ekino', name: 'Real-time tracking' }}>
-  <Fragment set:html={body} />
+  <Fragment set:html={withoutNotes(body)} />
 </Page>
 <script src="../../scripts/case-index.js"></script>

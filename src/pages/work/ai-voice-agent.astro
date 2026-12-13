@@ -1,8 +1,9 @@
 ---
 import Page from '../../layouts/Page.astro';
+import { withoutNotes } from '../../lib/notes';
 import body from '../../fragments/work-ai-voice-agent.html?raw';
 ---
 <Page title={"AI voice agent · Case study · Daniela Peñaranda"} description={"An AI agent that called candidates in minutes. Faster, but it booked fewer meetings, so I recommended pausing it. The lessons became our AI principles."} type="article" current="work" sub={{ client: 'OpenClassrooms', name: 'AI voice agent' }}>
-  <Fragment set:html={body} />
+  <Fragment set:html={withoutNotes(body)} />
 </Page>
 <script src="../../scripts/case-index.js"></script>
