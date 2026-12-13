@@ -566,7 +566,10 @@ html:has(.subbar){scroll-padding-top:150px}
 @media (max-width:900px){.c .hero::before{left:10%;top:auto;bottom:-10%;width:130vw}}
 @media print{.c .hero::before{display:none}.c:has(.hero){background:#fff}}
 
-/* Mobile menu (13 dic): one arrow only, the "opens in a new tab" one, set right after its word and a bit larger; the panel no longer shows the down arrow on Work. */
+/* Role above the home title as plain text, not a chip: fewer pills next to Menu and Let's talk, clearer hierarchy (13 dic) */
+.c .hero .eyebrow{background:none;border:0;border-radius:0;padding:0;font-size:1.125rem;font-weight:600;letter-spacing:0;color:var(--ink)!important}
+
+/* Mobile menu (13 dic): one arrow only, the "opens in a new tab" one, set right after its word and a bit larger; no down arrow on Work. */
 .c .links .menu-panel li:not(.menu-lang) a{justify-content:flex-start;gap:6px}
 .c .links .menu-panel .menu-ext span[aria-hidden]{margin:0;display:inline-flex}
 .c .links .menu-panel .menu-ext .i{width:1.25em;height:1.25em}
