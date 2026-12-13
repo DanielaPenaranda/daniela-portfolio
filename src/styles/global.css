@@ -449,11 +449,12 @@ html:has(.subbar){scroll-padding-top:150px}
 .c .pg-split figure{align-self:start}
 .c .pg-time{gap:0;margin:48px 0 0;max-width:calc(var(--measure) + 40px)}
 .c .pg-time li{position:relative;display:block;background:none;border:0;border-radius:0;padding:0 0 48px 40px}
-.c .pg-time li::before{content:"";position:absolute;left:7px;top:12px;bottom:-12px;width:2px;background:#868991}
+.c .pg-time li::before{content:"";position:absolute;left:7px;top:12px;bottom:-12px;width:2px;background:var(--ink)}
+.c .pg-time li:first-child::before{background:repeating-linear-gradient(to bottom,var(--ink) 0 3px,transparent 3px 8px)}
 .c .pg-time li:last-child{padding-bottom:0}
 .c .pg-time li:last-child::before{display:none}
-.c .pg-time li::after{content:"";position:absolute;left:0;top:4px;width:16px;height:16px;border-radius:50%;background:var(--bg);box-shadow:inset 0 0 0 2px var(--ink)}
-.c .pg-time li:first-child::after{background:var(--ink)}
+.c .pg-time li::after{content:"";position:absolute;left:0;top:4px;width:16px;height:16px;border-radius:50%;background:var(--ink)}
+.c .pg-time li:first-child::after{background:var(--bg);box-shadow:inset 0 0 0 2px var(--ink),inset 0 0 0 5px var(--bg),inset 0 0 0 8px var(--ink)}
 .c .pg-time .when{display:block;margin:0 0 4px;font-size:1rem;line-height:1.5;font-weight:600;color:var(--muted)}
 @media (max-width:960px){.c .pg-time li{padding:0 0 40px 36px}}
 .c .pg-time+.voices{margin-top:72px}

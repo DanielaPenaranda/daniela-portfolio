@@ -1,6 +1,6 @@
 ---
 import type { Step } from '../../data/path';
-// Career steps on a rail, one dot per step. The first (current) step has a filled dot (see global.css).
+// Career steps on a rail. Past steps: filled dot, solid line. Current step (first): ring with a centre dot and a dotted line (see global.css).
 interface Props { steps: Step[] }
 const { steps } = Astro.props;
 ---
