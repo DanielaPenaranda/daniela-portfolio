@@ -534,3 +534,15 @@ html:has(.subbar){scroll-padding-top:150px}
 .c .contact .btn-p:hover,.c .contact .btn-li:hover,.c .contact .copy-email.is-done{background:var(--sage)!important;color:var(--ink)!important;border-color:var(--sage)!important}
 .c .contact a:focus-visible,.c .contact button:focus-visible{outline-color:#fff!important;box-shadow:0 0 0 2px var(--ink)!important}
 @media print{.c .contact{background:#fff!important;color:#000!important}.c .contact *{color:#000!important}}
+
+/* Contact: the address is visible, selectable text; "Copy email" is the main action (works with webmail),
+   "Write to me" opens the email app, LinkedIn is a text link. If the Clipboard API is missing, the copy button stays hidden and "Write to me" becomes the main button. */
+.c .contact .dot{width:10px;height:10px}
+.c .contact .cta{display:flex;flex-direction:column;align-items:flex-start;gap:16px;min-width:0}
+.c .contact .ce-addr{margin:0!important;color:#fff!important;font-size:1.375rem;font-weight:600;letter-spacing:-.3px;line-height:1.3;overflow-wrap:anywhere;user-select:all;-webkit-user-select:all}
+.c .contact .cta-row{margin:0;justify-content:flex-start}
+.c .contact .copy-email{background:#fff!important;color:var(--ink)!important;border:1px solid #fff!important}
+.c .contact .cta-row:has(.copy-email[hidden]) .ce-mail{background:#fff!important;color:var(--ink)!important}
+.c .contact .ce-li{display:inline-flex;align-items:center;gap:4px;min-height:44px;color:#fff;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;font-weight:600}
+.c .contact .ce-li:hover{text-decoration-thickness:2.5px}
+.c .contact .ce-li:focus-visible{outline:2px solid #fff;outline-offset:2px}

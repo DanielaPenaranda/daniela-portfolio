@@ -11,9 +11,12 @@ const t = ui[lang];
     <h2>{t.talk}</h2>
     <p><span class="dot" aria-hidden="true" style="display:inline-block;margin-right:10px"></span>{t.availability}</p>
   </div>
-  <div class="cta-row">
-    <a class="btn btn-p" href={`mailto:${site.email}`}>{site.email.split('@')[0]}@<wbr />{site.email.split('@')[1]} <Icon name="outward" /><span class="sr">{t.emailApp}</span></a>
-    <button class="btn btn-li copy-email" type="button" data-email={site.email} data-done={t.copied} data-msg={t.copiedMsg} hidden><span class="ce-ico"><Icon name="copy" /></span><span class="ce-ok"><Icon name="check" /></span><span class="ce-label">{t.copy}</span></button><span class="sr" role="status" aria-live="polite"></span>
-    <a class="btn btn-li" href={site.linkedin} target="_blank" rel="noopener" hreflang={lang === 'es' ? 'en' : undefined}>LinkedIn{lang === 'es' && <><span aria-hidden="true"> · </span><span class="sr">{t.in}</span>inglés</>} <Icon name="outward" /><span class="sr">{t.newTab}</span></a>
+  <div class="cta">
+    <p class="ce-addr"><span class="sr">{t.emailLabel}: </span>{site.email.split('@')[0]}@<wbr />{site.email.split('@')[1]}</p>
+    <div class="cta-row">
+      <button class="btn btn-p copy-email" type="button" data-email={site.email} data-done={t.copied} data-msg={t.copiedMsg} hidden><span class="ce-ico"><Icon name="copy" /></span><span class="ce-ok"><Icon name="check" /></span><span class="ce-label">{t.copy}</span></button><span class="sr" role="status" aria-live="polite"></span>
+      <a class="btn btn-li ce-mail" href={`mailto:${site.email}`}>{t.write} <Icon name="outward" /><span class="sr">{t.emailApp}</span></a>
+    </div>
+    <a class="ce-li" href={site.linkedin} target="_blank" rel="noopener" hreflang={lang === 'es' ? 'en' : undefined}>LinkedIn{lang === 'es' && <><span aria-hidden="true"> · </span><span class="sr">{t.in}</span>inglés</>} <Icon name="outward" /><span class="sr">{t.newTab}</span></a>
   </div>
 </section>
