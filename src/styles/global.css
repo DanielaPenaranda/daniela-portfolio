@@ -537,7 +537,7 @@ html:has(.subbar){scroll-padding-top:150px}
 
 /* Contact: the address is visible, selectable text; "Copy email" is the main action (works with webmail),
    "Write to me" opens the email app, LinkedIn is a text link. If the Clipboard API is missing, the copy button stays hidden and "Write to me" becomes the main button. */
-.c .contact .dot{width:10px;height:10px}
+.c .contact .dot{width:10px;height:10px;background:#4ADE80;box-shadow:0 0 0 4px rgba(74,222,128,.28)}
 .c .contact .cta{display:flex;flex-direction:column;align-items:flex-start;gap:16px;min-width:0}
 .c .contact .ce-addr{margin:0!important;color:#fff!important;font-size:1.375rem;font-weight:600;letter-spacing:-.3px;line-height:1.3;overflow-wrap:anywhere;user-select:all;-webkit-user-select:all}
 .c .contact .cta-row{margin:0;justify-content:flex-start}
