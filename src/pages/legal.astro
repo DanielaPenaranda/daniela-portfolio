@@ -1,8 +1,7 @@
 ---
-import Base from '../layouts/Base.astro';
-import '../styles/pages/legal.css';
+import Page from '../layouts/Page.astro';
 import body from '../fragments/legal.html?raw';
 ---
-<Base title="Legal notice · Daniela Peñaranda" description="Publisher, hosting and intellectual property for this portfolio.">
+<Page title="Legal notice · Daniela Peñaranda" description="Publisher, hosting and intellectual property for this portfolio.">
   <Fragment set:html={body} />
-</Base>
+</Page>

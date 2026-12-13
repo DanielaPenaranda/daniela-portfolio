@@ -1,9 +1,8 @@
 ---
-import Base from '../../layouts/Base.astro';
-import '../../styles/pages/case.css';
+import Page from '../../layouts/Page.astro';
 import body from '../../fragments/work-candidate-matching.html?raw';
 ---
-<Base title={"Candidate matching · Case study · Daniela Peñaranda"} description={"How I fixed the base of the candidate journey, then showed why automated applications hurt matches and helped leadership put candidates back in control."} type={'article'}>
+<Page title={"Candidate matching · Case study · Daniela Peñaranda"} description={"How I fixed the base of the candidate journey, then showed why automated applications hurt matches and helped leadership put candidates back in control."} type="article" current="work" sub={{ client: 'OpenClassrooms', name: 'Candidate matching' }}>
   <Fragment set:html={body} />
-</Base>
+</Page>
 <script src="../../scripts/case-index.js"></script>

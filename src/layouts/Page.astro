@@ -1,0 +1,28 @@
+---
+import Base from './Base.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import ContactBand from '../components/ContactBand.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import '../styles/global.css';
+// Every page: skip link, header, main content, contact band, footer.
+interface Props {
+  title: string;
+  description: string;
+  type?: 'website' | 'article';
+  current?: 'home' | 'work' | 'about' | 'speaking' | null;
+  sub?: { client: string; name: string };
+  mainClass?: string;
+  contact?: boolean;
+}
+const { title, description, type, current = null, sub, mainClass = 'wrap', contact = true } = Astro.props;
+---
+<Base title={title} description={description} type={type}>
+  <div class="c" id="top">
+    <SiteHeader current={current} sub={sub} />
+    <main class={mainClass} id="main" tabindex="-1">
+      <slot />
+      {contact && <ContactBand />}
+    </main>
+    <SiteFooter />
+  </div>
+</Base>

@@ -1,8 +1,7 @@
 ---
-import Base from '../layouts/Base.astro';
-import '../styles/pages/legal.css';
+import Page from '../layouts/Page.astro';
 import body from '../fragments/accessibility-ecodesign.html?raw';
 ---
-<Base title="Accessibility and ecodesign · Daniela Peñaranda" description="How this site is built to be accessible and light: WCAG 2.2 AA target, no trackers, system fonts, small pages.">
+<Page title="Accessibility and ecodesign · Daniela Peñaranda" description="How this site is built to be accessible and light: WCAG 2.2 AA target, no trackers, system fonts, small pages.">
   <Fragment set:html={body} />
-</Base>
+</Page>

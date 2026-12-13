@@ -1,9 +1,8 @@
 ---
-import Base from '../../layouts/Base.astro';
-import '../../styles/pages/case.css';
+import Page from '../../layouts/Page.astro';
 import body from '../../fragments/work-accessibility.html?raw';
 ---
-<Base title={"Accessibility · Case study · Daniela Peñaranda"} description={"How I turned accessibility from individual knowledge into a shared practice across four product squads, with a ten-month plan."} type={'article'}>
+<Page title={"Accessibility · Case study · Daniela Peñaranda"} description={"How I turned accessibility from individual knowledge into a shared practice across four product squads, with a ten-month plan."} type="article" current="work" sub={{ client: 'OpenClassrooms', name: 'Accessibility' }}>
   <Fragment set:html={body} />
-</Base>
+</Page>
 <script src="../../scripts/case-index.js"></script>

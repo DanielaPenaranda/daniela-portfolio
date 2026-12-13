@@ -19,17 +19,18 @@ npm run build    # static files in dist/
 
 ## Structure
 
-- `src/layouts/Base.astro`: one layout for every page. Language, title, description, canonical URL, the card shown when a page is shared (Open Graph), favicons and structured data (schema.org Person).
-- `src/pages/`: one file per page. Title and description of each page are set here.
-- `src/fragments/`: page content, ported from the design canvas.
-- `src/styles/pages/`: page styles. All case studies share `case.css`.
+- `src/layouts/Base.astro`: the document. Language, title, description, canonical URL, the card shown when a page is shared (Open Graph), favicons and structured data (schema.org Person).
+- `src/layouts/Page.astro`: every page. Skip link, header, main, contact band, footer.
+- `src/components/`: SiteHeader (current page, case sub-bar), ContactBand, SiteFooter, Logo, Icon.
+- `src/data/site.ts`: email, LinkedIn, résumé and availability, in one place.
+- `src/styles/global.css`: one stylesheet for the whole site, cached once.
+- `src/fragments/`: main content of each page, ported from the design canvas. Next step: components for cards, rows, quotes, timeline.
 - `src/scripts/case-index.js`: "On this page" in case studies (current section, focus after a jump).
 - `public/`: favicons, Open Graph image, robots.txt.
-- `vercel.json`: long cache for hashed assets, basic security headers.
 
 ## Budget and checks
 
-- Each page weighs 11 to 15 KB compressed (HTML + CSS + JS), before images.
+- Each page weighs 4 to 8 KB of HTML plus one shared 7.6 KB stylesheet (compressed), before images.
 - Automated WCAG 2.2 AA checks (axe-core) at 1440px and 390px: no violations on any page.
 - Still to do by hand before launch: VoiceOver and NVDA, zoom at 200% and 400%, real images with alt text.
 

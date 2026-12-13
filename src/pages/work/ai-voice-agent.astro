@@ -1,9 +1,8 @@
 ---
-import Base from '../../layouts/Base.astro';
-import '../../styles/pages/case.css';
+import Page from '../../layouts/Page.astro';
 import body from '../../fragments/work-ai-voice-agent.html?raw';
 ---
-<Base title={"AI voice agent · Case study · Daniela Peñaranda"} description={"An AI agent that called candidates in minutes. Faster, but it booked fewer meetings, so I recommended pausing it. The lessons became our AI principles."} type={'article'}>
+<Page title={"AI voice agent · Case study · Daniela Peñaranda"} description={"An AI agent that called candidates in minutes. Faster, but it booked fewer meetings, so I recommended pausing it. The lessons became our AI principles."} type="article" current="work" sub={{ client: 'OpenClassrooms', name: 'AI voice agent' }}>
   <Fragment set:html={body} />
-</Base>
+</Page>
 <script src="../../scripts/case-index.js"></script>

@@ -1,8 +1,7 @@
 ---
-import Base from '../layouts/Base.astro';
-import '../styles/pages/about.css';
+import Page from '../layouts/Page.astro';
 import body from '../fragments/about.html?raw';
 ---
-<Base title={"About · Daniela Peñaranda"} description={"12+ years in UX and product design across Spain, France and the US. How I work, the path that shaped it, and what colleagues say."} type={'website'}>
+<Page title={"About · Daniela Peñaranda"} description={"12+ years in UX and product design across Spain, France and the US. How I work, the path that shaped it, and what colleagues say."} current="about">
   <Fragment set:html={body} />
-</Base>
+</Page>

@@ -1,0 +1,13 @@
+---
+// Material Symbols arrows (Apache 2.0), inlined. Always decorative: the link text says what happens.
+interface Props { name: 'down' | 'forward' | 'outward' | 'up' | 'back' }
+const paths = {
+  back: 'M313-440l224 224-57 56-320-320 320-320 57 56-224 224h487v80H313Z',
+  down: 'M440-800v487L216-537l-56 56 320 320 320-320-56-56-224 224v-487h-80Z',
+  forward: 'M647-440H160v-80h487L423-744l57-56 320 320-320 320-57-56 224-224Z',
+  outward: 'm256-240-56-56 384-384H240v-80h480v480h-80v-344L256-240Z',
+  up: 'M440-160v-487L216-423l-56-56 320-320 320 320-56 56-224-224v487h-80Z',
+};
+const { name } = Astro.props;
+---
+<span aria-hidden="true"><svg class="i" viewBox="0 -960 960 960" width="1em" height="1em" fill="currentColor" focusable="false"><path d={paths[name]} /></svg></span>
