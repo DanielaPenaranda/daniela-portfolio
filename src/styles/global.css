@@ -547,3 +547,21 @@ html:has(.subbar){scroll-padding-top:150px}
 .c .contact .ce-li{display:inline-flex;align-items:center;gap:4px;min-height:44px;color:var(--on-dark);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;font-weight:600}
 .c .contact .ce-li:hover{text-decoration-thickness:2.5px}
 .c .contact .ce-li:focus-visible{outline:2px solid var(--on-dark);outline-offset:2px}
+
+/* Home background: a very blurred sage smile behind the hero and a page background that turns sage towards the bottom.
+   The smile fades in once, then sways a little with the scroll (scroll-driven, no loop, nothing runs at rest). Off with reduced motion. CSS only, no image file. */
+.c{--bg:#F5F5F5;overflow-x:clip}
+.c:has(.hero){background:linear-gradient(to bottom,#F5F5F5 0,#F5F5F5 45%,var(--sage) 100%)}
+.c .hero{isolation:isolate}
+.c:has(.hero) .nav:not(.is-scrolled){background-color:transparent;border-bottom-color:transparent}
+.c .hero::before{content:"";position:absolute;z-index:-1;pointer-events:none;left:22%;top:-8%;width:min(110vw,1328px);aspect-ratio:2/1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='45 0 38 19'%3E%3Cpath fill='%23D3DFC6' d='M64.1 9.4C58.9 9.4 54.7 5.2 54.7 0H45.3C45.3 10.4 53.7 18.8 64.1 18.8C74.5 18.8 82.9 10.4 82.9 0H73.6C73.6 5.2 69.3 9.4 64.1 9.4Z'/%3E%3C/svg%3E") center/contain no-repeat;filter:blur(clamp(48px,7vw,104px));opacity:.9;will-change:transform}
+@media (prefers-reduced-motion:no-preference){
+  .c .hero::before{animation:home-smile-in 1.8s cubic-bezier(.2,.7,.2,1) .15s both}
+  @supports (animation-timeline: scroll()){
+    .c .hero::before{animation:home-smile-in 1.8s cubic-bezier(.2,.7,.2,1) .15s both,home-smile-sway linear both;animation-timeline:auto,scroll(root);animation-range:normal,0 100vh}
+  }
+}
+@keyframes home-smile-in{from{opacity:0;transform:translateY(32px) scale(.96)}}
+@keyframes home-smile-sway{to{translate:-3% 6%;rotate:-5deg}}
+@media (max-width:900px){.c .hero::before{left:10%;top:auto;bottom:-10%;width:130vw}}
+@media print{.c .hero::before{display:none}.c:has(.hero){background:#fff}}
