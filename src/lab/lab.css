@@ -5,7 +5,7 @@
 
 /* ---------- F · Sonrisa difuminada: from the Figma colour test "Home · pruebas de fondo".
    Home: a very blurred sage smile behind the hero that fades in once and then stays still (no loop, ecodesign), and a background that turns sage towards the bottom of the page.
-   Inner pages: no smile, the gradient reversed (sage at the top fading into the background). CSS only, no images. ---------- */
+   Inner pages: unchanged for now. CSS only, no images. ---------- */
 [data-v=f] .c{--bg:#F5F5F5;overflow-x:clip}
 [data-v=f] .c:has(.hero){background:linear-gradient(to bottom,#F5F5F5 0,#F5F5F5 45%,var(--sage) 100%)}
 [data-v=f] .c .hero{isolation:isolate}
@@ -18,5 +18,3 @@
 }
 @keyframes lab-f-in{from{opacity:0;transform:translateY(32px) scale(.96)}to{opacity:.9;transform:none}}
 @media (max-width:900px){[data-v=f] .c .hero::before{left:10%;top:auto;bottom:-10%;width:130vw}}
-[data-v=f] .c:not(:has(.hero)){background:linear-gradient(to bottom,var(--sage) 0,#F5F5F5 min(80vh,720px)) no-repeat,#F5F5F5}
-[data-v=f] .c:not(:has(.hero)) .nav{background:var(--sage)!important}
