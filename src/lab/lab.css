@@ -32,3 +32,15 @@
 [data-v=f] .c .hero::before{opacity:.6}
 @media (max-width:900px){[data-v=f] .c .hero::before{bottom:-45%}}
 [data-v=f] .c .hero ~ section{position:relative}
+
+/* F · testimonials hierarchy (13 dic): three clear levels with the system font, no new files.
+   1 quote: 20px, medium 500, tighter leading, ink. 2 name: 16px bold ink. 3 role: 16px regular muted-strong.
+   A thin line separates what was said from who said it. Same for home cards (.qc) and About quotes (.quote). */
+[data-v=f] .c .voices .qc blockquote,[data-v=f] .c .quote blockquote{font-size:1.25rem;line-height:1.45;font-weight:500;letter-spacing:-.2px;color:var(--ink);text-wrap:pretty}
+[data-v=f] .c .voices .who,[data-v=f] .c .quote footer{border-top:1px solid var(--line);padding-top:20px;font-weight:700;color:var(--ink)!important}
+[data-v=f] .c .voices .who{width:100%}
+[data-v=f] .c .voices .who small{margin-top:4px;font-weight:400}
+[data-v=f] .c .quote{font-size:1rem;font-weight:400}
+[data-v=f] .c .quote footer b{display:block;font-weight:700;color:var(--ink)}
+[data-v=f] .c .quote footer span{display:block;margin-top:4px;font-weight:400;color:var(--muted-strong)}
+[data-v=f] .c .quote footer span::before{content:none}

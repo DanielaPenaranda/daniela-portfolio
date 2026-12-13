@@ -565,3 +565,4 @@ html:has(.subbar){scroll-padding-top:150px}
 .cert-grid .cert{padding:32px}
 .cert-grid .cert h3{font-size:1.125rem}
 .cert-grid .cert p{font-size:1rem;color:var(--muted-strong)}
+.quote footer b{font-weight:600}.quote footer span::before{content:" · "}
