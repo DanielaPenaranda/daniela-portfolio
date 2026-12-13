@@ -524,4 +524,4 @@ html:has(.subbar){scroll-padding-top:150px}
 
 /* Supporting text at 16px (metadata, labels, captions, quote attributions): a darker grey than --muted so it stays readable at the minimum size. Navigation keeps --muted for its current/other states. */
 :root{--muted-strong:#3F434A}
-.label,.kicker,.eyebrow,.meta,.role,.gr-meta,.press-meta,.small,.when,.gloss,.cs-small,.pg-caption,.next-k,.st p,.stat span,.who small,.quote footer,.cs-quote footer,.cs-img>span,.ph-img>span,.pg-photo>span,dt,dd,th{color:var(--muted-strong)!important}
+.label,.kicker,.eyebrow,.meta,.role,.gr-meta,.press-meta,.small,.when,.gloss,.cs-small,.pg-caption,.next-k,.st p,.stat span,.who small,.quote footer,.cs-quote footer,.cs-img>span,.ph-img>span,.pg-photo>span,dt,dd,th,div>b+span{color:var(--muted-strong)!important}
