@@ -4,6 +4,8 @@ import SiteHeader from '../components/SiteHeader.astro';
 import ContactBand from '../components/ContactBand.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import '../styles/global.css';
+import '../lab/lab.css';
+import LabSwitcher from '../lab/LabSwitcher.astro';
 // Every page: skip link, header, main content, contact band, footer.
 interface Props {
   title: string;
@@ -26,6 +28,7 @@ const { title, description, type, current = null, sub, mainClass = 'wrap', conta
     <SiteFooter />
   </div>
 </Base>
+<LabSwitcher />
 <script src="../scripts/header-state.js"></script>
 <script src="../scripts/disclosure.js"></script>
 <script src="../scripts/copy-email.js"></script>

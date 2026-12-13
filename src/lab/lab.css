@@ -1,0 +1,50 @@
+/* Visual lab: three directions over the real pages, switched with html[data-v]. All motion respects prefers-reduced-motion. No web fonts (system stacks only). */
+:root{--arc:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='45 0 38 19'%3E%3Cpath d='M64.1 9.4C58.9 9.4 54.7 5.2 54.7 0H45.3C45.3 10.4 53.7 18.8 64.1 18.8C74.5 18.8 82.9 10.4 82.9 0H73.6C73.6 5.2 69.3 9.4 64.1 9.4Z'/%3E%3C/svg%3E")}
+
+/* ---------- A · Ritmo: current palette, more rhythm, the smile as a gesture ---------- */
+[data-v=a] .c .hero{position:relative;isolation:isolate;overflow:clip}
+[data-v=a] .c .hero::before{content:"";position:absolute;z-index:-1;right:-4%;top:12%;width:min(46vw,620px);aspect-ratio:2/1;background:var(--sage);-webkit-mask:var(--arc) center/contain no-repeat;mask:var(--arc) center/contain no-repeat;transform-origin:50% 0;animation:lab-smile 1.2s cubic-bezier(.2,.8,.2,1) .2s both}
+@keyframes lab-smile{from{transform:scaleY(0);opacity:0}to{transform:none;opacity:1}}
+[data-v=a] .c .kicker::before{content:"";display:inline-block;width:1.1em;height:.55em;margin-right:.45em;background:currentColor;-webkit-mask:var(--arc) center/contain no-repeat;mask:var(--arc) center/contain no-repeat}
+[data-v=a] .c .contact h2::after{content:"";display:inline-block;width:.84em;height:.42em;margin-left:.22em;vertical-align:.12em;background:currentColor;-webkit-mask:var(--arc) center/contain no-repeat;mask:var(--arc) center/contain no-repeat;transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
+[data-v=a] .c .contact:hover h2::after,[data-v=a] .c .contact:focus-within h2::after{transform:rotate(-12deg) scaleY(1.25)}
+@supports (animation-timeline:view()){
+  [data-v=a] .c .card,[data-v=a] .c .cell-row,[data-v=a] .c .qc,[data-v=a] .c .st{animation:lab-rise linear both;animation-timeline:view();animation-range:entry 0% entry 60%}
+  @keyframes lab-rise{from{opacity:0;transform:translateY(32px)}to{opacity:1;transform:none}}
+}
+
+/* ---------- B · Editorial cálida: chocolate, fuchsia, serif display, techno-organic ---------- */
+[data-v=b] .c{--bg:#F7F1EA;--surf:#FFFCF8;--ink:#2A1810;--muted:#6B5249;--muted-strong:#4E3830;--line:#E6D7C8;--soft:#F0E4D7;--sage:#EFE2D3;--navy:#2A1810;--fx:#B8125F;--fx-soft:#F9D9E8}
+[data-v=b] .c h1,[data-v=b] .c h2,[data-v=b] .c .stat b,[data-v=b] .c .st b,[data-v=b] .c .qc blockquote{font-family:"Iowan Old Style","Charter","Palatino Linotype","Book Antiqua",Georgia,serif;font-weight:600;letter-spacing:-.02em}
+[data-v=b] .c h1{font-weight:500;letter-spacing:-.035em}
+[data-v=b] .c .hero{position:relative;isolation:isolate;overflow:clip;overflow-clip-margin:0}
+[data-v=b] .c .hero::before{content:"";position:absolute;z-index:-1;inset:-40px -10vw 0 auto;width:min(52vw,720px);background:radial-gradient(closest-side,var(--fx-soft),transparent 70%) 70% 30%/70% 70% no-repeat,radial-gradient(closest-side,#EAD8C6,transparent 72%) 20% 75%/80% 80% no-repeat;border-radius:48% 52% 40% 60%/55% 45% 55% 45%;animation:lab-morph 18s ease-in-out infinite alternate}
+[data-v=b] .c .hero::after{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(var(--line) 1.2px,transparent 1.4px) 0 0/22px 22px;-webkit-mask:linear-gradient(90deg,transparent 40%,#000);mask:linear-gradient(90deg,transparent 40%,#000)}
+@keyframes lab-morph{to{border-radius:58% 42% 55% 45%/45% 58% 42% 55%;transform:translateY(16px) rotate(4deg)}}
+[data-v=b] .c .kicker,[data-v=b] .c .label{color:var(--fx)!important;letter-spacing:.06em;text-transform:uppercase;font-size:.9375rem!important}
+[data-v=b] .c .stat b,[data-v=b] .c .st b{color:var(--fx)}
+[data-v=b] .c .btn-p:hover{background:var(--fx)!important;color:#fff!important;box-shadow:none}
+[data-v=b] .c .card,[data-v=b] .c .cell-row .li,[data-v=b] .c .qc{border-radius:28px 28px 28px 8px}
+[data-v=b] .c a:focus-visible,[data-v=b] .c button:focus-visible,[data-v=b] .c summary:focus-visible{outline-color:var(--fx)}
+
+/* ---------- C · Sonrisa y textura: grain, giant numbers, the arc as system ---------- */
+[data-v=c] .c{--bg:#E9EEE3;--surf:#FBFCF9;--soft:#DFE7D6;--sage:#D5E0C8}
+[data-v=c] .c{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+[data-v=c] .c h1{font-size:clamp(2.75rem,6.2vw,5.5rem);letter-spacing:-.045em;line-height:.98}
+[data-v=c] .c .grid.work{counter-reset:case}
+[data-v=c] .c .grid.work .card .body{position:relative}
+[data-v=c] .c .grid.work .card{counter-increment:case}
+[data-v=c] .c .grid.work .card .body::before{content:counter(case,decimal-leading-zero);display:block;font-size:4.5rem;font-weight:800;line-height:1;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.5px var(--ink);margin:0 0 12px}
+[data-v=c] .c .links a[aria-current]:not(.btn){text-decoration:none;position:relative}
+[data-v=c] .c .links a[aria-current]:not(.btn)::after{content:"";position:absolute;left:50%;bottom:-2px;width:22px;height:11px;transform:translateX(-50%);background:currentColor;-webkit-mask:var(--arc) center/contain no-repeat;mask:var(--arc) center/contain no-repeat}
+[data-v=c] .c .tags li::before{content:"";display:inline-block;width:.9em;height:.45em;margin-right:.4em;background:currentColor;-webkit-mask:var(--arc) center/contain no-repeat;mask:var(--arc) center/contain no-repeat}
+[data-v=c] .c .contact{background:var(--ink)!important;color:#fff!important}
+[data-v=c] .c .contact h2{color:#fff!important}
+[data-v=c] .c .contact p,[data-v=c] .c .contact .kicker{color:#D7DBD0!important}
+[data-v=c] .c .contact .btn-p{background:#fff!important;color:var(--ink)!important}
+[data-v=c] .c .contact .btn-li{background:transparent!important;color:#fff!important;border-color:#fff!important}
+[data-v=c] .c .contact h2::after{content:"";display:inline-block;width:.84em;height:.42em;margin-left:.22em;vertical-align:.12em;background:#C9F26B;-webkit-mask:var(--arc) center/contain no-repeat;mask:var(--arc) center/contain no-repeat}
+
+@media (prefers-reduced-motion:reduce){[data-v] .c *,[data-v] .c *::before,[data-v] .c *::after{animation:none!important;transition:none!important}}
+[data-v=c] .c .hero{grid-template-columns:1fr}
+[data-v=c] .c .hero h1{max-width:16ch}

@@ -1,0 +1,35 @@
+---
+// Visual lab only (branch "visual"): lets Daniela compare directions on the real pages. Not merged to main as is.
+---
+<form class="lab" aria-label="Laboratorio visual">
+  <fieldset>
+    <legend>Laboratorio</legend>
+    <label><input type="radio" name="lab-v" value="" checked /> Actual</label>
+    <label><input type="radio" name="lab-v" value="a" /> A · Ritmo</label>
+    <label><input type="radio" name="lab-v" value="b" /> B · Editorial cálida</label>
+    <label><input type="radio" name="lab-v" value="c" /> C · Sonrisa y textura</label>
+  </fieldset>
+</form>
+<script>
+  const root = document.documentElement;
+  const q = new URLSearchParams(location.search).get('v');
+  let v = q ?? '';
+  if (q === null) { try { v = localStorage.getItem('lab-v') ?? ''; } catch {} }
+  const set = (val: string) => {
+    if (val) root.dataset.v = val; else delete root.dataset.v;
+    try { localStorage.setItem('lab-v', val); } catch {}
+    const u = new URL(location.href); if (val) u.searchParams.set('v', val); else u.searchParams.delete('v'); history.replaceState(null, '', u);
+  };
+  set(v);
+  for (const r of document.querySelectorAll<HTMLInputElement>('.lab input')) {
+    r.checked = r.value === v;
+    r.addEventListener('change', () => set(r.value));
+  }
+</script>
+<style is:global>
+  .lab{position:fixed;left:16px;bottom:16px;z-index:100;background:#fff;color:#0E1013;border:1px solid #0E1013;border-radius:16px;padding:10px 14px;font:600 14px/1.4 system-ui,sans-serif;box-shadow:0 8px 24px rgba(0,0,0,.12)}
+  .lab fieldset{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+  .lab legend{float:left;margin-right:6px;font-weight:700}
+  .lab label{display:inline-flex;gap:6px;align-items:center;cursor:pointer;min-height:32px}
+  @media print{.lab{display:none}}
+</style>
