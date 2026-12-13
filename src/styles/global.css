@@ -524,3 +524,14 @@ html:has(.subbar){scroll-padding-top:150px}
 /* Supporting text at 16px (metadata, labels, captions, quote attributions): a darker grey than --muted so it stays readable at the minimum size. Navigation keeps --muted for its current/other states. */
 :root{--muted-strong:#3F434A}
 .label,.kicker,.eyebrow,.meta,.role,.gr-meta,.press-meta,.small,.when,.gloss,.cs-small,.pg-caption,.next-k,.st p,.stat span,.who small,.quote footer,.cs-quote footer,.cs-img>span,.ph-img>span,.pg-photo>span,dt,dd,th,div>b+span{color:var(--muted-strong)!important}
+
+/* Let's talk: dark block (ink background). Buttons invert; hover and "copied" state use sage. */
+.c .contact{background:var(--ink)!important;color:#fff!important}
+.c .contact h2{color:#fff!important}
+.c .contact p,.c .contact .kicker{color:#D7DBD0!important}
+.c .contact .dot{box-shadow:0 0 0 4px rgba(46,158,106,.35)}
+.c .contact .btn-p{background:#fff!important;color:var(--ink)!important;box-shadow:none!important}
+.c .contact .btn-li{background:transparent!important;color:#fff!important;border:1px solid #fff!important}
+.c .contact .btn-p:hover,.c .contact .btn-li:hover,.c .contact .copy-email.is-done{background:var(--sage)!important;color:var(--ink)!important;border-color:var(--sage)!important}
+.c .contact a:focus-visible,.c .contact button:focus-visible{outline-color:#fff!important;box-shadow:0 0 0 2px var(--ink)!important}
+@media print{.c .contact{background:#fff!important;color:#000!important}.c .contact *{color:#000!important}}
