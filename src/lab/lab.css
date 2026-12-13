@@ -65,7 +65,9 @@
 [data-v=f] .c .voices .qc blockquote,[data-v=f] .c .quote blockquote,[data-v=f] .c .cs-quote{font-size:var(--fs-lg);line-height:var(--lh-quote);font-weight:var(--fw-medium);letter-spacing:var(--ls-text);color:var(--ink);text-wrap:pretty}
 /* Eyebrows. Hero role in ink, every other kicker and label in muted */
 [data-v=f] .c .hero .eyebrow{background:none;border:0;border-radius:0;padding:0;font-size:var(--fs-md);font-weight:var(--fw-semibold);letter-spacing:var(--ls-text);color:var(--ink)!important}
-[data-v=f] .c .kicker,[data-v=f] .c .head .kicker,[data-v=f] .c .label,[data-v=f] .c .next-k{font-size:var(--fs-sm);line-height:var(--lh-sm);font-weight:var(--fw-semibold);letter-spacing:var(--ls-text)}
+/* Eyebrow above a section title: fs-md semibold. Meta (crumbs, company · sector, card labels, on this page): fs-sm semibold */
+[data-v=f] .c .kicker,[data-v=f] .c .head .kicker,[data-v=f] .c .pg-sec>.label,[data-v=f] .c .cs-sec>.label,[data-v=f] .c .next>.label{font-size:var(--fs-md);line-height:var(--lh-sm);font-weight:var(--fw-semibold);letter-spacing:var(--ls-text)}
+[data-v=f] .c .pg-hero .label,[data-v=f] .c .toc .label,[data-v=f] .c .next-k{font-size:var(--fs-sm);line-height:var(--lh-sm);font-weight:var(--fw-semibold);letter-spacing:var(--ls-text)}
 /* Section subtitle and body */
 [data-v=f] .c .head p.sub,[data-v=f] .c .pg-sec>p.sub,[data-v=f] .c .next-d{font-size:var(--fs-md);line-height:var(--lh-text);font-weight:var(--fw-regular)}
 /* Contact address */
