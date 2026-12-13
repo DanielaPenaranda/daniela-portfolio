@@ -54,10 +54,8 @@ export const work: WorkItem[] = [
   {
     kind: 'row',
     title: 'From 10 to 80 clients with a new dashboard',
-    href: 'https://medium.com/poool-stories/designing-the-new-poool-dashboard-be3093b36c76',
+    href: '/work/publisher-dashboard/',
     rowMeta: 'Head of Design · Poool · Media SaaS',
-    linkLabel: 'Read on Medium',
-    external: true,
   },
   {
     kind: 'row',
