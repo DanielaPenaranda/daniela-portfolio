@@ -525,24 +525,25 @@ html:has(.subbar){scroll-padding-top:150px}
 .label,.kicker,.eyebrow,.meta,.role,.gr-meta,.press-meta,.small,.when,.gloss,.cs-small,.pg-caption,.next-k,.st p,.stat span,.who small,.quote footer,.cs-quote footer,.cs-img>span,.ph-img>span,.pg-photo>span,dt,dd,th,div>b+span{color:var(--muted-strong)!important}
 
 /* Let's talk: dark block (ink background). Buttons invert; hover and "copied" state use sage. */
-.c .contact{background:var(--ink)!important;color:#fff!important}
-.c .contact h2{color:#fff!important}
+.c{--on-dark:#F5F5F5} /* text and light buttons on dark blocks: off-white, not pure white (halation) */
+.c .contact{background:var(--ink)!important;color:var(--on-dark)!important}
+.c .contact h2{color:var(--on-dark)!important}
 .c .contact p,.c .contact .kicker{color:#D7DBD0!important}
 .c .contact .dot{box-shadow:0 0 0 4px rgba(46,158,106,.35)}
-.c .contact .btn-p{background:#fff!important;color:var(--ink)!important;box-shadow:none!important}
-.c .contact .btn-li{background:transparent!important;color:#fff!important;border:1px solid #fff!important}
+.c .contact .btn-p{background:var(--on-dark)!important;color:var(--ink)!important;box-shadow:none!important}
+.c .contact .btn-li{background:transparent!important;color:var(--on-dark)!important;border:1px solid var(--on-dark)!important}
 .c .contact .btn-p:hover,.c .contact .btn-li:hover,.c .contact .copy-email.is-done{background:var(--sage)!important;color:var(--ink)!important;border-color:var(--sage)!important}
-.c .contact a:focus-visible,.c .contact button:focus-visible{outline-color:#fff!important;box-shadow:0 0 0 2px var(--ink)!important}
+.c .contact a:focus-visible,.c .contact button:focus-visible{outline-color:var(--on-dark)!important;box-shadow:0 0 0 2px var(--ink)!important}
 @media print{.c .contact{background:#fff!important;color:#000!important}.c .contact *{color:#000!important}}
 
 /* Contact: the address is visible, selectable text; "Copy email" is the main action (works with webmail),
    "Write to me" opens the email app, LinkedIn is a text link. If the Clipboard API is missing, the copy button stays hidden and "Write to me" becomes the main button. */
 .c .contact .dot{width:10px;height:10px;background:#4ADE80;box-shadow:0 0 0 4px rgba(74,222,128,.28)}
 .c .contact .cta{display:flex;flex-direction:column;align-items:flex-start;gap:16px;min-width:0}
-.c .contact .ce-addr{margin:0!important;color:#fff!important;font-size:1.375rem;font-weight:600;letter-spacing:-.3px;line-height:1.3;overflow-wrap:anywhere;user-select:all;-webkit-user-select:all}
+.c .contact .ce-addr{margin:0!important;color:var(--on-dark)!important;font-size:1.375rem;font-weight:600;letter-spacing:-.3px;line-height:1.3;overflow-wrap:anywhere;user-select:all;-webkit-user-select:all}
 .c .contact .cta-row{margin:0;justify-content:flex-start}
-.c .contact .copy-email{background:#fff!important;color:var(--ink)!important;border:1px solid #fff!important}
-.c .contact .cta-row:has(.copy-email[hidden]) .ce-mail{background:#fff!important;color:var(--ink)!important}
-.c .contact .ce-li{display:inline-flex;align-items:center;gap:4px;min-height:44px;color:#fff;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;font-weight:600}
+.c .contact .copy-email{background:var(--on-dark)!important;color:var(--ink)!important;border:1px solid var(--on-dark)!important}
+.c .contact .cta-row:has(.copy-email[hidden]) .ce-mail{background:var(--on-dark)!important;color:var(--ink)!important}
+.c .contact .ce-li{display:inline-flex;align-items:center;gap:4px;min-height:44px;color:var(--on-dark);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;font-weight:600}
 .c .contact .ce-li:hover{text-decoration-thickness:2.5px}
-.c .contact .ce-li:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.c .contact .ce-li:focus-visible{outline:2px solid var(--on-dark);outline-offset:2px}
