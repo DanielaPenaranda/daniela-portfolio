@@ -475,6 +475,7 @@ html:has(.subbar){scroll-padding-top:150px}
 .c .pg-table td:nth-child(3),.c .pg-table td:nth-child(4){display:inline;color:var(--muted)}
 .c .pg-table td:nth-child(4)::before{content:" · "}
 }
+.c .logo-box{display:flex;align-items:center;height:44px;margin:0 0 16px}.c .logo{display:block;height:auto;max-width:100%}
 .c .logo-slot{display:inline-flex;align-items:center;height:40px;padding:0 14px;margin:0 0 16px;border-radius:12px;background:var(--sage);color:var(--muted);font-size:1rem;font-weight:600;line-height:1}
 .c .gr .gr-title{margin:8px 0;font-size:1.75rem;line-height:1.2;letter-spacing:-.6px;font-weight:700;max-width:var(--measure);text-wrap:pretty}
 .c .lg{padding:64px 0 0}
