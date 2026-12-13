@@ -25,40 +25,48 @@
 @keyframes lab-f-drift{to{translate:-3% 6%;rotate:-5deg}}
 @media (max-width:900px){[data-v=f] .c .hero::before{left:10%;top:auto;bottom:-10%;width:130vw}}
 
-/* F · role above the title as plain text, not a chip: fewer pills next to Menu and Let's talk, clearer hierarchy (13 dic) */
-[data-v=f] .c .hero .eyebrow{background:none;border:0;border-radius:0;padding:0;font-size:1.125rem;font-weight:600;letter-spacing:0;color:var(--ink)!important}
-
 /* F · smile vs skill tags (13 dic): a touch lighter, and on mobile it sits lower, under the tags instead of behind them */
 [data-v=f] .c .hero::before{opacity:.6}
 @media (max-width:900px){[data-v=f] .c .hero::before{bottom:-45%}}
 [data-v=f] .c .hero ~ section{position:relative}
 
 /* F · testimonials hierarchy (13 dic): three clear levels with the system font, no new files.
-   1 quote: 20px, medium 500, tighter leading, ink. 2 name: 16px bold ink. 3 role: 16px regular muted-strong.
+   1 quote: fs-lg medium, ink. 2 name: fs-sm bold ink. 3 role: fs-sm regular muted-strong.
    A thin line separates what was said from who said it. Same for home cards (.qc) and About quotes (.quote). */
-[data-v=f] .c .voices .qc blockquote,[data-v=f] .c .quote blockquote{font-size:1.25rem;line-height:1.45;font-weight:500;letter-spacing:-.2px;color:var(--ink);text-wrap:pretty}
-[data-v=f] .c .voices .who,[data-v=f] .c .quote footer{border-top:1px solid var(--line);padding-top:20px;font-weight:700;color:var(--ink)!important}
+[data-v=f] .c .voices .who,[data-v=f] .c .quote footer{border-top:1px solid var(--line);padding-top:var(--space-2);font-weight:var(--fw-bold);color:var(--ink)!important}
 [data-v=f] .c .voices .who{width:100%}
-[data-v=f] .c .voices .who small{margin-top:4px;font-weight:400}
-[data-v=f] .c .quote{font-size:1rem;font-weight:400}
-[data-v=f] .c .quote footer b{display:block;font-weight:700;color:var(--ink)}
-[data-v=f] .c .quote footer span{display:block;margin-top:4px;font-weight:400;color:var(--muted-strong)}
+[data-v=f] .c .voices .who small{margin-top:var(--space-0);font-size:var(--fs-sm);font-weight:var(--fw-regular)}
+[data-v=f] .c .quote{font-size:var(--fs-sm);font-weight:var(--fw-regular)}
+[data-v=f] .c .quote footer b{display:block;font-weight:var(--fw-bold);color:var(--ink)}
+[data-v=f] .c .quote footer span{display:block;margin-top:var(--space-0);font-weight:var(--fw-regular);color:var(--muted-strong)}
 [data-v=f] .c .quote footer span::before{content:none}
 
-/* F · hero (13 dic), after Daniela's Figma sketch, fitted to the 12-column grid (78px columns, 24px gutters):
-   title 3.5rem (56px) / 1.02 / -2.4px over 9 columns (894px), three natural lines in EN and ES;
-   intro 1.25rem (20px) / 1.55 over 8 columns (792px, under 80 characters a line), in ink-muted-strong;
-   24px between eyebrow, title, intro and tags. Mobile keeps the site H1 (44px). */
-[data-v=f] .c .hero{grid-template-columns:minmax(0,894px)!important}
-[data-v=f] .c .hero h1{font-size:3.5rem;line-height:1.02;letter-spacing:-2.4px;margin:24px 0;max-width:894px}
-[data-v=f] .c .hero .lead{font-size:1.25rem;line-height:1.55;max-width:792px;margin:0;color:var(--muted-strong)}
-[data-v=f] .c .hero .tags{margin-top:24px}
-@media (min-width:961px){[data-v=f] .c .hero h1{text-wrap:wrap}}
-@media (max-width:960px){[data-v=f] .c .hero h1{font-size:2.75rem;letter-spacing:-1.6px}}
-
-/* F · inner page titles (13 dic), same scale and rhythm as the home hero.
-   H1 3.5rem over 9 columns (894px), intro 1.25rem muted-strong over 8 columns (792px), 24px between them, 44px H1 on tablet and mobile. */
-[data-v=f] .c .pg-hero h1,[data-v=f] .c .lg h1{font-size:3.5rem;line-height:1.02;letter-spacing:-2.4px;max-width:894px;margin:24px 0}
+/* F · one type scale (13 dic). Every size, weight, line height and tracking below comes from the tokens in global.css. No loose values. */
+[data-v=f] .c .hero{grid-template-columns:minmax(0,var(--col-9))!important}
+/* Display, page titles */
+[data-v=f] .c .hero h1,[data-v=f] .c .pg-hero h1,[data-v=f] .c .lg h1{font-size:var(--fs-display);line-height:var(--lh-display);letter-spacing:var(--ls-display);font-weight:var(--fw-bold);max-width:var(--col-9);margin:var(--space-3) 0}
 [data-v=f] .c .pg-hero .crumbs+h1,[data-v=f] .c .lg .crumbs+h1{margin-top:0}
-[data-v=f] .c .pg-hero .pg-intro,[data-v=f] .c .lg>.pg-intro{font-size:1.25rem;line-height:1.55;max-width:792px;color:var(--muted-strong)}
-@media (max-width:960px){[data-v=f] .c .pg-hero h1,[data-v=f] .c .lg h1{font-size:2.75rem;letter-spacing:-1.6px}}
+@media (min-width:961px){[data-v=f] .c .hero h1{text-wrap:wrap}}
+/* Lead, the paragraph under a page title */
+[data-v=f] .c .hero .lead,[data-v=f] .c .pg-hero .pg-intro,[data-v=f] .c .lg>.pg-intro,[data-v=f] .c .pg-sec>.pg-intro{font-size:var(--fs-lg);line-height:var(--lh-text);font-weight:var(--fw-regular);color:var(--muted-strong);max-width:var(--col-8)}
+[data-v=f] .c .hero .lead{margin:0}
+[data-v=f] .c .hero .tags{margin-top:var(--space-3)}
+/* H2, section titles */
+[data-v=f] .c main h2:not(.lg-sec h2),[data-v=f] .c .contact h2{font-size:var(--fs-h2);line-height:var(--lh-heading);letter-spacing:var(--ls-h2);font-weight:var(--fw-bold)}
+/* H3, card titles. Featured, project cards, the press quote, the Gràffica card, next cards */
+[data-v=f] .c .h3l,[data-v=f] .c .card h3,[data-v=f] .c .card .h3l,[data-v=f] .c .press blockquote,[data-v=f] .c .gr blockquote,[data-v=f] .c .gr .gr-title,[data-v=f] .c .next-t{font-size:var(--fs-h3);line-height:var(--lh-title);letter-spacing:var(--ls-h3);font-weight:var(--fw-bold)}
+/* H4, list rows and legal subsections */
+[data-v=f] .c .li h3,[data-v=f] .c .lg-sec h2{font-size:var(--fs-h4);line-height:var(--lh-ui);letter-spacing:var(--ls-h4);font-weight:var(--fw-bold)}
+/* H5, small item titles inside grids, timeline and certifications */
+[data-v=f] .c .pg-item h3,[data-v=f] .c .cert-grid .cert h3,[data-v=f] .c .pg-time h3{font-size:var(--fs-lg);line-height:var(--lh-ui);letter-spacing:var(--ls-h4);font-weight:var(--fw-bold)}
+/* Figures */
+[data-v=f] .c .stat b,[data-v=f] .c .st b,[data-v=f] .c .cs-results b,[data-v=f] .c .cs-stats b,[data-v=f] .c .bp-stats dt{font-size:var(--fs-figure);line-height:var(--lh-display);letter-spacing:var(--ls-display);font-weight:var(--fw-bold);color:var(--navy)}
+/* Quotes from people */
+[data-v=f] .c .voices .qc blockquote,[data-v=f] .c .quote blockquote,[data-v=f] .c .cs-quote{font-size:var(--fs-lg);line-height:var(--lh-quote);font-weight:var(--fw-medium);letter-spacing:var(--ls-text);color:var(--ink);text-wrap:pretty}
+/* Eyebrows. Hero role in ink, every other kicker and label in muted */
+[data-v=f] .c .hero .eyebrow{background:none;border:0;border-radius:0;padding:0;font-size:var(--fs-md);font-weight:var(--fw-semibold);letter-spacing:var(--ls-text);color:var(--ink)!important}
+[data-v=f] .c .kicker,[data-v=f] .c .head .kicker,[data-v=f] .c .label,[data-v=f] .c .next-k{font-size:var(--fs-sm);line-height:var(--lh-sm);font-weight:var(--fw-semibold);letter-spacing:var(--ls-text)}
+/* Section subtitle and body */
+[data-v=f] .c .head p.sub,[data-v=f] .c .pg-sec>p.sub,[data-v=f] .c .next-d{font-size:var(--fs-md);line-height:var(--lh-text);font-weight:var(--fw-regular)}
+/* Contact address */
+[data-v=f] .c .contact .ce-addr{font-size:var(--fs-h4);line-height:var(--lh-ui);letter-spacing:var(--ls-h4);font-weight:var(--fw-semibold)}
