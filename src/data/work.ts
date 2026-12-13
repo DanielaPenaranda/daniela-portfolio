@@ -54,10 +54,8 @@ export const work: WorkItem[] = [
   {
     kind: 'row',
     title: 'From 10 to 80 clients with a new dashboard',
-    href: 'https://medium.com/poool-stories/designing-the-new-poool-dashboard-be3093b36c76',
+    href: '/work/publisher-dashboard/',
     rowMeta: 'Head of Design · Poool · Media SaaS',
-    linkLabel: 'Read on Medium',
-    external: true,
   },
   {
     kind: 'row',
@@ -109,10 +107,8 @@ export const workEs: WorkItem[] = [
   {
     kind: 'row',
     title: 'De 10 a 80 clientes con un nuevo panel',
-    href: 'https://medium.com/uxenespanol/dise%C3%B1ando-el-nuevo-dashboard-poool-831d4c2c79d7',
+    href: '/es/proyectos/publisher-dashboard/',
     rowMeta: 'Head of Design · Poool · SaaS para medios',
-    linkLabel: 'Leer en Medium',
-    external: true,
   },
   {
     kind: 'row',
