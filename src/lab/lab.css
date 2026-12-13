@@ -44,3 +44,10 @@
 [data-v=f] .c .quote footer b{display:block;font-weight:700;color:var(--ink)}
 [data-v=f] .c .quote footer span{display:block;margin-top:4px;font-weight:400;color:var(--muted-strong)}
 [data-v=f] .c .quote footer span::before{content:none}
+
+/* F · hero rhythm (13 dic): a slightly smaller title so it breathes, the intro reads as one group with it, more air before the tags,
+   and a darker intro grey (ink-muted-strong #3F434A, 9.1:1 instead of 4.6:1) */
+[data-v=f] .c .hero h1{font-size:3.25rem;line-height:1.05;letter-spacing:-2px;margin:24px 0 16px}
+[data-v=f] .c .hero .lead{color:var(--muted-strong)}
+[data-v=f] .c .hero .tags{margin-top:40px}
+@media (max-width:960px){[data-v=f] .c .hero h1{font-size:2.375rem;letter-spacing:-1.2px}}
