@@ -1,8 +1,9 @@
 ---
 import Page from '../../../layouts/Page.astro';
+import { withoutNotes } from '../../../lib/notes';
 import body from '../../../fragments/es/work-real-time-tracking.html?raw';
 ---
 <Page title="Seguimiento en tiempo real · Caso de estudio · Daniela Peñaranda" description="Un cliente pidió una plataforma de pedidos. La investigación mostró el problema real dentro de la empresa, y rediseñamos el sistema de información del servicio." type="article" current="work" sub={{ client: "Ekino", name: "Seguimiento en tiempo real" }}>
-  <Fragment set:html={body} />
+  <Fragment set:html={withoutNotes(body)} />
 </Page>
 <script src="../../../scripts/case-index.js"></script>
