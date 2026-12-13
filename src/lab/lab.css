@@ -92,6 +92,8 @@
 [data-v=f] .c{--bg:#F5F5F5;overflow-x:clip}
 [data-v=f] .c:has(.hero){background:linear-gradient(to bottom,#F5F5F5 0,#F5F5F5 45%,var(--sage) 100%)}
 [data-v=f] .c .hero{isolation:isolate}
+/* home: header transparent at the top so the blurred smile runs behind it without a seam; it still turns sage on scroll */
+[data-v=f] .c:has(.hero) .nav:not(.is-scrolled){background-color:transparent;border-bottom-color:transparent}
 [data-v=f] .c .hero::before{content:"";position:absolute;z-index:-1;pointer-events:none;left:22%;top:-8%;width:min(110vw,1328px);aspect-ratio:2/1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='45 0 38 19'%3E%3Cpath fill='%23D3DFC6' d='M64.1 9.4C58.9 9.4 54.7 5.2 54.7 0H45.3C45.3 10.4 53.7 18.8 64.1 18.8C74.5 18.8 82.9 10.4 82.9 0H73.6C73.6 5.2 69.3 9.4 64.1 9.4Z'/%3E%3C/svg%3E") center/contain no-repeat;filter:blur(clamp(48px,7vw,104px));opacity:.9}
 /* the blur sits on the image itself (not on a mask), so the edges really dissolve */
 @media (prefers-reduced-motion:no-preference){
