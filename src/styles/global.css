@@ -384,10 +384,10 @@ header.nav>.wrap{position:relative}
 @keyframes up6{to{transform:translateY(-6px)}}
 @keyframes dn8{to{transform:translateY(8px)}}
 @supports (animation-timeline: scroll()){
- .nav:not(.is-scrolled){animation:hdr linear both;animation-timeline:scroll(root);animation-range:0 64px}
- .nav:not(.is-scrolled) .lg-arc{animation:arc linear both;animation-timeline:scroll(root);animation-range:0 64px}
- .nav:not(.is-scrolled) .lg-n,.nav:not(.is-scrolled) .lg-i{animation:up6 linear both;animation-timeline:scroll(root);animation-range:0 64px}
- .nav:not(.is-scrolled) .lg-a2{animation:dn8 linear both;animation-timeline:scroll(root);animation-range:0 64px}
+ .nav:not(.is-scrolled){animation-name:hdr;animation-timing-function:linear;animation-fill-mode:both;animation-duration:auto;animation-timeline:scroll(root);animation-range:0 64px}
+ .nav:not(.is-scrolled) .lg-arc{animation-name:arc;animation-timing-function:linear;animation-fill-mode:both;animation-duration:auto;animation-timeline:scroll(root);animation-range:0 64px}
+ .nav:not(.is-scrolled) .lg-n,.nav:not(.is-scrolled) .lg-i{animation-name:up6;animation-timing-function:linear;animation-fill-mode:both;animation-duration:auto;animation-timeline:scroll(root);animation-range:0 64px}
+ .nav:not(.is-scrolled) .lg-a2{animation-name:dn8;animation-timing-function:linear;animation-fill-mode:both;animation-duration:auto;animation-timeline:scroll(root);animation-range:0 64px}
 }
 .demo h2.dt{letter-spacing:0;line-height:1.4}
 .c .btn-p:hover,.c .contact .btn-p:hover,.c .btn-p.f-hover{background:var(--soft)!important;color:var(--ink)!important;box-shadow:inset 0 0 0 1px var(--ink)}
@@ -432,7 +432,7 @@ header.nav>.wrap{position:relative}
 .c .sub-sep{color:var(--muted)}
 .c .sub-case{font-weight:700;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
 @keyframes subin{to{max-height:45px;visibility:visible}}
-@supports (animation-timeline: scroll()){.c .subbar{animation:subin linear both;animation-timeline:scroll(root);animation-range:320px 380px}}
+@supports (animation-timeline: scroll()){.c .subbar{animation-name:subin;animation-timing-function:linear;animation-fill-mode:both;animation-duration:auto;animation-timeline:scroll(root);animation-range:320px 380px}}
 @supports not (animation-timeline: scroll()){.c .subbar{max-height:none;visibility:visible}}
 @media (prefers-reduced-motion:reduce){@supports (animation-timeline: scroll()){.c .subbar{animation-range:349px 350px}}}
 html:has(.subbar){scroll-padding-top:150px}
@@ -491,3 +491,24 @@ html:has(.subbar){scroll-padding-top:150px}
 .c .media-link:hover{text-decoration-thickness:2.5px}
 .c .media-link>span[aria-hidden]{display:inline-block;margin-left:4px}
 .c .media-link .i{vertical-align:-.1em}
+
+/* fallback without scroll-driven animations (older Safari, Firefox): header-state.js toggles these classes */
+.nav.js-scroll .subbar{max-height:0;visibility:hidden}
+.nav.js-scroll.sub-on .subbar{max-height:45px;visibility:visible}
+
+/* language selector: a disclosure (details/summary), not an ARIA menu. Native keyboard support; Escape and outside click close it (disclosure.js) */
+.c .langsel{position:relative}
+.c .langsel>summary{list-style:none;cursor:pointer;min-height:44px;display:inline-flex;align-items:center;gap:4px;padding:0 12px 0 14px;border-radius:999px;color:var(--muted);font-size:1rem;font-weight:500}
+.c .langsel>summary::-webkit-details-marker{display:none}
+.c .langsel>summary:hover,.c .langsel[open]>summary{color:var(--ink);background:var(--soft)}
+.c .langsel>summary .i{width:1.25em;height:1.25em}
+.c .langsel[open]>summary .i{transform:rotate(180deg)}
+.c .langsel-panel{position:absolute;right:0;top:calc(100% + 8px);min-width:200px;list-style:none;margin:0;padding:8px;background:var(--surf);border:1px solid var(--line);border-radius:20px;z-index:10}
+.c .links .langsel-panel a,.c .links .menu-panel .menu-lang a{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:44px;padding:0 14px;border-radius:14px;color:var(--ink);font-weight:500;text-decoration:none;background:none}
+.c .links .langsel-panel a:hover,.c .links .menu-panel .menu-lang a:hover{background:var(--soft)}
+.c .links .langsel-panel a[aria-current],.c .links .menu-panel .menu-lang a[aria-current]{font-weight:700;text-decoration:none;background:var(--soft)}
+.c .links .langsel-panel a span[aria-hidden],.c .links .menu-panel .menu-lang a span[aria-hidden]{visibility:visible;margin:0}
+.c .links .menu-panel .menu-lang-first{margin-top:8px;padding-top:8px;border-top:1px solid var(--line)}
+.c .links .menu-panel .menu-lang a{padding:0 16px;font-weight:600}
+.c .links .menu-panel .menu-lang a[aria-current]{font-weight:700}
+@media (max-width:960px){.c .langsel{display:none}}

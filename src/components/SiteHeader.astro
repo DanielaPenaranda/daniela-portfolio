@@ -19,6 +19,13 @@ const cur = (key: string) => (current === key ? 'page' : undefined);
 const workCurrent = current === 'work' ? 'true' : undefined;
 const resume = lang === 'es' ? site.resumeEs : site.resume;
 const otherHref = counterpart(Astro.url.pathname) ?? (lang === 'es' ? '/' : '/es/');
+// Both languages, current one first marked with aria-current and a check.
+const known = counterpart(Astro.url.pathname) !== undefined;
+const self = known ? Astro.url.pathname : lang === 'es' ? '/es/' : '/';
+const langs = [
+  { code: 'en', name: 'English', href: lang === 'en' ? self : otherHref },
+  { code: 'es', name: 'Español', href: lang === 'es' ? self : otherHref },
+];
 ---
 <a class="skip" href="#main">{t.skip}</a>
 <header class="nav">
@@ -29,7 +36,14 @@ const otherHref = counterpart(Astro.url.pathname) ?? (lang === 'es' ? '/' : '/es
       <a href={href('/about/', lang)} aria-current={cur('about')}>{t.about}</a>
       <a href={href('/speaking/', lang)} aria-current={cur('speaking')}>{t.speaking}</a>
       <a class="ext" href={resume} target="_blank" rel="noopener">{t.resume} <Icon name="outward" /><span class="sr">{t.newTab}</span></a>
-      <a class="lang-switch" href={otherHref} hreflang={t.other.code} lang={t.other.code}>{t.other.short}<span class="sr">, {t.other.name}</span></a>
+      <details class="langsel">
+        <summary><span>{t.self}</span><span class="sr">{t.changeLang}</span><Icon name="expand" /></summary>
+        <ul class="langsel-panel">
+          {langs.map((l) => (
+            <li><a href={l.href} lang={l.code} hreflang={l.code} aria-current={l.code === lang ? 'true' : undefined}>{l.name}{l.code === lang && <Icon name="check" />}</a></li>
+          ))}
+        </ul>
+      </details>
       <details class="menu">
         <summary class="btn btn-s"><span class="menu-open">{t.menu}</span><span class="menu-close">{t.close}</span></summary>
         <div class="menu-panel">
@@ -38,7 +52,9 @@ const otherHref = counterpart(Astro.url.pathname) ?? (lang === 'es' ? '/' : '/es
             <li><a href={href('/about/', lang)} aria-current={cur('about')}>{t.about}</a></li>
             <li><a href={href('/speaking/', lang)} aria-current={cur('speaking')}>{t.speaking}</a></li>
             <li><a href={resume} target="_blank" rel="noopener">{t.resume} <Icon name="outward" /><span class="sr">{t.newTab}</span></a></li>
-            <li><a href={otherHref} hreflang={t.other.code} lang={t.other.code}>{t.other.name}</a></li>
+            {langs.map((l, i) => (
+              <li class={i === 0 ? 'menu-lang menu-lang-first' : 'menu-lang'}><a href={l.href} lang={l.code} hreflang={l.code} aria-current={l.code === lang ? 'true' : undefined}>{l.name}{l.code === lang && <Icon name="check" />}</a></li>
+            ))}
           </ul>
         </div>
       </details>
