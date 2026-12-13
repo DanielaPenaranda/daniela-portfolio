@@ -130,7 +130,6 @@ html{scroll-padding-top:96px}
 .links a.ext span[aria-hidden]{visibility:visible}
 .foot a{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 .foot a:hover{color:var(--ink)}
-.foot a:visited{color:#4A4E8C}
 @media (max-width:960px),(max-height:520px){.nav{position:static}}
 @media print{.nav,.skip,.vis,.map,.stk,.arrow{display:none!important}
 .c{background:#fff;color:#000;font-size:12pt}.hero,.card.lead-card,.grid,.head,.qgrid,.stats,.contact{display:block}
