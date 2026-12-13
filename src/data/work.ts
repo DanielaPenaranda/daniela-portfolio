@@ -54,7 +54,7 @@ export const work: WorkItem[] = [
   {
     kind: 'row',
     title: 'From 10 to 80 clients with a new dashboard',
-    href: '#',
+    href: 'https://medium.com/poool-stories/designing-the-new-poool-dashboard-be3093b36c76',
     rowMeta: 'Head of Design · Poool · Media SaaS',
     linkLabel: 'Read on Medium',
     external: true,
@@ -62,7 +62,7 @@ export const work: WorkItem[] = [
   {
     kind: 'row',
     title: 'How we built Junipero, our open source design system',
-    href: '#',
+    href: 'https://medium.com/uxenespanol/c%C3%B3mo-dise%C3%B1ar-un-design-system-as%C3%AD-creamos-nosotros-junipero-f0430548b394',
     rowMeta: 'Head of Design · Poool · Media SaaS',
     linkLabel: 'Read on Medium',
     external: true,
