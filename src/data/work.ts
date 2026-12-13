@@ -109,16 +109,15 @@ export const workEs: WorkItem[] = [
   {
     kind: 'row',
     title: 'De 10 a 80 clientes con un nuevo panel',
-    href: '#',
+    href: 'https://medium.com/uxenespanol/dise%C3%B1ando-el-nuevo-dashboard-poool-831d4c2c79d7',
     rowMeta: 'Head of Design · Poool · SaaS para medios',
     linkLabel: 'Leer en Medium',
     external: true,
-    lang: { code: 'en', name: 'inglés' },
   },
   {
     kind: 'row',
     title: 'Cómo construimos Junipero, nuestro design system de código abierto',
-    href: '#',
+    href: 'https://medium.com/uxenespanol/c%C3%B3mo-dise%C3%B1ar-un-design-system-as%C3%AD-creamos-nosotros-junipero-f0430548b394',
     rowMeta: 'Head of Design · Poool · SaaS para medios',
     linkLabel: 'Leer en Medium',
     external: true,

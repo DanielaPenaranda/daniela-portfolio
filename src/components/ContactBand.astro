@@ -2,7 +2,8 @@
 import Icon from './Icon.astro';
 import { site } from '../data/site';
 import { langOf, ui } from '../i18n';
-const t = ui[langOf(Astro.url.pathname)];
+const lang = langOf(Astro.url.pathname);
+const t = ui[lang];
 ---
 <section class="contact" id="contact">
   <div>
@@ -12,6 +13,6 @@ const t = ui[langOf(Astro.url.pathname)];
   </div>
   <div class="cta-row">
     <a class="btn btn-p" href={`mailto:${site.email}`}>{site.email} <Icon name="outward" /><span class="sr">{t.emailApp}</span></a>
-    <a class="btn btn-li" href={site.linkedin} target="_blank" rel="noopener">LinkedIn <Icon name="outward" /><span class="sr">{t.newTab}</span></a>
+    <a class="btn btn-li" href={site.linkedin} target="_blank" rel="noopener" hreflang={lang === 'es' ? 'en' : undefined}>LinkedIn{lang === 'es' && <><span aria-hidden="true"> · </span><span class="sr">{t.in}</span>inglés</>} <Icon name="outward" /><span class="sr">{t.newTab}</span></a>
   </div>
 </section>
