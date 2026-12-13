@@ -1,0 +1,59 @@
+---
+// One layout for every page: language, title, description, canonical URL,
+// the card shown when the page is shared (Open Graph), favicons and structured data.
+interface Props {
+  title: string;
+  description: string;
+  image?: string;
+  type?: 'website' | 'article';
+  lang?: string;
+}
+const { title, description, image = '/og/default.png', type = 'website', lang = 'en' } = Astro.props;
+const site = Astro.site ?? new URL('https://danielapenaranda.vercel.app');
+const canonical = new URL(Astro.url.pathname, site).href;
+const ogImage = new URL(image, site).href;
+const person = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: 'Daniela Peñaranda',
+  jobTitle: 'Staff Product Designer',
+  url: site.href,
+  knowsLanguage: ['es', 'fr', 'en'],
+  knowsAbout: ['Product design', 'Product strategy', 'AI product design', 'Accessibility', 'Ethical design', 'Ecodesign'],
+};
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta name="author" content="Daniela Peñaranda" />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#F5F5F5" />
+
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+
+    <meta property="og:type" content={type} />
+    <meta property="og:site_name" content="Daniela Peñaranda" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Daniela Peñaranda, Staff Product Designer" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <script type="application/ld+json" set:html={JSON.stringify(person)} />
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>

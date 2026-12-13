@@ -1,0 +1,8 @@
+---
+import Base from '../layouts/Base.astro';
+import '../styles/pages/index.css';
+import body from '../fragments/index.html?raw';
+---
+<Base title={"Daniela Peñaranda · Staff Product Designer"} description={"Staff Product Designer. I help teams decide what to build and design accessible experiences from the start. Open to roles in Madrid, Barcelona or remote in Europe."} type={'website'}>
+  <Fragment set:html={body} />
+</Base>

@@ -1,0 +1,9 @@
+---
+import Base from '../../layouts/Base.astro';
+import '../../styles/pages/case.css';
+import body from '../../fragments/work-accessibility.html?raw';
+---
+<Base title={"Accessibility · Case study · Daniela Peñaranda"} description={"How I turned accessibility from individual knowledge into a shared practice across four product squads, with a ten-month plan."} type={'article'}>
+  <Fragment set:html={body} />
+</Base>
+<script src="../../scripts/case-index.js"></script>

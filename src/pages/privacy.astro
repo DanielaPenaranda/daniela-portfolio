@@ -1,0 +1,8 @@
+---
+import Base from '../layouts/Base.astro';
+import '../styles/pages/legal.css';
+import body from '../fragments/privacy.html?raw';
+---
+<Base title="Privacy · Daniela Peñaranda" description="No trackers, no analytics, no advertising cookies and no forms. What happens when you email me.">
+  <Fragment set:html={body} />
+</Base>

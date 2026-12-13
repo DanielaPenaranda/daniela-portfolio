@@ -1,0 +1,9 @@
+---
+import Base from '../../layouts/Base.astro';
+import '../../styles/pages/case.css';
+import body from '../../fragments/work-ai-voice-agent.html?raw';
+---
+<Base title={"AI voice agent · Case study · Daniela Peñaranda"} description={"An AI agent that called candidates in minutes. Faster, but it booked fewer meetings, so I recommended pausing it. The lessons became our AI principles."} type={'article'}>
+  <Fragment set:html={body} />
+</Base>
+<script src="../../scripts/case-index.js"></script>

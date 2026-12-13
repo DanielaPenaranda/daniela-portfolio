@@ -1,0 +1,8 @@
+---
+import Base from '../layouts/Base.astro';
+import '../styles/pages/speaking.css';
+import body from '../fragments/speaking.html?raw';
+---
+<Base title={"Speaking and teaching · Daniela Peñaranda"} description={"Talks, podcasts and communities on ethical, accessible and sustainable design, mostly in Spanish and French."} type={'website'}>
+  <Fragment set:html={body} />
+</Base>
