@@ -7,7 +7,7 @@ export const homeTestimonials: Testimonial[] = [
   { quote: 'What I value most is how she challenges the product: with rigour, clarity and a lot of kindness.', name: 'Oualid Abderrazek', role: 'CTO, OpenClassrooms, AI Product Strategist' },
   { quote: 'Your monthly analyses became our compass. Thanks to you, every month we knew where our candidates were getting stuck, and why.', name: 'Julien Bousquet', role: 'Product Director, OpenClassrooms', translated: 'French' },
   { quote: 'She knows how to challenge proposals with clear, direct and always constructive feedback, while staying very solution-oriented. Her high standards for quality, consistency and accessibility really move topics forward without slowing teams down.', name: 'Rémy Poncelet', role: 'Product Marketing Manager, OpenClassrooms', translated: 'French' },
-  { quote: 'You became our Accessibility Champion, you helped the other designers grow.', name: 'Mac Oosthuizen', role: 'Lead UX Designer, OpenClassrooms' },
+  { quote: 'She backs her ideas with research and working prototypes, and that is how she changes product decisions.', name: 'Mac Oosthuizen', role: 'Lead UX Designer, OpenClassrooms · my manager' },
   { quote: 'Through many design thinking workshops, she helped us turn complex, scattered things into simple ideas that everyone understood and could act on. The results were always there.', name: 'Maxime Moné', role: 'Co-founder of Poool', translated: 'French' },
 ];
 
@@ -18,6 +18,6 @@ export const homeTestimonialsEs: Testimonial[] = [
   { quote: 'Lo que más valoro es cómo cuestiona el producto. Con rigor, claridad y mucha amabilidad.', name: 'Oualid Abderrazek', role: 'CTO, OpenClassrooms, AI Product Strategist', translated: 'inglés' },
   { quote: 'Tus análisis mensuales se convirtieron en nuestra brújula. Gracias a ti, cada mes sabíamos dónde se atascaban nuestros candidatos, y por qué.', name: 'Julien Bousquet', role: 'Product Director, OpenClassrooms', translated: 'francés' },
   { quote: 'Sabe cuestionar las propuestas con un feedback claro, directo y siempre constructivo, sin dejar de estar muy orientada a soluciones. Su exigencia en calidad, coherencia y accesibilidad hace avanzar de verdad los temas sin frenar a los equipos.', name: 'Rémy Poncelet', role: 'Product Marketing Manager, OpenClassrooms', translated: 'francés' },
-  { quote: 'Te convertiste en nuestra Accessibility Champion, hiciste crecer al resto de diseñadores.', name: 'Mac Oosthuizen', role: 'Lead UX Designer, OpenClassrooms', translated: 'francés' },
+  { quote: 'Respalda sus ideas con investigación y prototipos funcionales, y así es como cambia las decisiones de producto.', name: 'Mac Oosthuizen', role: 'Lead UX Designer, OpenClassrooms · mi manager', translated: 'inglés' },
   { quote: 'En muchos talleres de design thinking nos ayudó a convertir cosas complejas y dispersas en ideas sencillas que todos entendían y podían aplicar. Los resultados siempre estaban ahí.', name: 'Maxime Moné', role: 'Cofundador de Poool', translated: 'francés' },
 ];
