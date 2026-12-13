@@ -48,3 +48,13 @@
 @media (prefers-reduced-motion:reduce){[data-v] .c *,[data-v] .c *::before,[data-v] .c *::after{animation:none!important;transition:none!important}}
 [data-v=c] .c .hero{grid-template-columns:1fr}
 [data-v=c] .c .hero h1{max-width:16ch}
+
+/* ---------- D · Actual + Hablemos en negro (sin sonrisa) ---------- */
+[data-v=d] .c .contact{background:var(--ink)!important;color:#fff!important}
+[data-v=d] .c .contact h2{color:#fff!important}
+[data-v=d] .c .contact p,[data-v=d] .c .contact .kicker{color:#D7DBD0!important}
+[data-v=d] .c .contact .dot{box-shadow:0 0 0 4px rgba(46,158,106,.35)}
+[data-v=d] .c .contact .btn-p{background:#fff!important;color:var(--ink)!important;box-shadow:none!important}
+[data-v=d] .c .contact .btn-li{background:transparent!important;color:#fff!important;border:1px solid #fff!important}
+[data-v=d] .c .contact .btn-p:hover,[data-v=d] .c .contact .btn-li:hover,[data-v=d] .c .contact .copy-email.is-done{background:var(--sage)!important;color:var(--ink)!important;border-color:var(--sage)!important}
+[data-v=d] .c .contact a:focus-visible,[data-v=d] .c .contact button:focus-visible{outline-color:#fff!important;box-shadow:0 0 0 2px var(--ink)!important}
