@@ -1,10 +1,12 @@
 ---
 import Icon from '../Icon.astro';
 import type { WorkItem } from '../../data/work';
+import { langOf, ui } from '../../i18n';
 // Linked card for a case study. The whole card is clickable through the "Read the case" link,
 // which keeps one accessible name: the case title.
 interface Props { item: WorkItem }
 const { item } = Astro.props;
 const lead = item.kind === 'lead';
+const t = ui[langOf(Astro.url.pathname)];
 ---
-<li class={lead ? 'cell cell-lead' : 'cell'}><article class={lead ? 'card lift lead-card' : 'card lift'}><div class="vis ph-img" aria-hidden="true"><span>{item.visual}</span></div><div class="body"><p class="meta">{item.meta}</p>{lead ? <h3 class="h3l">{item.title}</h3> : <h3>{item.title}</h3>}<p>{item.summary}</p>{item.stat && <div class="stat"><b>{item.stat.value}</b><span>{item.stat.label}</span></div>}<p class="role"><b>My role.</b> {item.role}</p><a class="more" href={item.href}>{item.linkLabel ?? 'Read the case'}<span class="sr">: {item.title}</span> <span class="arrow" aria-hidden="true"><Icon name="forward" raw /></span></a></div></article></li>
+<li class={lead ? 'cell cell-lead' : 'cell'}><article class={lead ? 'card lift lead-card' : 'card lift'}><div class="vis ph-img" aria-hidden="true"><span>{item.visual}</span></div><div class="body"><p class="meta">{item.meta}</p>{lead ? <h3 class="h3l">{item.title}</h3> : <h3>{item.title}</h3>}<p>{item.summary}</p>{item.stat && <div class="stat"><b>{item.stat.value}</b><span>{item.stat.label}</span></div>}<p class="role"><b>{t.myRole}</b> {item.role}</p><a class="more" href={item.href}>{item.linkLabel ?? t.readCase}<span class="sr">: {item.title}</span> <span class="arrow" aria-hidden="true"><Icon name="forward" raw /></span></a></div></article></li>

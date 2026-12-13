@@ -1,6 +1,8 @@
 ---
 import type { Testimonial } from '../../data/testimonials';
+import { langOf, ui } from '../../i18n';
 interface Props { t: Testimonial }
 const { t } = Astro.props;
+const u = ui[langOf(Astro.url.pathname)];
 ---
-<figure class="qc" style="margin:0"><blockquote>“{t.quote}”</blockquote><figcaption class="who"><span>{t.name}<small>{t.role}{t.translated && ` · translated from ${t.translated}`}</small></span></figcaption></figure>
+<figure class="qc" style="margin:0"><blockquote>“{t.quote}”</blockquote><figcaption class="who"><span>{t.name}<small>{t.role}{t.translated && u.translated(t.translated)}</small></span></figcaption></figure>

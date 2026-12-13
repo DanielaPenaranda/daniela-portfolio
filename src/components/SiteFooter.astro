@@ -1,12 +1,15 @@
 ---
 import Icon from './Icon.astro';
+import { langOf, href, ui } from '../i18n';
+const lang = langOf(Astro.url.pathname);
+const t = ui[lang];
 ---
 <footer class="foot wrap">
-  <span>Designed by me, built with Claude Code. Free of trackers.</span>
-  <nav aria-label="Footer">
-    <a href="/legal/">Legal</a>
-    <a href="/privacy/">Privacy</a>
-    <a href="/accessibility-ecodesign/">Accessibility &amp; Ecodesign</a>
-    <a href="#top">Back to top <Icon name="up" /></a>
+  <span>{t.footer}</span>
+  <nav aria-label={t.footerNav}>
+    <a href={href('/legal/', lang)}>{t.legal}</a>
+    <a href={href('/privacy/', lang)}>{t.privacy}</a>
+    <a href={href('/accessibility-ecodesign/', lang)}>{t.a11y}</a>
+    <a href="#top">{t.top} <Icon name="up" /></a>
   </nav>
 </footer>

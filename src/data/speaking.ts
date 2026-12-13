@@ -206,3 +206,21 @@ export const podcasts: MediaItem[] = [
     "url": ""
   }
 ];
+
+// Spanish page, derived from the lists above: dates in Spanish, place names adapted,
+// and no gloss when the title is already in Spanish. Links (url) are shared.
+const months: Record<string, string> = { January: 'enero', February: 'febrero', March: 'marzo', April: 'abril', May: 'mayo', June: 'junio', July: 'julio', August: 'agosto', September: 'septiembre', October: 'octubre', November: 'noviembre', December: 'diciembre' };
+const places: Record<string, string> = {
+  'Ethical Shift, Seville': 'Ethical Shift, Sevilla',
+  'Universidad CEDIM, The School of Design, Mexico': 'Universidad CEDIM, The School of Design, México',
+  'Píldoras UX · TribUX community': 'Píldoras UX · comunidad TribUX',
+  'BDX / IO, Bordeaux': 'BDX / IO, Burdeos',
+  'CLAU · Latin American Congress of Accessibility and Usability': 'CLAU · Congreso Latinoamericano de Accesibilidad y Usabilidad',
+};
+const glossEs: Record<string, string> = { 'UX designer, le médiateur': 'El diseñador UX como mediador' };
+const toEs = (r: MediaItem): MediaItem => {
+  const [m, y] = r.date.split(' ');
+  return { ...r, date: `${months[m] ?? m} de ${y}`, where: places[r.where] ?? r.where, gloss: r.titleLang === 'es' ? '' : (glossEs[r.title] ?? r.gloss) };
+};
+export const talksEs = talks.map(toEs);
+export const podcastsEs = podcasts.map(toEs);

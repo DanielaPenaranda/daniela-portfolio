@@ -69,3 +69,58 @@ export const work: WorkItem[] = [
     lang: { code: 'es', name: 'Spanish' },
   },
 ];
+
+// Spanish home page. Same order and links as above (links to case studies are rewritten to /es/ by the page).
+export const workEs: WorkItem[] = [
+  {
+    kind: 'lead',
+    title: 'De las candidaturas automáticas a candidatos con el control',
+    href: '/es/proyectos/candidate-matching/',
+    meta: 'OpenClassrooms · EdTech',
+    summary: 'Los candidatos enviaban más candidaturas que nunca y recibían menos respuestas. Con el equipo arreglé la base del recorrido, y después demostré por qué la automatización perjudicaba los matches. La dirección cambió el rumbo del producto.',
+    stat: { value: '77 % → 83,5 %', label: 'satisfacción con la experiencia de matching en 2025, un resultado de equipo' },
+    role: 'Staff Product Designer. Lideré la investigación y el diseño de la nueva experiencia.',
+    visual: 'Captura · Matching de candidatos',
+  },
+  {
+    kind: 'card',
+    title: 'Saber cuándo debe parar un agente de voz con IA',
+    href: '/es/proyectos/ai-voice-agent/',
+    meta: 'OpenClassrooms · EdTech',
+    summary: 'Los candidatos esperaban casi un día para recibir una primera llamada. El agente de IA llamaba en minutos, pero conseguía menos citas. Más rápido no era mejor.',
+    role: 'Staff Product Designer. Definí el diseño conversacional y los límites éticos, e hice las pruebas con la IA y con usuarios.',
+    visual: 'Captura · Agente de voz con IA',
+  },
+  {
+    kind: 'card',
+    title: 'Hacer de la accesibilidad un trabajo de todos',
+    href: '/es/proyectos/accessibility/',
+    meta: 'OpenClassrooms · EdTech',
+    summary: 'La accesibilidad dependía de lo que cada persona supiera. La convertí en una práctica compartida por cuatro squads de producto y los equipos de su alrededor.',
+    role: 'Staff Product Designer. Inicié y lideré la práctica de accesibilidad en cuatro squads.',
+    visual: 'Captura · Práctica de accesibilidad',
+  },
+  {
+    kind: 'row',
+    title: 'Seguimiento en tiempo real de más de 1.000 pedidos diarios',
+    href: '/es/proyectos/real-time-tracking/',
+    rowMeta: 'Lead Product Designer · Team UX para Ekino · Transporte y logística',
+  },
+  {
+    kind: 'row',
+    title: 'De 10 a 80 clientes con un nuevo panel',
+    href: '#',
+    rowMeta: 'Head of Design · Poool · SaaS para medios',
+    linkLabel: 'Leer en Medium',
+    external: true,
+    lang: { code: 'en', name: 'inglés' },
+  },
+  {
+    kind: 'row',
+    title: 'Cómo construimos Junipero, nuestro design system de código abierto',
+    href: '#',
+    rowMeta: 'Head of Design · Poool · SaaS para medios',
+    linkLabel: 'Leer en Medium',
+    external: true,
+  },
+];

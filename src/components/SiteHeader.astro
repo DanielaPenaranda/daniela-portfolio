@@ -2,6 +2,7 @@
 import Logo from './Logo.astro';
 import Icon from './Icon.astro';
 import { site } from '../data/site';
+import { langOf, counterpart, href, ui } from '../i18n';
 // current: the page (or section, for cases) the visitor is in.
 // On the home page Work jumps down to the cases (#work) and shows ↓. Elsewhere it is a plain link.
 // sub: on case studies, the bar that appears under the header after scrolling.
@@ -10,38 +11,44 @@ interface Props {
   sub?: { client: string; name: string };
 }
 const { current = null, sub } = Astro.props;
+const lang = langOf(Astro.url.pathname);
+const t = ui[lang];
 const home = current === 'home';
-const workHref = home ? '#work' : '/#work';
-const cur = (key: string) => (current === key ? 'page' : current === 'work' && key === 'work' ? 'true' : undefined);
+const workHref = home ? '#work' : href('/#work', lang);
+const cur = (key: string) => (current === key ? 'page' : undefined);
 const workCurrent = current === 'work' ? 'true' : undefined;
+const resume = lang === 'es' ? site.resumeEs : site.resume;
+const otherHref = counterpart(Astro.url.pathname) ?? (lang === 'es' ? '/' : '/es/');
 ---
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main">{t.skip}</a>
 <header class="nav">
   <div class="wrap">
-    <a class="logo" href="/" aria-label="Daniela Peñaranda, home"><Logo /></a>
-    <nav aria-label="Main navigation" class="links">
-      <a href={workHref} aria-current={workCurrent}>Work{home && <> <Icon name="down" /></>}</a>
-      <a href="/about/" aria-current={cur('about')}>About</a>
-      <a href="/speaking/" aria-current={cur('speaking')}>Speaking and teaching</a>
-      <a class="ext" href={site.resume} target="_blank" rel="noopener">Résumé (PDF) <Icon name="outward" /><span class="sr">, opens in a new tab</span></a>
+    <a class="logo" href={href('/', lang)} aria-label={t.home}><Logo /></a>
+    <nav aria-label={t.mainNav} class="links">
+      <a href={workHref} aria-current={workCurrent}>{t.work}{home && <> <Icon name="down" /></>}</a>
+      <a href={href('/about/', lang)} aria-current={cur('about')}>{t.about}</a>
+      <a href={href('/speaking/', lang)} aria-current={cur('speaking')}>{t.speaking}</a>
+      <a class="ext" href={resume} target="_blank" rel="noopener">{t.resume} <Icon name="outward" /><span class="sr">{t.newTab}</span></a>
+      <a class="lang-switch" href={otherHref} hreflang={t.other.code} lang={t.other.code}>{t.other.short}<span class="sr">, {t.other.name}</span></a>
       <details class="menu">
-        <summary class="btn btn-s"><span class="menu-open">Menu</span><span class="menu-close">Close</span></summary>
+        <summary class="btn btn-s"><span class="menu-open">{t.menu}</span><span class="menu-close">{t.close}</span></summary>
         <div class="menu-panel">
           <ul>
-            <li><a href={workHref} aria-current={workCurrent}>Work{home && <> <Icon name="down" /></>}</a></li>
-            <li><a href="/about/" aria-current={cur('about')}>About</a></li>
-            <li><a href="/speaking/" aria-current={cur('speaking')}>Speaking and teaching</a></li>
-            <li><a href={site.resume} target="_blank" rel="noopener">Résumé (PDF) <Icon name="outward" /><span class="sr">, opens in a new tab</span></a></li>
+            <li><a href={workHref} aria-current={workCurrent}>{t.work}{home && <> <Icon name="down" /></>}</a></li>
+            <li><a href={href('/about/', lang)} aria-current={cur('about')}>{t.about}</a></li>
+            <li><a href={href('/speaking/', lang)} aria-current={cur('speaking')}>{t.speaking}</a></li>
+            <li><a href={resume} target="_blank" rel="noopener">{t.resume} <Icon name="outward" /><span class="sr">{t.newTab}</span></a></li>
+            <li><a href={otherHref} hreflang={t.other.code} lang={t.other.code}>{t.other.name}</a></li>
           </ul>
         </div>
       </details>
-      <a class="btn btn-p" href="#contact" style="margin-left:8px;color:#fff">Let’s talk <Icon name="down" /></a>
+      <a class="btn btn-p" href="#contact" style="margin-left:8px;color:#fff">{t.talk} <Icon name="down" /></a>
     </nav>
   </div>
   {sub && (
     <div class="subbar">
       <div class="wrap">
-        <a class="sub-back" href="/#work"><Icon name="back" /><span class="sr">Back to </span>Work</a>
+        <a class="sub-back" href={href('/#work', lang)}><Icon name="back" /><span class="sr">{t.backTo}</span>{t.work}</a>
         <span class="sub-sep" aria-hidden="true">·</span><span class="sub-client">{sub.client}</span>
         <span class="sub-sep" aria-hidden="true">·</span><span class="sub-case">{sub.name}</span>
       </div>

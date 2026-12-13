@@ -1,0 +1,11 @@
+---
+import Page from '../../layouts/Page.astro';
+import MediaRows from '../../components/content/MediaRows.astro';
+import { talksEs, podcastsEs } from '../../data/speaking';
+import p0 from '../../fragments/es/speaking-0.html?raw';
+import p1 from '../../fragments/es/speaking-1.html?raw';
+import p2 from '../../fragments/es/speaking-2.html?raw';
+---
+<Page title="Charlas y docencia · Daniela Peñaranda" description="Charlas, podcasts y comunidades sobre diseño ético, accesible y sostenible, sobre todo en español y francés." current="speaking">
+  <Fragment set:html={p0} /><MediaRows items={talksEs} /><Fragment set:html={p1} /><MediaRows items={podcastsEs} /><Fragment set:html={p2} />
+</Page>

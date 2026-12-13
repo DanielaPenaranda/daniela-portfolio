@@ -27,3 +27,11 @@ export const path: Step[] = [
     "text": "Art director in advertising, then digital art director in Spain. That foundation shaped my eye for craft and clear communication."
   }
 ];
+
+export const pathEs: Step[] = [
+  { when: '2024 a hoy', title: 'Staff Product Designer y referente de accesibilidad · OpenClassrooms', text: 'Una plataforma de formación en línea que prepara a las personas para nuevos empleos. Diseño el recorrido de inscripción, de la orientación al matching con empresas, con equipos en Francia y Estados Unidos. También lidero la accesibilidad y nuestros principios de IA en el equipo de producto.' },
+  { when: '2018 a 2024', title: 'Cofundadora y Lead Product Designer · Team UX', text: 'Un estudio de diseño UX y de producto en Burdeos, que trabajaba con startups, grupos internacionales e instituciones públicas. Lo cofundé y lideré el diseño de producto para más de 20 clientes de 15 sectores.' },
+  { when: '2017 a 2020', title: 'Head of Design · Poool', text: 'Una startup SaaS que crea muros de pago dinámicos para medios de comunicación. Lideré el rediseño del panel para editores mientras pasábamos de 10 a 80 clientes, y construí Junipero, un design system de código abierto, con el CTO.' },
+  { when: 'Desde 2014', title: 'Diseñadora UX/UI · Moonda', text: 'Un estudio que desarrolla productos digitales para sus clientes. Ayudé a que el UX y los componentes reutilizables formaran parte de su oferta.' },
+  { when: 'Desde 2003', title: 'Diseño gráfico y dirección de arte', text: 'Directora de arte en publicidad y después directora de arte digital en España. Esa base formó mi mirada para el oficio y la comunicación clara.' },
+];

@@ -1,14 +1,16 @@
 ---
 import Icon from '../Icon.astro';
 import type { MediaItem } from '../../data/speaking';
+import { langOf, ui } from '../../i18n';
 // Table rows for talks and podcasts. When a row has a url, its title becomes the link:
 // the link text names the talk, ↗ shows it leaves the site, and screen readers hear the language and the new tab.
 interface Props { items: MediaItem[] }
 const { items } = Astro.props;
-const languageName: Record<string, string> = { ES: 'Spanish', FR: 'French', EN: 'English' };
+const t = ui[langOf(Astro.url.pathname)];
+const languageName = t.languageName;
 ---
 <tbody role="rowgroup">{items.map((r) => (
 <tr role="row"><td role="cell">{r.url
-  ? <a class="media-link" href={r.url} target="_blank" rel="noopener" hreflang={r.titleLang}><span lang={r.titleLang}>{r.title}</span><Icon name="outward" /><span class="sr">, in {languageName[r.language] ?? r.language}, opens in a new tab</span></a>
-  : <span lang={r.titleLang}>{r.title}</span>}<span class="gloss">{r.gloss}</span></td><td role="cell">{r.where}</td><td role="cell">{r.date}</td><td role="cell">{r.language}</td></tr>
+  ? <a class="media-link" href={r.url} target="_blank" rel="noopener" hreflang={r.titleLang}><span lang={r.titleLang}>{r.title}</span><Icon name="outward" /><span class="sr">{t.in}{languageName[r.language] ?? r.language}{t.newTab}</span></a>
+  : <span lang={r.titleLang}>{r.title}</span>}{r.gloss && <span class="gloss">{r.gloss}</span>}</td><td role="cell">{r.where}</td><td role="cell">{r.date}</td><td role="cell">{r.language}</td></tr>
 ))}</tbody>
