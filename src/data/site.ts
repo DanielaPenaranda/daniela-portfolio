@@ -2,7 +2,7 @@
 export const site = {
   name: 'Daniela Peñaranda',
   email: 'danielapenaranda.designer@gmail.com',
-  linkedin: '#',
+  linkedin: 'https://www.linkedin.com/in/daniela-penaranda/',
   resume: '#',      // English résumé PDF
   resumeEs: '#',    // CV en español (PDF)
 };
