@@ -1,8 +1,9 @@
 ---
 import Page from '../../layouts/Page.astro';
+import { withoutNotes } from '../../lib/notes';
 import body from '../../fragments/work-accessibility.html?raw';
 ---
 <Page title={"Accessibility · Case study · Daniela Peñaranda"} description={"How I turned accessibility from individual knowledge into a shared practice across four product squads, with a ten-month plan."} type="article" current="work" sub={{ client: 'OpenClassrooms', name: 'Accessibility' }}>
-  <Fragment set:html={body} />
+  <Fragment set:html={withoutNotes(body)} />
 </Page>
 <script src="../../scripts/case-index.js"></script>
