@@ -13,6 +13,7 @@ const pairs: [string, string][] = [
   ['/work/ai-voice-agent/', '/es/proyectos/ai-voice-agent/'],
   ['/work/accessibility/', '/es/proyectos/accessibility/'],
   ['/work/real-time-tracking/', '/es/proyectos/real-time-tracking/'],
+  ['/work/publisher-dashboard/', '/es/proyectos/publisher-dashboard/'],
 ];
 const toEs = new Map(pairs);
 const toEn = new Map(pairs.map(([en, es]) => [es, en]));

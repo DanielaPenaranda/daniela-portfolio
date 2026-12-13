@@ -107,10 +107,8 @@ export const workEs: WorkItem[] = [
   {
     kind: 'row',
     title: 'De 10 a 80 clientes con un nuevo panel',
-    href: 'https://medium.com/uxenespanol/dise%C3%B1ando-el-nuevo-dashboard-poool-831d4c2c79d7',
+    href: '/es/proyectos/publisher-dashboard/',
     rowMeta: 'Head of Design · Poool · SaaS para medios',
-    linkLabel: 'Leer en Medium',
-    external: true,
   },
   {
     kind: 'row',
