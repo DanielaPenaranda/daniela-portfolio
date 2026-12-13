@@ -58,3 +58,30 @@
 [data-v=d] .c .contact .btn-li{background:transparent!important;color:#fff!important;border:1px solid #fff!important}
 [data-v=d] .c .contact .btn-p:hover,[data-v=d] .c .contact .btn-li:hover,[data-v=d] .c .contact .copy-email.is-done{background:var(--sage)!important;color:var(--ink)!important;border-color:var(--sage)!important}
 [data-v=d] .c .contact a:focus-visible,[data-v=d] .c .contact button:focus-visible{outline-color:#fff!important;box-shadow:0 0 0 2px var(--ink)!important}
+
+/* ---------- E · Cotidiana: from "Inspiracion_cotidiana" (chocolate knit with coloured flecks, purple kale, kraft paper, eucalyptus, organic tech, dirty gradients).
+   Dark chocolate bands (header, hero, contact) over a kraft-cream page. Dark zones flip the tokens locally, so every component keeps its contrast. ---------- */
+[data-v=e] .c{--bg:#F4ECE1;--surf:#FFFBF5;--ink:#2B1B16;--muted:#6A5246;--muted-strong:#4C3329;--line:#E2D3C2;--soft:#EBDFD0;--sage:#DCE6E0;--navy:#5B2A86;--fx:#A8155A;--choc:#2B1B16;--cream:#F4ECE1;--lime:#D4F25A;
+  --flecks:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='10'%3E%3Cg stroke-width='4' stroke-linecap='round'%3E%3Cpath stroke='%23E0458F' d='M4 5h14'/%3E%3Cpath stroke='%23B48CFF' d='M30 5h8'/%3E%3Cpath stroke='%23D4F25A' d='M50 5h12'/%3E%3Cpath stroke='%23F4ECE1' d='M74 5h6'/%3E%3Cpath stroke='%23F08A4B' d='M92 5h14'/%3E%3Cpath stroke='%238FA8A0' d='M118 5h8'/%3E%3Cpath stroke='%23E0458F' d='M138 5h6'/%3E%3Cpath stroke='%23B48CFF' d='M156 5h16'/%3E%3C/g%3E%3C/svg%3E")}
+[data-v=e] .c .nav,[data-v=e] .c .hero,[data-v=e] .c .pg-hero,[data-v=e] .c .contact{--bg:#2B1B16;--sage:#2B1B16;--ink:#F4ECE1;--muted:#D2C4B6;--muted-strong:#E4D8CB;--surf:#3A2620;--soft:#4A3229;--line:#5E4337;color:var(--ink)}
+[data-v=e] .c .nav{border-bottom-color:#2B1B16!important}
+[data-v=e] .c .nav .btn-p{color:#2B1B16!important}
+[data-v=e] .c .hero,[data-v=e] .c .pg-hero{position:relative;isolation:isolate;background:#2B1B16;box-shadow:0 0 0 100vmax #2B1B16;clip-path:inset(0 -100vmax);padding-bottom:96px}
+[data-v=e] .c .hero::after,[data-v=e] .c .pg-hero::after{content:"";position:absolute;left:-100vmax;right:-100vmax;bottom:0;height:10px;background:var(--flecks) 0 0/180px 10px repeat-x;opacity:.9}
+[data-v=e] .c .hero::before{content:"";position:absolute;z-index:-1;right:-2%;top:10%;width:min(44vw,560px);aspect-ratio:1;border-radius:46% 54% 42% 58%/52% 44% 56% 48%;background:radial-gradient(circle at 34% 32%,#B48CFF,transparent 58%),radial-gradient(circle at 70% 58%,#E0458F,transparent 56%),radial-gradient(circle at 46% 84%,#F08A4B,transparent 58%),radial-gradient(circle at 20% 75%,#8FA8A0,transparent 50%);filter:blur(22px) saturate(1.1);opacity:.9;animation:lab-morph 20s ease-in-out infinite alternate}
+[data-v=e] .c h1,[data-v=e] .c h2,[data-v=e] .c .qc blockquote,[data-v=e] .c .stat b,[data-v=e] .c .st b{font-family:"Iowan Old Style","Charter","Palatino Linotype","Book Antiqua",Georgia,serif;letter-spacing:-.02em}
+[data-v=e] .c h1{font-weight:500;letter-spacing:-.035em}
+[data-v=e] .c h2{font-weight:500}
+[data-v=e] .c .kicker,[data-v=e] .c .label{color:var(--fx)!important;letter-spacing:.08em;text-transform:uppercase;font-size:.9375rem!important}
+[data-v=e] .c .hero .kicker,[data-v=e] .c .pg-hero .label,[data-v=e] .c .contact .kicker{color:var(--lime)!important}
+[data-v=e] .c .eyebrow{letter-spacing:.12em;text-transform:uppercase;background:transparent;border-color:var(--line)}
+[data-v=e] .c .tags li{background:transparent;border:1px solid #8A7062;color:var(--ink)}
+[data-v=e] .c .stat b,[data-v=e] .c .st b{color:var(--navy)}
+[data-v=e] .c .card,[data-v=e] .c .cell-row .li,[data-v=e] .c .qc{border-radius:24px 24px 24px 6px}
+[data-v=e] .c .contact{background:#2B1B16!important;position:relative;overflow:hidden}
+[data-v=e] .c .contact::before{content:"";position:absolute;left:0;right:0;top:0;height:10px;background:var(--flecks) 0 0/180px 10px repeat-x}
+[data-v=e] .c .contact .btn-p{background:var(--cream)!important;color:#2B1B16!important;box-shadow:none!important}
+[data-v=e] .c .contact .btn-li{background:transparent!important;color:var(--cream)!important;border:1px solid var(--cream)!important}
+[data-v=e] .c .contact .btn-p:hover,[data-v=e] .c .contact .btn-li:hover,[data-v=e] .c .contact .copy-email.is-done{background:var(--lime)!important;color:#2B1B16!important;border-color:var(--lime)!important}
+[data-v=e] .c .crumbs a,[data-v=e] .c .crumbs [aria-current]{color:var(--ink)}
+[data-v=e] .c{overflow-x:clip}
