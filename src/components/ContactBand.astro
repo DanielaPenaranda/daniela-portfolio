@@ -8,9 +8,12 @@ import { site } from '../data/site';
     <h2>Let’s talk</h2>
     <p><span class="dot" aria-hidden="true" style="display:inline-block;margin-right:10px"></span>{site.availability}</p>
   </div>
-  <div class="cta-row">
-    <a class="btn btn-p" href={`mailto:${site.email}`}>{site.email.split('@')[0]}@<wbr />{site.email.split('@')[1]} <Icon name="outward" /><span class="sr">, opens your email app</span></a>
-    <button class="btn btn-li copy-email" type="button" data-email={site.email} data-done="Copied" data-msg="Email address copied" hidden><span class="ce-ico"><Icon name="copy" /></span><span class="ce-ok"><Icon name="check" /></span><span class="ce-label">Copy email</span></button><span class="sr" role="status" aria-live="polite"></span>
-    <a class="btn btn-li" href={site.linkedin} target="_blank" rel="noopener">LinkedIn <Icon name="outward" /><span class="sr">, opens in a new tab</span></a>
+  <div class="cta">
+    <p class="ce-addr"><span class="sr">Email: </span>{site.email.split('@')[0]}@<wbr />{site.email.split('@')[1]}</p>
+    <div class="cta-row">
+      <button class="btn btn-p copy-email" type="button" data-email={site.email} data-done="Copied" data-msg="Email address copied" hidden><span class="ce-ico"><Icon name="copy" /></span><span class="ce-ok"><Icon name="check" /></span><span class="ce-label">Copy email</span></button><span class="sr" role="status" aria-live="polite"></span>
+      <a class="btn btn-li ce-mail" href={`mailto:${site.email}`}>Write to me <Icon name="outward" /><span class="sr">, opens your email app</span></a>
+    </div>
+    <a class="ce-li" href={site.linkedin} target="_blank" rel="noopener">LinkedIn <Icon name="outward" /><span class="sr">, opens in a new tab</span></a>
   </div>
 </section>
