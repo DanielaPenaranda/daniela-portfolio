@@ -26,5 +26,4 @@
 @media (max-width:900px){[data-v=f] .c .hero::before{left:10%;top:auto;bottom:-10%;width:130vw}}
 
 /* F · role above the title as plain text, not a chip: fewer pills next to Menu and Let's talk, clearer hierarchy (13 dic) */
-[data-v=f] .c .hero .eyebrow{background:none;border:0;border-radius:0;padding:0;gap:12px;font-size:1.125rem;font-weight:600;letter-spacing:0;color:var(--ink)!important}
-[data-v=f] .c .hero .eyebrow::before{content:"";flex:none;width:24px;height:2px;border-radius:2px;background:currentColor}
+[data-v=f] .c .hero .eyebrow{background:none;border:0;border-radius:0;padding:0;font-size:1.125rem;font-weight:600;letter-spacing:0;color:var(--ink)!important}
