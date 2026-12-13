@@ -22,9 +22,15 @@ npm run build    # static files in dist/
 - `src/layouts/Base.astro`: the document. Language, title, description, canonical URL, the card shown when a page is shared (Open Graph), favicons and structured data (schema.org Person).
 - `src/layouts/Page.astro`: every page. Skip link, header, main, contact band, footer.
 - `src/components/`: SiteHeader (current page, case sub-bar), ContactBand, SiteFooter, Logo, Icon.
-- `src/data/site.ts`: email, LinkedIn, résumé and availability, in one place.
+- `src/components/content/`: CaseCard, WorkRow, QuoteCard, Timeline, MediaRows.
+- `src/data/`: content as data, edited without touching markup.
+  - `site.ts`: email, LinkedIn, résumé and availability.
+  - `work.ts`: featured work on the home page (cards and rows).
+  - `testimonials.ts`: testimonials on the home page.
+  - `path.ts`: My path on the About page.
+  - `speaking.ts`: talks and podcasts. Add a `url` and the title becomes a link.
 - `src/styles/global.css`: one stylesheet for the whole site, cached once.
-- `src/fragments/`: main content of each page, ported from the design canvas. Next step: components for cards, rows, quotes, timeline.
+- `src/fragments/`: main content of each page, ported from the design canvas. Case study bodies stay as HTML for now.
 - `src/scripts/case-index.js`: "On this page" in case studies (current section, focus after a jump).
 - `public/`: favicons, Open Graph image, robots.txt.
 

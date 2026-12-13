@@ -1,0 +1,9 @@
+---
+import type { Step } from '../../data/path';
+// Career steps on a rail, one dot per step. The first (current) step has a filled dot (see global.css).
+interface Props { steps: Step[] }
+const { steps } = Astro.props;
+---
+<ol class="pg-time">
+{steps.map((s) => (<li><span class="when">{s.when}</span><div><h3>{s.title}</h3><p>{s.text}</p></div></li>))}
+</ol>

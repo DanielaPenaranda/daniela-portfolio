@@ -486,3 +486,8 @@ html:has(.subbar){scroll-padding-top:150px}
 .c .lg-sec a{text-decoration:underline;text-underline-offset:3px}
 .c .lg-list{margin:0;padding-left:1.25em}
 .c .lg-list li{margin:0 0 8px}
+/* talk and podcast titles that link to a recording */
+.c .media-link{display:inline;font-weight:inherit;color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1.5px}
+.c .media-link:hover{text-decoration-thickness:2.5px}
+.c .media-link>span[aria-hidden]{display:inline-block;margin-left:4px}
+.c .media-link .i{vertical-align:-.1em}

@@ -1,7 +1,11 @@
 ---
 import Page from '../layouts/Page.astro';
-import body from '../fragments/speaking.html?raw';
+import MediaRows from '../components/content/MediaRows.astro';
+import { talks, podcasts } from '../data/speaking';
+import p0 from '../fragments/speaking-0.html?raw';
+import p1 from '../fragments/speaking-1.html?raw';
+import p2 from '../fragments/speaking-2.html?raw';
 ---
-<Page title={"Speaking and teaching · Daniela Peñaranda"} description={"Talks, podcasts and communities on ethical, accessible and sustainable design, mostly in Spanish and French."} current="speaking">
-  <Fragment set:html={body} />
+<Page title="Speaking and teaching · Daniela Peñaranda" description="Talks, podcasts and communities on ethical, accessible and sustainable design, mostly in Spanish and French." current="speaking">
+  <Fragment set:html={p0} /><MediaRows items={talks} /><Fragment set:html={p1} /><MediaRows items={podcasts} /><Fragment set:html={p2} />
 </Page>
