@@ -48,10 +48,10 @@ const langs = [
         <summary class="btn btn-s"><span class="menu-open">{t.menu}</span><span class="menu-close">{t.close}</span></summary>
         <div class="menu-panel">
           <ul>
-            <li><a href={workHref} aria-current={workCurrent}>{t.work}{home && <> <Icon name="down" /></>}</a></li>
+            <li><a href={workHref} aria-current={workCurrent}>{t.work}</a></li>
             <li><a href={href('/about/', lang)} aria-current={cur('about')}>{t.about}</a></li>
             <li><a href={href('/speaking/', lang)} aria-current={cur('speaking')}>{t.speaking}</a></li>
-            <li><a href={resume} target="_blank" rel="noopener">{t.resume} <Icon name="outward" /><span class="sr">{t.newTab}</span></a></li>
+            <li><a class="menu-ext" href={resume} target="_blank" rel="noopener">{t.resume}<Icon name="outward" /><span class="sr">{t.newTab}</span></a></li>
             {langs.map((l, i) => (
               <li class={i === 0 ? 'menu-lang menu-lang-first' : 'menu-lang'}><a href={l.href} lang={l.code} hreflang={l.code} aria-current={l.code === lang ? 'true' : undefined}>{l.name}{l.code === lang && <Icon name="check" />}</a></li>
             ))}
