@@ -497,3 +497,10 @@ html:has(.subbar){scroll-padding-top:150px}
 /* fallback without scroll-driven animations (older Safari, Firefox): header-state.js toggles these classes */
 .nav.js-scroll .subbar{max-height:0;visibility:hidden}
 .nav.js-scroll.sub-on .subbar{max-height:45px;visibility:visible}
+
+/* Let's talk: smile from the logo, copy-email button */
+.contact h2 .smile{display:inline-block;width:.84em;height:.42em;margin:0 .2em 0 0;vertical-align:.12em}
+.copy-email{cursor:pointer;font-family:inherit;justify-content:center}
+.copy-email .ce-ico,.copy-email .ce-ok{display:inline-flex}.copy-email .ce-ok,.copy-email.is-done .ce-ico{display:none}.copy-email.is-done .ce-ok{display:inline-flex}
+.copy-email.is-done{background:var(--ink)!important;border-color:var(--ink)!important;color:#fff!important}
+[hidden]{display:none!important}
