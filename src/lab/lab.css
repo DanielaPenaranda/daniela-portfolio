@@ -72,3 +72,6 @@
 [data-v=f] .c .head p.sub,[data-v=f] .c .pg-sec>p.sub,[data-v=f] .c .next-d{font-size:var(--fs-md);line-height:var(--lh-text);font-weight:var(--fw-regular)}
 /* Contact address */
 [data-v=f] .c .contact .ce-addr{font-size:var(--fs-h4);line-height:var(--lh-ui);letter-spacing:var(--ls-h4);font-weight:var(--fw-semibold)}
+/* Titles never end on a single word: balanced lines for every title level (the home hero keeps its agreed breaks on desktop) */
+[data-v=f] .c main h1,[data-v=f] .c main h2,[data-v=f] .c main h3,[data-v=f] .c .next-t,[data-v=f] .c .gr .gr-title,[data-v=f] .c .press blockquote,[data-v=f] .c .gr blockquote{text-wrap:balance}
+@media (min-width:961px){[data-v=f] .c .hero h1{text-wrap:wrap}}
