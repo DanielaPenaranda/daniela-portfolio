@@ -27,3 +27,9 @@
 
 /* F · role above the title as plain text, not a chip: fewer pills next to Menu and Let's talk, clearer hierarchy (13 dic) */
 [data-v=f] .c .hero .eyebrow{background:none;border:0;border-radius:0;padding:0;font-size:1.125rem;font-weight:600;letter-spacing:0;color:var(--ink)!important}
+
+/* F · desktop nav hover (13 dic): with a transparent header the soft fill alone vanished on the light background.
+   Hover now looks like a secondary button: white fill + the secondary grey ring (#868991). Inset shadow, so nothing shifts. */
+@media (hover:hover){
+  [data-v=f] .c .links a:not(.btn):hover,[data-v=f] .c .links a[aria-current]:not(.btn):hover,[data-v=f] .c .langsel>summary:hover,[data-v=f] .c .langsel[open]>summary{background:var(--surf);box-shadow:inset 0 0 0 1px #868991}
+}
