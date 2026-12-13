@@ -44,6 +44,3 @@
 [data-v=f] .c .quote footer b{display:block;font-weight:700;color:var(--ink)}
 [data-v=f] .c .quote footer span{display:block;margin-top:4px;font-weight:400;color:var(--muted-strong)}
 [data-v=f] .c .quote footer span::before{content:none}
-
-/* F · hero intro (13 dic): balanced lines so the paragraph never ends on a short widow ("12 years."); "12 years" never splits */
-[data-v=f] .c .hero .lead{text-wrap:balance}
