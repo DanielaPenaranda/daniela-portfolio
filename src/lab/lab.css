@@ -175,3 +175,6 @@
 [data-v=m] .lab-certs .lab-certs-link{margin-top:var(--sp-40)}
 /* M · tags inside the principle cards keep the tag component, not the card rules */
 [data-v=m] .lab-props-m .tags li{display:inline-block;white-space:nowrap;background:var(--sage);border:0;border-radius:var(--r-pill);padding:var(--sp-8) var(--sp-16);gap:0;font-size:var(--fs-sm);font-weight:var(--fw-medium)}
+
+/* M · cards: role in the meta line, short summary, tags then the button at --sp-32 */
+[data-v=m] .c .lab-skills .tags{margin:var(--sp-16) 0 var(--sp-32)}
