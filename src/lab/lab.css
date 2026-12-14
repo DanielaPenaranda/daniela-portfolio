@@ -169,4 +169,4 @@
 [data-v=m] .lab-certs>p:first-child{margin:0;font-size:var(--fs-md);color:var(--ink);font-weight:var(--fw-medium)}
 [data-v=m] .lab-cert-logos{list-style:none;margin:var(--sp-24) 0 0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:var(--sp-24) var(--sp-40)}
 [data-v=m] .lab-cert-logos .logo{height:var(--sp-40);width:auto}
-[data-v=m] .lab-certs .tlink-row{margin-top:var(--sp-24)}
+[data-v=m] .lab-certs .lab-certs-link{margin-top:var(--sp-8)}
