@@ -60,3 +60,7 @@
 /* I: no sage smile, a soft lavender light at the top right instead */
 [data-v=i] .c .hero::before{display:none}
 [data-v=i] .c:has(.hero){background:radial-gradient(50% 45% at 100% 0,var(--lav),transparent 75%) no-repeat,var(--bg)}
+/* I: header on scroll stays white with a thin blush line, never sage */
+[data-v=i] .c .nav.is-scrolled{background:var(--surf);border-bottom:1px solid var(--blush-line)}
+@media (prefers-reduced-motion:no-preference){@supports (animation-timeline: scroll()){[data-v=i] .c .nav{animation-name:lab-i-hdr}}}
+@keyframes lab-i-hdr{to{background-color:var(--surf);border-bottom-color:var(--blush-line)}}
