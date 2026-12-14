@@ -1,6 +1,7 @@
 ---
 import Page from '../../layouts/Page.astro';
 import Timeline from '../../components/content/Timeline.astro';
+import HowIWork from '../../components/content/HowIWork.astro';
 import Icon from '../../components/Icon.astro';
 import { pathEs } from '../../data/path';
 import { site } from '../../data/site';
@@ -9,5 +10,5 @@ import p1 from '../../fragments/es/about-1.html?raw';
 import p2 from '../../fragments/es/about-2.html?raw';
 ---
 <Page title="Sobre mí · Daniela Peñaranda" description="Más de 12 años en diseño UX y de producto entre España, Francia y Estados Unidos. Cómo trabajo, la trayectoria que lo formó y lo que dicen mis colegas." current="about">
-  <Fragment set:html={p0} /><Timeline steps={pathEs} /><Fragment set:html={p1} /><a class="btn btn-s" href={site.resumeEs} download>Descargar mi CV (PDF, 80 KB) <Icon name="down" /></a><Fragment set:html={p2} />
+  <Fragment set:html={p0.split('<!--HOW-->')[0]} /><HowIWork lang="es" /><Fragment set:html={p0.split('<!--HOW-->')[1]} /><Timeline steps={pathEs} /><Fragment set:html={p1} /><a class="btn btn-s" href={site.resumeEs} download>Descargar mi CV (PDF, 80 KB) <Icon name="down" /></a><Fragment set:html={p2} />
 </Page>
