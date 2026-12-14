@@ -8,11 +8,9 @@ import { homeTestimonialsEs } from '../../data/testimonials';
 import heroWorkHead from '../../fragments/es/home-hero-work-head.html?raw';
 import voicesHead from '../../fragments/es/home-voices-head.html?raw';
 import speaking from '../../fragments/es/home-speaking.html?raw';
-import Pillars from '../../components/content/Pillars.astro';
-const [heroHtml, workHead] = heroWorkHead.split(/(?=<section class="sec">)/);
 ---
 <Page title="Daniela Peñaranda · Staff Product Designer" description="Staff Product Designer. Ayudo a los equipos a decidir qué construir y diseño experiencias accesibles desde el inicio. Abierta a roles en Madrid, Barcelona o en remoto." current="home">
-  <Fragment set:html={heroHtml} /><Pillars lang="es" /><Fragment set:html={workHead} /><ul class="grid work" aria-label="Casos de estudio y artículos">
+  <Fragment set:html={heroWorkHead} /><ul class="grid work" aria-label="Casos de estudio y artículos">
 {workEs.map((item) => (item.kind === 'row' ? <WorkRow item={item} /> : <CaseCard item={item} />))}
 </ul><Fragment set:html={voicesHead} /><div class="qgrid">{homeTestimonialsEs.map((t) => <QuoteCard t={t} />)}</div><Fragment set:html={speaking} />
 </Page>

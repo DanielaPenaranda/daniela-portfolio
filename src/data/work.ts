@@ -10,7 +10,6 @@ export interface WorkItem {
   stat?: { value: string; label: string }; // lead card only
   role?: string;          // cards: "My role." line
   visual?: string;        // cards: placeholder label until the real image
-  skills?: string[];      // cards: 2 or 3 key skills applied, shown as chips (same chip as the hero)
   rowMeta?: string;       // rows: Role · Company · Sector
   linkLabel?: string;     // default "Read the case"
   external?: boolean;
@@ -22,7 +21,6 @@ export const work: WorkItem[] = [
     kind: 'lead',
     title: 'From automated applications to candidates in control',
     href: '/work/candidate-matching/',
-    skills: ['Product discovery', 'User research', 'Product strategy'],
     meta: 'OpenClassrooms · EdTech',
     summary: 'Candidates were sending more applications than ever and hearing back less. With the team, I fixed the base of the journey, then showed why automation was hurting matches. Leadership changed the product direction.',
     stat: { value: '77% → 83.5%', label: 'satisfaction across the matching experience in 2025, a team result' },
@@ -33,7 +31,6 @@ export const work: WorkItem[] = [
     kind: 'card',
     title: 'Knowing when an AI voice agent should stop',
     href: '/work/ai-voice-agent/',
-    skills: ['AI product design', 'Conversation design', 'AI ethics'],
     meta: 'OpenClassrooms · EdTech',
     summary: 'Candidates waited almost a day for a first call. The AI agent called in minutes, but booked fewer meetings. Faster was not better.',
     role: 'Staff Product Designer. Set the conversation design and the ethical guardrails, and ran the AI and user tests.',
@@ -43,7 +40,6 @@ export const work: WorkItem[] = [
     kind: 'card',
     title: 'Making accessibility everyone’s job',
     href: '/work/accessibility/',
-    skills: ['Accessibility', 'Design leadership', 'Workshops'],
     meta: 'OpenClassrooms · EdTech',
     summary: 'Accessibility depended on what each person happened to know. I turned it into a shared practice across four product squads and the teams around them.',
     role: 'Staff Product Designer. Started and led the accessibility practice across four squads.',
@@ -78,7 +74,6 @@ export const workEs: WorkItem[] = [
     kind: 'lead',
     title: 'De las candidaturas automáticas a candidatos con el control',
     href: '/es/proyectos/candidate-matching/',
-    skills: ['Product discovery', 'Investigación con usuarios', 'Estrategia de producto'],
     meta: 'OpenClassrooms · EdTech',
     summary: 'Los candidatos enviaban más candidaturas que nunca y recibían menos respuestas. Con el equipo arreglé la base del recorrido, y después demostré por qué la automatización perjudicaba los matches. La dirección cambió el rumbo del producto.',
     stat: { value: '77 % → 83,5 %', label: 'satisfacción con la experiencia de matching en 2025, un resultado de equipo' },
@@ -89,7 +84,6 @@ export const workEs: WorkItem[] = [
     kind: 'card',
     title: 'Saber cuándo debe parar un agente de voz con IA',
     href: '/es/proyectos/ai-voice-agent/',
-    skills: ['Diseño de producto con IA', 'Diseño conversacional', 'Ética de la IA'],
     meta: 'OpenClassrooms · EdTech',
     summary: 'Los candidatos esperaban casi un día para recibir una primera llamada. El agente de IA llamaba en minutos, pero conseguía menos citas. Más rápido no era mejor.',
     role: 'Staff Product Designer. Definí el diseño conversacional y los límites éticos, e hice las pruebas con la IA y con usuarios.',
@@ -99,7 +93,6 @@ export const workEs: WorkItem[] = [
     kind: 'card',
     title: 'Hacer de la accesibilidad un trabajo de todos',
     href: '/es/proyectos/accessibility/',
-    skills: ['Accesibilidad', 'Liderazgo de diseño', 'Talleres'],
     meta: 'OpenClassrooms · EdTech',
     summary: 'La accesibilidad dependía de lo que cada persona supiera. La convertí en una práctica compartida por cuatro squads de producto y los equipos de su alrededor.',
     role: 'Staff Product Designer. Inicié y lideré la práctica de accesibilidad en cuatro squads.',
