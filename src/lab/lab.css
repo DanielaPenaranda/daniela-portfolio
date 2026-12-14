@@ -76,3 +76,6 @@
 [data-v=k] .c:has(.hero){background:var(--bg)}
 [data-v=k] .c .voices .qc{background:var(--sage)}
 [data-v=k] .c .foot{border-top:0}
+/* K: the Featured work band in a lighter, background sage, softer than tags and testimonials */
+[data-v=k] .c{--sage-soft:#F0F4EC}
+[data-v=k] .c .sec:has(#work){background:var(--sage-soft);box-shadow:0 0 0 100vmax var(--sage-soft)}
