@@ -669,3 +669,5 @@ html:has(.subbar){scroll-padding-top:150px}
 .cs-quotes{display:grid;gap:var(--sp-16);margin-top:var(--sp-40)}
 .c .cs-quotes .cs-quote{margin:0;padding:var(--sp-24);font-size:var(--fs-md);display:flex;flex-direction:column;justify-content:space-between}
 @media (min-width:961px){.cs-quotes{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:641px){.c .cs-results:has(>div:nth-child(4):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1101px){.c .cs-results:has(>div:nth-child(4):last-child){grid-template-columns:repeat(4,minmax(0,1fr))}}
