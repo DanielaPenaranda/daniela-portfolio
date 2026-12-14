@@ -3,6 +3,7 @@ import Page from '../layouts/Page.astro';
 import CaseCard from '../components/content/CaseCard.astro';
 import WorkRow from '../components/content/WorkRow.astro';
 import QuoteCard from '../components/content/QuoteCard.astro';
+import HowIWork from '../components/content/HowIWork.astro';
 import { work } from '../data/work';
 import { homeTestimonials } from '../data/testimonials';
 import heroWorkHead from '../fragments/home-hero-work-head.html?raw';
@@ -12,5 +13,5 @@ import speaking from '../fragments/home-speaking.html?raw';
 <Page title="Daniela Peñaranda · Staff Product Designer" description="Staff Product Designer. I help teams decide what to build and design accessible experiences from the start. Open to roles in Madrid, Barcelona or remote in Europe." current="home">
   <Fragment set:html={heroWorkHead} /><ul class="grid work" aria-label="Case studies and articles">
 {work.map((item) => (item.kind === 'row' ? <WorkRow item={item} /> : <CaseCard item={item} />))}
-</ul><Fragment set:html={voicesHead} /><div class="qgrid">{homeTestimonials.map((t) => <QuoteCard t={t} />)}</div><Fragment set:html={speaking} />
+</ul><Fragment set:html="</section>" /><HowIWork /><Fragment set:html={voicesHead.replace(/^\s*<\/section>/, '')} /><div class="qgrid">{homeTestimonials.map((t) => <QuoteCard t={t} />)}</div><Fragment set:html={speaking} />
 </Page>

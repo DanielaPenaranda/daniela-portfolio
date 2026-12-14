@@ -639,3 +639,24 @@ html:has(.subbar){scroll-padding-top:150px}
 @media (min-width:961px){.c .cs-main .cs-stats.cs-stats-2,.c .pg-hero .cs-results.cs-stats-2{grid-template-columns:repeat(2,minmax(0,1fr))}}
 /* Two paragraphs in one item (14 dic) */
 .pg-item p+p{margin-top:var(--sp-12)}
+/* Home 14 dic (lab option M): principles under the work, skills as tags in the case cards, key phrase of each testimonial in bold, community and learning */
+.how ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:var(--sp-24)}
+.how li{background:var(--surf);border:1px solid var(--line);border-radius:var(--r-card);padding:var(--sp-32);display:flex;flex-direction:column;gap:var(--sp-16)}
+.how-ico{width:var(--sp-48);height:var(--sp-48);border-radius:50%;background:var(--sage);display:inline-flex;align-items:center;justify-content:center;color:var(--ink)}
+.how h3{margin:0;font-size:var(--fs-h3);line-height:var(--lh-title);letter-spacing:var(--ls-h3);font-weight:var(--fw-bold);text-wrap:balance}
+.how p{margin:0;color:var(--ink)}
+@media (max-width:1200px){.how ul{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.how ul{grid-template-columns:1fr}.how li{padding:var(--sp-24)}}
+.skills .tags{margin-top:var(--sp-12)}
+.q-key{font-weight:var(--fw-bold)}
+@media (min-width:961px){.community .stats-4{grid-template-columns:repeat(4,1fr)}}
+@media (min-width:641px) and (max-width:960px){.community .stats-4{grid-template-columns:repeat(2,1fr)}}
+.learn{margin-top:var(--gap);background:var(--surf);border:1px solid var(--line);border-radius:var(--r-card);padding:var(--sp-40)}
+.learn>p{margin:var(--sp-12) 0 0;color:var(--ink)}
+.learn-logos{list-style:none;margin:var(--sp-24) 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,calc(var(--sp-80) * 2)));gap:var(--sp-12)}
+.learn-logos li{display:flex;align-items:center;justify-content:center;height:var(--sp-64)}
+.learn-logos .logo{height:auto;max-width:100%}
+.learn .learn-link{margin-top:var(--sp-40)}
+@media (max-width:960px){.learn-logos{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:640px){.learn{padding:var(--sp-24)}}
+@media (max-width:480px){.learn-logos{grid-template-columns:repeat(2,minmax(0,1fr))}}
