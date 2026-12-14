@@ -3,38 +3,34 @@
 
 @media (prefers-reduced-motion:reduce){[data-v] .c *,[data-v] .c *::before,[data-v] .c *::after{animation:none!important;transition:none!important}}
 
-/* Options I, J and K (14 dic) share one structure and type (inspired by NN/g course pages: headings medium, cards regular,
+/* Option K (14 dic; I and J retired the same day) uses one structure and type (inspired by NN/g course pages: headings medium, cards regular,
    big regular lead, propositions with original icons, a full width band behind Featured work, flat blocks for quotes and figures).
    Each option only sets the semantic tokens below; every rule reads them. No loose values in the rules. */
 .lab-props{display:none}
-/* I · Inspiración NN/g. Colours sampled from her nngroup.com screenshots */
-[data-v=i] .c{--o-bg:#fff;--o-brown:#725252;--o-brown-deep:#3C1416;--o-on-brown:#E9D3D3;--o-accent:#E8E1FD;--o-accent-line:#B5A3F3;--o-accent-ink:#483594;--o-band:#F4EDED;--o-chip:#F4EDED;--o-card-line:#DAC6C6;--o-quote:#F7DE96;--o-quote-r:40px;--o-stat:#F4EDED;--o-foot-bg:#261212;--o-foot-ink:var(--on-dark);--o-foot-line:transparent;--o-nav:var(--surf);--o-nav-line:#DAC6C6;--o-smile:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='45 0 38 19'%3E%3Cpath fill='%23D2C6FA' d='M64.1 9.4C58.9 9.4 54.7 5.2 54.7 0H45.3C45.3 10.4 53.7 18.8 64.1 18.8C74.5 18.8 82.9 10.4 82.9 0H73.6C73.6 5.2 69.3 9.4 64.1 9.4Z'/%3E%3C/svg%3E")}
-/* J · Mezcla. I with sage instead of lavender, sand testimonials, light footer */
-[data-v=j] .c{--o-bg:#fff;--o-brown:#725252;--o-brown-deep:#3C1416;--o-on-brown:#E9D3D3;--o-accent:var(--sage);--o-accent-line:var(--sage-line);--o-accent-ink:var(--sage-ink);--o-band:#F4EDED;--o-chip:#F4EDED;--o-card-line:#DAC6C6;--o-quote:#F2EADF;--o-quote-r:40px;--o-stat:#F4EDED;--o-foot-bg:transparent;--o-foot-ink:var(--muted);--o-foot-line:#DAC6C6;--o-nav:var(--surf);--o-nav-line:#DAC6C6;--o-smile:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='45 0 38 19'%3E%3Cpath fill='%23D3DFC6' d='M64.1 9.4C58.9 9.4 54.7 5.2 54.7 0H45.3C45.3 10.4 53.7 18.8 64.1 18.8C74.5 18.8 82.9 10.4 82.9 0H73.6C73.6 5.2 69.3 9.4 64.1 9.4Z'/%3E%3C/svg%3E")}
 /* K · Actual + salvia. Actual's palette only: sage lines, flat sage blocks, a very light sage band, dark brown accents */
 [data-v=k] .c{--o-bg:#fff;--o-brown:#3C1416;--o-brown-deep:var(--o-brown);--o-on-brown:var(--on-dark);--o-accent:var(--sage);--o-accent-line:var(--sage-line);--o-accent-ink:var(--o-brown);--o-band:var(--sage-soft);--o-chip:var(--sage);--o-card-line:var(--sage-line);--o-quote:var(--sage);--o-quote-r:24px;--o-stat:var(--sage);--o-foot-bg:transparent;--o-foot-ink:var(--muted-strong);--o-foot-line:transparent;--o-nav:var(--sage);--o-nav-line:var(--ink);--o-smile:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='45 0 38 19'%3E%3Cpath fill='%23D3DFC6' d='M64.1 9.4C58.9 9.4 54.7 5.2 54.7 0H45.3C45.3 10.4 53.7 18.8 64.1 18.8C74.5 18.8 82.9 10.4 82.9 0H73.6C73.6 5.2 69.3 9.4 64.1 9.4Z'/%3E%3C/svg%3E")}
-:is([data-v=i],[data-v=j],[data-v=k]) .c{--sage-line:#A7B994;--sage-ink:#3D5530;--sage-soft:#F0F4EC;--ink:#000;--bg:var(--o-bg);--line:var(--o-card-line)}
+[data-v=k] .c{--sage-line:#A7B994;--sage-ink:#3D5530;--sage-soft:#F0F4EC;--ink:#000;--bg:var(--o-bg);--line:var(--o-card-line)}
 
-:is([data-v=i],[data-v=j],[data-v=k]) .c:has(.hero){background:var(--bg)}
-:is([data-v=i],[data-v=j],[data-v=k]) .c .hero::before{background-image:var(--o-smile)}
+[data-v=k] .c:has(.hero){background:var(--bg)}
+[data-v=k] .c .hero::before{background-image:var(--o-smile)}
 /* Type: headings medium, card titles, quotes and figures in cards regular */
-:is([data-v=i],[data-v=j],[data-v=k]) .c main h2:not(.lg-sec h2),:is([data-v=i],[data-v=j],[data-v=k]) .c .contact h2,:is([data-v=i],[data-v=j],[data-v=k]) .c h1{font-weight:var(--fw-medium)!important}
-:is([data-v=i],[data-v=j],[data-v=k]) .c h3,:is([data-v=i],[data-v=j],[data-v=k]) .c .h3l,:is([data-v=i],[data-v=j],[data-v=k]) .c .card h3,:is([data-v=i],[data-v=j],[data-v=k]) .c .press blockquote,:is([data-v=i],[data-v=j],[data-v=k]) .c .gr blockquote,:is([data-v=i],[data-v=j],[data-v=k]) .c .gr .gr-title,:is([data-v=i],[data-v=j],[data-v=k]) .c .next-t,:is([data-v=i],[data-v=j],[data-v=k]) .c .li h3,:is([data-v=i],[data-v=j],[data-v=k]) .c .lg-sec h2,:is([data-v=i],[data-v=j],[data-v=k]) .c .st b,:is([data-v=i],[data-v=j],[data-v=k]) .c .voices .qc blockquote{font-weight:var(--fw-regular)!important}
-:is([data-v=i],[data-v=j],[data-v=k]) .c .stat b,:is([data-v=i],[data-v=j],[data-v=k]) .c .cs-results b,:is([data-v=i],[data-v=j],[data-v=k]) .c .cs-stats b,:is([data-v=i],[data-v=j],[data-v=k]) .c .bp-stats dt{font-weight:var(--fw-medium)!important;color:var(--ink)}
-:is([data-v=i],[data-v=j],[data-v=k]) .c .hero .eyebrow{font-size:var(--fs-h4);font-weight:var(--fw-medium);color:var(--o-brown)!important}
-:is([data-v=i],[data-v=j],[data-v=k]) .c .hero .lead{font-size:var(--fs-h4);line-height:var(--lh-ui);color:var(--ink)}
-:is([data-v=i],[data-v=j],[data-v=k]) .c .hero .tags{display:none}
-:is([data-v=i],[data-v=j],[data-v=k]) .c .kicker,:is([data-v=i],[data-v=j],[data-v=k]) .c .pg-sec>.label,:is([data-v=i],[data-v=j],[data-v=k]) .c .cs-sec>.label,:is([data-v=i],[data-v=j],[data-v=k]) .c .next>.label{color:var(--o-brown)!important}
-:is([data-v=i],[data-v=j],[data-v=k]) .c .head p.sub{color:var(--ink)}
+[data-v=k] .c main h2:not(.lg-sec h2),[data-v=k] .c .contact h2,[data-v=k] .c h1{font-weight:var(--fw-medium)!important}
+[data-v=k] .c h3,[data-v=k] .c .h3l,[data-v=k] .c .card h3,[data-v=k] .c .press blockquote,[data-v=k] .c .gr blockquote,[data-v=k] .c .gr .gr-title,[data-v=k] .c .next-t,[data-v=k] .c .li h3,[data-v=k] .c .lg-sec h2,[data-v=k] .c .st b,[data-v=k] .c .voices .qc blockquote{font-weight:var(--fw-regular)!important}
+[data-v=k] .c .stat b,[data-v=k] .c .cs-results b,[data-v=k] .c .cs-stats b,[data-v=k] .c .bp-stats dt{font-weight:var(--fw-medium)!important;color:var(--ink)}
+[data-v=k] .c .hero .eyebrow{font-size:var(--fs-h4);font-weight:var(--fw-medium);color:var(--o-brown)!important}
+[data-v=k] .c .hero .lead{font-size:var(--fs-h4);line-height:var(--lh-ui);color:var(--ink)}
+[data-v=k] .c .hero .tags{display:none}
+[data-v=k] .c .kicker,[data-v=k] .c .pg-sec>.label,[data-v=k] .c .cs-sec>.label,[data-v=k] .c .next>.label{color:var(--o-brown)!important}
+[data-v=k] .c .head p.sub{color:var(--ink)}
 /* Header. On scroll: I and J white with a thin line, K sage like Actual. Let's talk is secondary, in deep brown */
-:is([data-v=i],[data-v=j],[data-v=k]) .c .links a:not(.btn),:is([data-v=i],[data-v=j],[data-v=k]) .c .langsel>summary{color:var(--ink)!important}
-:is([data-v=i],[data-v=j],[data-v=k]) .c .nav.is-scrolled{background:var(--o-nav);border-bottom:1px solid var(--o-nav-line)}
-@media (prefers-reduced-motion:no-preference){@supports (animation-timeline: scroll()){:is([data-v=i],[data-v=j],[data-v=k]) .c .nav{animation-name:lab-o-hdr}}}
+[data-v=k] .c .links a:not(.btn),[data-v=k] .c .langsel>summary{color:var(--ink)!important}
+[data-v=k] .c .nav.is-scrolled{background:var(--o-nav);border-bottom:1px solid var(--o-nav-line)}
+@media (prefers-reduced-motion:no-preference){@supports (animation-timeline: scroll()){[data-v=k] .c .nav{animation-name:lab-o-hdr}}}
 @keyframes lab-o-hdr{to{background-color:var(--o-nav);border-bottom-color:var(--o-nav-line)}}
-:is([data-v=i],[data-v=j],[data-v=k]) .c .nav .btn-p{background:var(--surf)!important;color:var(--o-brown-deep)!important;box-shadow:inset 0 0 0 1px var(--o-brown-deep)}
-@media (hover:hover){:is([data-v=i],[data-v=j],[data-v=k]) .c .nav .btn-p:hover{background:var(--o-brown-deep)!important;color:var(--surf)!important}}
+[data-v=k] .c .nav .btn-p{background:var(--surf)!important;color:var(--o-brown-deep)!important;box-shadow:inset 0 0 0 1px var(--o-brown-deep)}
+@media (hover:hover){[data-v=k] .c .nav .btn-p:hover{background:var(--o-brown-deep)!important;color:var(--surf)!important}}
 /* Four propositions: white cards with the accent line, icon on an accent circle, key words in accent ink */
-:is([data-v=i],[data-v=j],[data-v=k]) .lab-props{display:block;margin-top:var(--sp-48)}
+[data-v=k] .lab-props{display:block;margin-top:var(--sp-48)}
 .lab-props ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:var(--sp-24)}
 .lab-props li{background:var(--surf);border:1px solid var(--o-accent-line);border-radius:24px;padding:var(--sp-32);display:flex;flex-direction:column;gap:var(--sp-24)}
 .lab-props .lp-ico{width:var(--sp-48);height:var(--sp-48);border-radius:50%;background:var(--o-accent);display:inline-flex;align-items:center;justify-content:center;color:var(--ink)}
@@ -44,28 +40,28 @@
 @media (max-width:1200px){.lab-props ul{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:640px){.lab-props ul{grid-template-columns:1fr}.lab-props li{padding:var(--sp-24)}}
 /* Featured work on a full width band; every card, row and the press card share one line */
-:is([data-v=i],[data-v=j],[data-v=k]) .c .sec:has(#work){position:relative;background:var(--o-band);box-shadow:0 0 0 100vmax var(--o-band);clip-path:inset(0 -100vmax);padding-block:var(--sp-80);margin-top:var(--sp-80)}
-:is([data-v=i],[data-v=j],[data-v=k]) .c .card,:is([data-v=i],[data-v=j],[data-v=k]) .c .cell-row .li,:is([data-v=i],[data-v=j],[data-v=k]) .c .press{background:var(--surf);border-color:var(--o-card-line)}
-:is([data-v=i],[data-v=j],[data-v=k]) .c .card .meta{display:inline-block;align-self:flex-start;background:var(--o-chip);border-radius:999px;padding:var(--sp-4) var(--sp-12);color:var(--ink)}
-:is([data-v=i],[data-v=j],[data-v=k]) .c .more,:is([data-v=i],[data-v=j],[data-v=k]) .c .btn-s{border-color:var(--o-brown-deep);color:var(--o-brown-deep)}
+[data-v=k] .c .sec:has(#work){position:relative;background:var(--o-band);box-shadow:0 0 0 100vmax var(--o-band);clip-path:inset(0 -100vmax);padding-block:var(--sp-80);margin-top:var(--sp-80)}
+[data-v=k] .c .card,[data-v=k] .c .cell-row .li,[data-v=k] .c .press{background:var(--surf);border-color:var(--o-card-line)}
+[data-v=k] .c .card .meta{display:inline-block;align-self:flex-start;background:var(--o-chip);border-radius:999px;padding:var(--sp-4) var(--sp-12);color:var(--ink)}
+[data-v=k] .c .more,[data-v=k] .c .btn-s{border-color:var(--o-brown-deep);color:var(--o-brown-deep)}
 /* Flat blocks, no line: figures and testimonials */
-:is([data-v=i],[data-v=j],[data-v=k]) .c .st{background:var(--o-stat);border-color:transparent;display:flex;flex-direction:column;gap:var(--sp-32)}
-:is([data-v=i],[data-v=j],[data-v=k]) .c .st b{color:var(--ink)}
-:is([data-v=i],[data-v=j],[data-v=k]) .c .st p{margin-top:auto;color:var(--ink)!important}
-:is([data-v=i],[data-v=j],[data-v=k]) .c .voices .qc{background:var(--o-quote);border-color:transparent;border-radius:var(--o-quote-r)}
-:is([data-v=i],[data-v=j],[data-v=k]) .c .voices .who{border-top-color:transparent}
-:is([data-v=i],[data-v=j],[data-v=k]) .c .voices .who small{color:var(--ink)}
+[data-v=k] .c .st{background:var(--o-stat);border-color:transparent;display:flex;flex-direction:column;gap:var(--sp-32)}
+[data-v=k] .c .st b{color:var(--ink)}
+[data-v=k] .c .st p{margin-top:auto;color:var(--ink)!important}
+[data-v=k] .c .voices .qc{background:var(--o-quote);border-color:transparent;border-radius:var(--o-quote-r)}
+[data-v=k] .c .voices .who{border-top-color:transparent}
+[data-v=k] .c .voices .who small{color:var(--ink)}
 /* Contact in deep brown; footer per option */
-:is([data-v=i],[data-v=j],[data-v=k]) .c .contact{background:var(--o-brown-deep)!important}
-:is([data-v=i],[data-v=j],[data-v=k]) .c .contact .kicker{color:var(--o-on-brown)!important}
-:is([data-v=i],[data-v=j],[data-v=k]) .c .foot{background:var(--o-foot-bg);color:var(--o-foot-ink);box-shadow:0 0 0 100vmax var(--o-foot-bg);clip-path:inset(0 -100vmax);padding-block:var(--sp-24);border-top:1px solid var(--o-foot-line)}
-:is([data-v=i],[data-v=j],[data-v=k]) .c .foot a{color:var(--o-foot-ink)!important}
-@media (hover:hover){:is([data-v=j],[data-v=k]) .c .foot a:hover{color:var(--ink)!important}}
+[data-v=k] .c .contact{background:var(--o-brown-deep)!important}
+[data-v=k] .c .contact .kicker{color:var(--o-on-brown)!important}
+[data-v=k] .c .foot{background:var(--o-foot-bg);color:var(--o-foot-ink);box-shadow:0 0 0 100vmax var(--o-foot-bg);clip-path:inset(0 -100vmax);padding-block:var(--sp-24);border-top:1px solid var(--o-foot-line)}
+[data-v=k] .c .foot a{color:var(--o-foot-ink)!important}
+@media (hover:hover){[data-v=k] .c .foot a:hover{color:var(--ink)!important}}
 /* K: text links with an arrow keep one continuous underline, under the arrow too */
 [data-v=k] .c :is(.contact .ce-li,.tlink,.foot a){text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 calc(50% + .75em)/100% 1px no-repeat content-box}
 @media (hover:hover){[data-v=k] .c :is(.contact .ce-li,.tlink,.foot a):hover{background-size:100% 2px}}
 /* One button system: every outline button (Read the case, Read the original, Menu, header Let's talk) is deep brown, and fills deep brown on hover */
-@media (hover:hover){:is([data-v=i],[data-v=j],[data-v=k]) .c :is(.more,.btn-s,.nav .btn-p):hover{background:var(--o-brown-deep)!important;border-color:var(--o-brown-deep)!important;color:var(--surf)!important}}
+@media (hover:hover){[data-v=k] .c :is(.more,.btn-s,.nav .btn-p):hover{background:var(--o-brown-deep)!important;border-color:var(--o-brown-deep)!important;color:var(--surf)!important}}
 /* K colour roles. Ink for all reading text, one brown for accents (eyebrow, kickers, highlights, buttons, contact),
    sage only for surfaces and lines, one grey (muted-strong) for meta. Text on a sage surface is ink. */
 [data-v=k] .c .card .meta,[data-v=k] .c .stat span{color:var(--ink)!important}
@@ -95,12 +91,11 @@
 [data-v=k] .c :is(.cs-results,.cs-stats,.bp-stats)>div{display:flex;flex-direction:column;gap:var(--sp-32)}
 [data-v=k] .c :is(.cs-results span,.cs-stats span,.bp-stats dd){margin-top:auto!important}
 
-/* L and M (14 dic). Base = Actual (bold display, black Let's talk, sage chips palette). Only the hero changes.
-   Both: lead in ink and one step bigger, for contrast on the gradient. L: chips become a typographic row of four pillars.
-   M: no chips, so Featured work comes up. */
+/* L (14 dic; M retired the same day). Base = Actual. Lead in ink and one step bigger, for contrast on the gradient.
+   Chips become a typographic row of four pillars. */
 .lab-pillars{display:none}
-:is([data-v=l],[data-v=m]) .c .hero .lead{font-size:var(--fs-h4);line-height:var(--lh-ui);color:var(--ink)}
-:is([data-v=l],[data-v=m]) .c .hero .tags{display:none}
+[data-v=l] .c .hero .lead{font-size:var(--fs-h4);line-height:var(--lh-ui);color:var(--ink)}
+[data-v=l] .c .hero .tags{display:none}
 [data-v=l] .lab-pillars{display:block;margin-top:var(--sp-64)}
 .lab-pillars ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:var(--sp-32)}
 .lab-pillars li{border-top:2px solid var(--ink);padding-top:var(--sp-16);display:flex;flex-direction:column;gap:var(--sp-8)}
@@ -109,7 +104,6 @@
 .lab-pillars p{margin:0;font-size:var(--fs-sm);line-height:var(--lh-sm);color:var(--muted-strong)}
 @media (max-width:1100px){.lab-pillars ol{grid-template-columns:repeat(2,1fr);row-gap:var(--sp-40)}}
 @media (max-width:640px){.lab-pillars ol{grid-template-columns:1fr;row-gap:var(--sp-24)}}
-[data-v=m] .c .sec:has(#work){padding-top:var(--sp-80)}
 [data-v=l] .c .sec:has(#work){padding-top:var(--sp-96)}
 
 /* L · Actual + pilares (14 dic, v2). K's colours and colour roles on Actual's type and background.
