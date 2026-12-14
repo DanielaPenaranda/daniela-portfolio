@@ -13,5 +13,5 @@ import speaking from '../../fragments/es/home-speaking.html?raw';
 <Page title="Daniela Peñaranda · Staff Product Designer" description="Staff Product Designer. Ayudo a los equipos a decidir qué construir y diseño experiencias accesibles desde el inicio. Abierta a roles en Madrid, Barcelona o en remoto." current="home">
   <Fragment set:html={heroWorkHead} /><ul class="grid work" aria-label="Casos de estudio y artículos">
 {workEs.map((item) => (item.kind === 'row' ? <WorkRow item={item} /> : <CaseCard item={item} />))}
-</ul><Fragment set:html="</section>" /><HowIWork lang="es" /><Fragment set:html={voicesHead.replace(/^\s*<\/section>/, '')} /><div class="qgrid">{homeTestimonialsEs.map((t) => <QuoteCard t={t} />)}</div><Fragment set:html={speaking} />
+</ul><Fragment set:html="</section>" /><HowIWork lang="es" /><Fragment set:html={voicesHead.replace(/^\s*<\/section>/, '')} /><div class="quotes">{homeTestimonialsEs.map((t) => <QuoteCard t={t} />)}</div><Fragment set:html={speaking} />
 </Page>
