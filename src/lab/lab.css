@@ -144,7 +144,7 @@
    Information lines (testimonials, the line above each name, figures, info cards) take a greyish sage.
    Clickable cards (cases, list rows, press, next case) take the stronger sage line of L, keep a white surface on hover,
    and darken their line on hover and keyboard focus. Tokens only. */
-[data-v=n] .c{--sage-line:#A7B994;--sage-grey:#C9D0BF;--line:var(--sage-grey)}
+[data-v=n] .c{--sage-line:#A7B994;--sage-grey:#D5DBCD;--line:var(--sage-grey)}
 [data-v=n] .c :is(.voices .qc,.quote,.cs-quote,.st,.cs-results>div,.cs-stats>div,.bp-stats>div,.pg-item,.gr:not(.gr-link),.cs-facts){border-color:var(--sage-grey)}
 [data-v=n] .c :is(.voices .who,.quote footer){border-top-color:var(--sage-grey)}
 [data-v=n] .c :is(.st,.cs-results>div,.cs-stats>div,.bp-stats>div){background:var(--surf)}
