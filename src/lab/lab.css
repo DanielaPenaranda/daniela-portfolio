@@ -162,12 +162,6 @@
 /* M · testimonials ordered by reading heat (F pattern: first row, left first) with the most Staff signals first, and the key phrase in bold */
 .lab-key{font-weight:inherit}
 [data-v=m] .c .qgrid .lab-key{font-weight:var(--fw-bold)}
-[data-v=m] .c .qgrid>:nth-child(2){order:1}
-[data-v=m] .c .qgrid>:nth-child(1){order:2}
-[data-v=m] .c .qgrid>:nth-child(5){order:3}
-[data-v=m] .c .qgrid>:nth-child(4){order:4}
-[data-v=m] .c .qgrid>:nth-child(3){order:5}
-[data-v=m] .c .qgrid>:nth-child(6){order:6}
 /* Certification logos as in Daniela's Figma (frame 47:2652): six equal cells, each logo centred at its own optical size */
 /* M · hero tags hidden (the four principles say the same, better), certifications as a bridge to About */
 [data-v=m] .c .hero .tags{display:none}
