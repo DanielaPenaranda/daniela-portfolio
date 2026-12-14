@@ -176,3 +176,5 @@
 [data-v=m] .lab-certs .lab-certs-link{margin-top:var(--sp-40)}
 /* M · tags inside the principle cards keep the tag component, not the card rules */
 [data-v=m] .lab-props-m .tags li{display:inline-block;white-space:nowrap;background:var(--sage);border:0;border-radius:var(--r-pill);padding:var(--sp-8) var(--sp-16);gap:0;font-size:var(--fs-sm);font-weight:var(--fw-medium)}
+[data-v=m] .c .lab-props-m{margin-top:var(--sp-40)}
+[data-v=m] .c .lab-props-m>h2.kicker{font-size:var(--fs-md);line-height:var(--lh-sm);font-weight:var(--fw-semibold);letter-spacing:var(--ls-text);margin:0 0 var(--sp-16)}

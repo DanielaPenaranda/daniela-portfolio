@@ -60,7 +60,7 @@ const pillars = {
   </svg></span><h3>{x.t}</h3><p set:html={x.b} />{x.tag && <ul class="tags"><li>{x.tag}</li></ul>}</li>
 ))}
 </ul></section>
-<section class="lab-props lab-props-m" aria-labelledby="lab-how"><h2 id="lab-how" class="sr">{lang === 'es' ? 'Cómo trabajo' : 'How I work'}</h2><ul>
+<section class="lab-props lab-props-m" aria-labelledby="lab-how"><h2 id="lab-how" class="kicker">{lang === 'es' ? 'Cómo trabajo' : 'How I work'}</h2><ul>
 {strong.map((x) => (
   <li><span class="lp-ico" aria-hidden="true"><svg viewBox={ms[x.i].vb} width="24" height="24" fill="currentColor" focusable="false"><path d={ms[x.i].d} /></svg></span><h3>{x.t}</h3><p set:html={x.b} />{x.tag && <ul class="tags"><li>{x.tag}</li></ul>}</li>
 ))}
