@@ -144,7 +144,7 @@
    and "Beyond the product" in place of the speaking block. Information blocks use --line, clickable cards keep --sage-line. */
 .lab-props-m,.lab-skills,.lab-beyond{display:none}
 [data-v=m] .lab-props-m{display:block;margin-top:var(--sp-64)}
-[data-v=m] .lab-props-m li{border-color:var(--line)}
+[data-v=m] .lab-props-m li{border:1px solid var(--line)}
 [data-v=m] .lab-props-m .lp-ico{background:var(--sage)}
 [data-v=m] .lab-props-m p{font-size:var(--fs-md);line-height:var(--lh-text);color:var(--ink)}
 [data-v=m] .c .card .body>.role{display:none}
@@ -163,3 +163,10 @@
 [data-v=m] .c .qgrid>:nth-child(4){order:4}
 [data-v=m] .c .qgrid>:nth-child(3){order:5}
 [data-v=m] .c .qgrid>:nth-child(6){order:6}
+/* M · hero tags hidden (the four principles say the same, better), certifications as a bridge to About */
+[data-v=m] .c .hero .tags{display:none}
+[data-v=m] .lab-certs{margin-top:var(--sp-48);padding-top:var(--sp-32);border-top:1px solid var(--line)}
+[data-v=m] .lab-certs>p:first-child{margin:0;font-size:var(--fs-md);color:var(--ink);font-weight:var(--fw-medium)}
+[data-v=m] .lab-cert-logos{list-style:none;margin:var(--sp-24) 0 0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:var(--sp-24) var(--sp-40)}
+[data-v=m] .lab-cert-logos .logo{height:var(--sp-40);width:auto}
+[data-v=m] .lab-certs .tlink-row{margin-top:var(--sp-24)}

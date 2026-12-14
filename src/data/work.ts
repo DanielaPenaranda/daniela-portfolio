@@ -26,7 +26,7 @@ export const work: WorkItem[] = [
     summary: 'Candidates were sending more applications than ever and hearing back less. Research with 31 candidates and 102 survey answers showed why automation was hurting matches. Leadership stopped AutoApply on offers posted by employers.',
     stat: { value: '77% → 92%', label: 'candidate satisfaction with matching, April 2025 to November 2026, a team result' },
     role: 'Staff Product Designer. Led discovery and the design of the new experience.',
-    skills: ['Discovery','Product strategy','Service design'],
+    skills: ['Discovery','Service design','AI prototyping'],
     visual: 'Screenshot · Candidate matching',
   },
   {
@@ -36,7 +36,7 @@ export const work: WorkItem[] = [
     meta: 'OpenClassrooms · EdTech',
     summary: 'The AI agent reached candidates in under 5 minutes instead of 23 hours, but booked fewer meetings, 15% against 23%. Faster was not better, so I advocated for pausing it rather than scaling it.',
     role: 'Staff Product Designer. Designed the conversation and wrote the prompts, ran the tests and the candidate research.',
-    skills: ['Conversational AI','Prompt design','Experimentation'],
+    skills: ['Conversational AI','Prompt design','AI prototyping'],
     visual: 'Screenshot · AI voice agent',
   },
   {
@@ -82,7 +82,7 @@ export const workEs: WorkItem[] = [
     summary: 'Los candidatos enviaban más candidaturas que nunca y recibían menos respuestas. La investigación con 31 candidatos y 102 respuestas mostró por qué la automatización perjudicaba los matches. La dirección detuvo AutoApply en las ofertas publicadas por empresas.',
     stat: { value: '77 % → 92 %', label: 'satisfacción de los candidatos con el matching, de abril de 2025 a noviembre de 2026, un resultado de equipo' },
     role: 'Staff Product Designer. Lideré la investigación y el diseño de la nueva experiencia.',
-    skills: ['Discovery','Estrategia de producto','Diseño de servicio'],
+    skills: ['Discovery','Diseño de servicio','Prototipado con IA'],
     visual: 'Captura · Matching de candidatos',
   },
   {
@@ -92,7 +92,7 @@ export const workEs: WorkItem[] = [
     meta: 'OpenClassrooms · EdTech',
     summary: 'El agente de IA contactaba a los candidatos en menos de 5 minutos en lugar de 23 horas, pero conseguía menos citas, 15 % frente a 23 %. Más rápido no era mejor, así que defendí pausarlo en lugar de escalarlo.',
     role: 'Staff Product Designer. Diseñé la conversación y escribí los prompts, e hice las pruebas y la investigación con candidatos.',
-    skills: ['IA conversacional','Diseño de prompts','Experimentación'],
+    skills: ['IA conversacional','Diseño de prompts','Prototipado con IA'],
     visual: 'Captura · Agente de voz con IA',
   },
   {
