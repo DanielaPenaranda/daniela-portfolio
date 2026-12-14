@@ -664,3 +664,8 @@ html:has(.subbar){scroll-padding-top:150px}
 /* Horizontal variant of the three item grid: one card per row, title on the left, content on the right */
 .c .pg-grid3.pg-rows{grid-template-columns:1fr}
 @media (min-width:641px){.c .pg-rows>.pg-item{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:var(--sp-24);align-items:start}.c .pg-rows>.pg-item>h3{margin:0}.c .pg-rows>.pg-item>ul,.c .pg-rows>.pg-item>p{margin:0}}
+/* Case 01 · follow up cadence in 3 steps and quotes side by side */
+@media (min-width:961px){.flow.flow-3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cs-quotes{display:grid;gap:var(--sp-16);margin-top:var(--sp-40)}
+.c .cs-quotes .cs-quote{margin:0;padding:var(--sp-24);font-size:var(--fs-md);display:flex;flex-direction:column;justify-content:space-between}
+@media (min-width:961px){.cs-quotes{grid-template-columns:repeat(3,minmax(0,1fr))}}
