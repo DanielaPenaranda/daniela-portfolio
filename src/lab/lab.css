@@ -73,3 +73,24 @@
 /* K: no cold greys. The existing grey tokens take warm brown values (secondary text, lines, placeholders, soft fills) */
 [data-v=k] .c{--muted-strong:#5C4540;--muted:var(--muted-strong);--line-strong:#8A7570;--soft:#F4F0EC;--ph-bg:#EEE8E3;--ph-icon:var(--line-strong)}
 [data-v=k] .c{--on-dark:#F7F2ED;--navy:var(--o-brown);--lav:var(--sage);--lav2:var(--sage-line)}
+
+/* K on every page (14 dic): inner pages use the same components and colour roles as the home.
+   Lead under every page title = home lead. Reading text in ink. Quotes = flat sage like home testimonials.
+   Figures in blocks = flat sage like the Speaking figures. Info blocks = white card with the sage line. Text on sage = ink. */
+[data-v=k] .c .pg-hero .pg-intro,[data-v=k] .c .lg>.pg-intro{font-size:var(--fs-h4)!important;line-height:var(--lh-ui)!important;color:var(--ink)!important}
+[data-v=k] .c .pg-sec>.pg-intro,[data-v=k] .c .next-d,[data-v=k] .c .pg-time p,[data-v=k] .c .cs-facts dd{color:var(--ink)!important}
+[data-v=k] .c .pg-sec>.pg-intro{font-size:var(--fs-md)!important;line-height:var(--lh-text)!important}
+[data-v=k] .c :is(.quote,.cs-quote){background:var(--o-quote);border-color:transparent}
+[data-v=k] .c :is(.quote,.cs-quote) blockquote,[data-v=k] .c .cs-quote{font-size:var(--fs-lg);line-height:var(--lh-quote);font-weight:var(--fw-regular)!important;color:var(--ink)}
+[data-v=k] .c .quote footer{border-top-color:transparent}
+[data-v=k] .c :is(.quote,.cs-quote) footer,[data-v=k] .c :is(.quote,.cs-quote) footer *{color:var(--ink)!important}
+[data-v=k] .c :is(.cs-results,.cs-stats,.bp-stats)>div{background:var(--o-stat);border-color:transparent}
+[data-v=k] .c :is(.cs-results b,.cs-stats b,.bp-stats dt){font-weight:var(--fw-regular)!important;color:var(--ink)!important}
+[data-v=k] .c :is(.cs-results span,.cs-stats span,.bp-stats dd){color:var(--ink)!important}
+[data-v=k] .c .cs-facts{background:var(--surf);border:1px solid var(--o-card-line)}
+[data-v=k] .c .cs-signals li{color:var(--ink);font-weight:var(--fw-medium)}
+[data-v=k] .c .cs-box strong{color:var(--ink);font-weight:var(--fw-medium)}
+[data-v=k] .c .cs-box :is(.label,.cs-small){color:var(--ink)!important}
+[data-v=k] .c .voices .who small{color:var(--ink)!important}
+[data-v=k] .c :is(.cs-results,.cs-stats,.bp-stats)>div{display:flex;flex-direction:column;gap:var(--sp-32)}
+[data-v=k] .c :is(.cs-results span,.cs-stats span,.bp-stats dd){margin-top:auto!important}
