@@ -628,12 +628,11 @@ html:has(.subbar){scroll-padding-top:calc(150px + var(--sp-24))}
 /* Two paragraphs in one item (14 dic) */
 .pg-item p+p{margin-top:var(--sp-12)}
 /* Home 14 dic (lab option M): principles under the work, skills as tags in the case cards, key phrase of each testimonial in bold, community and learning */
-.how ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:var(--sp-24)}
+.how ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:var(--sp-24)}
 .how li{background:var(--surf);border:1px solid var(--line);border-radius:var(--r-card);padding:var(--sp-32);display:flex;flex-direction:column;gap:var(--sp-16)}
 .how-ico{width:var(--sp-48);height:var(--sp-48);border-radius:50%;background:var(--sage);display:inline-flex;align-items:center;justify-content:center;color:var(--ink)}
 .how h3{margin:0;font-size:var(--fs-h3);line-height:var(--lh-title);letter-spacing:var(--ls-h3);font-weight:var(--fw-bold);text-wrap:balance}
 .how p{margin:0;color:var(--ink)}
-@media (max-width:1200px){.how ul{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:640px){.how ul{grid-template-columns:1fr}.how li{padding:var(--sp-24)}}
 .skills .tags{margin:var(--sp-16) 0 var(--sp-32)}
 .q-key{font-weight:var(--fw-bold)}
