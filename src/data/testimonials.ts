@@ -1,6 +1,6 @@
 // Testimonials. Quotes are never edited. `translated` adds "translated from <language>" after the role,
 // except where Daniela decided otherwise.
-export interface Testimonial { quote: string; name: string; role: string; translated?: string; key?: string } // key: words shown in bold in lab option M, quote unchanged
+export interface Testimonial { quote: string; name: string; role: string; translated?: string; key?: string } // key: words shown in bold on the home, quote unchanged
 
 export const homeTestimonials: Testimonial[] = [
   { quote: 'What I value most is how she challenges the product: with rigour, clarity and a lot of kindness.', name: 'Oualid Abderrazek', role: 'CTO, OpenClassrooms, AI Product Strategist', key: 'how she challenges the product' },

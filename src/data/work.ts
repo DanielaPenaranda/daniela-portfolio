@@ -9,7 +9,7 @@ export interface WorkItem {
   summary?: string;       // cards
   stat?: { value: string; label: string }; // lead card only
   role?: string;
-  skills?: string[];      // lab option M: skills as tags instead of the role sentence          // cards: "My role." line
+  skills?: string[];      // cards: skills shown as tags, the role goes in the meta line
   visual?: string;        // cards: placeholder label until the real image
   rowMeta?: string;       // rows: Role · Company · Sector
   linkLabel?: string;     // default "Read the case"
