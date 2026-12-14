@@ -150,3 +150,8 @@
 [data-v=n] .c :is(.st,.cs-results>div,.cs-stats>div,.bp-stats>div){background:var(--surf)}
 [data-v=n] .c :is(.card.lift,.cell-row .li,.press,.next-card,.gr-link){background:var(--surf)!important;border-color:var(--sage-line)}
 [data-v=n] .c :is(.card.lift,.cell-row .li,.press,.next-card,.gr-link):is(:hover,:focus-within){background:var(--surf)!important;border-color:var(--ink)}
+/* N palette (14 dic): one green family, like the brown family in the pilares branch. Ink is a very dark green black
+   (text, headings, logo, contact block, footer, buttons). Secondary text, strong lines, soft fills, page and on-dark text
+   take the same green temperature. No cold or blue grey left. */
+[data-v=n] .c{--ink:#141C16;--muted:#4D5A4F;--muted-strong:#4D5A4F;--line-strong:#6E7B6C;--soft:#EEF1EA;--bg:#F5F6F2;--on-dark:#F1F4EE;--navy:var(--ink);--ph-bg:#E6E9E2;--ph-icon:var(--line-strong);--lav:var(--sage);--lav2:var(--sage-line)}
+[data-v=n] .c:has(.hero){background:linear-gradient(to bottom,var(--bg) 0,var(--bg) 45%,var(--sage) 100%)}
