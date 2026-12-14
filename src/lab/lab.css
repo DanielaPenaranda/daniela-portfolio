@@ -139,18 +139,3 @@
 /* Text links with an arrow: one continuous underline, as in K */
 [data-v=l] .c :is(.contact .ce-li,.tlink,.foot a){text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 calc(50% + .75em)/100% 1px no-repeat content-box}
 @media (hover:hover){[data-v=l] .c :is(.contact .ce-li,.tlink,.foot a):hover{background-size:100% 2px}}
-
-/* N · Actual + líneas salvia (14 dic). Actual unchanged except its lines: no cold grey left.
-   Information lines (testimonials, the line above each name, figures, info cards) take a greyish sage.
-   Clickable cards (cases, list rows, press, next case) take the stronger sage line of L, keep a white surface on hover,
-   and darken their line on hover and keyboard focus. Tokens only. */
-[data-v=n] .c{--sage-line:#A7B994;--sage-grey:#D5DBCD;--line:var(--sage-grey)}
-[data-v=n] .c :is(.voices .qc,.quote,.cs-quote,.st,.cs-results>div,.cs-stats>div,.bp-stats>div,.pg-item,.gr:not(.gr-link),.cs-facts){border-color:var(--sage-grey)}
-[data-v=n] .c :is(.voices .who,.quote footer){border-top-color:var(--sage-grey)}
-[data-v=n] .c :is(.st,.cs-results>div,.cs-stats>div,.bp-stats>div){background:var(--surf)}
-[data-v=n] .c :is(.card.lift,.cell-row .li,.press,.next-card,.gr-link){background:var(--surf)!important;border-color:var(--sage-line)}
-[data-v=n] .c :is(.card.lift,.cell-row .li,.press,.next-card,.gr-link):is(:hover,:focus-within){background:var(--soft)!important;border-color:var(--ink)}
-/* N palette (14 dic): one green family, like the brown family in the pilares branch. Ink is a very dark green black
-   (text, headings, logo, contact block, footer, buttons). Secondary text, strong lines, soft fills, page and on-dark text
-   take the same green temperature. No cold or blue grey left. */
-[data-v=n] .c{--ink:#141C16;--muted:#4D5A4F;--muted-strong:#4D5A4F;--line-strong:#6E7B6C;--soft:#EEF1EA;--on-dark:#F1F4EE;--navy:var(--ink);--ph-bg:#E6E9E2;--ph-icon:var(--line-strong);--lav:var(--sage);--lav2:var(--sage-line)}
