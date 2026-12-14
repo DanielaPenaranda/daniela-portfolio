@@ -635,3 +635,5 @@ html:has(.subbar){scroll-padding-top:150px}
 
 /* Closing statement of a case (14 dic). Quiet and typographic, no box */
 .cs-body>.cs-end{margin:var(--sp-56) 0 0;max-width:var(--col-8);font-size:var(--fs-h3);line-height:var(--lh-title);letter-spacing:var(--ls-h3);font-weight:var(--fw-bold);color:var(--ink);text-wrap:balance}
+/* Two key figures side by side (14 dic) */
+@media (min-width:961px){.c .cs-main .cs-stats.cs-stats-2{grid-template-columns:repeat(2,minmax(0,1fr))}}

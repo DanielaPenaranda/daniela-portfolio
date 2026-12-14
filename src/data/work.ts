@@ -29,11 +29,11 @@ export const work: WorkItem[] = [
   },
   {
     kind: 'card',
-    title: 'Knowing when an AI voice agent should stop',
+    title: 'Designing an AI voice agent, and knowing when not to scale it',
     href: '/work/ai-voice-agent/',
     meta: 'OpenClassrooms · EdTech',
-    summary: 'Candidates waited almost a day for a first call. The AI agent called in minutes, but booked fewer meetings. Faster was not better.',
-    role: 'Staff Product Designer. Set the conversation design and the ethical guardrails, and ran the AI and user tests.',
+    summary: 'The AI agent reached candidates in under 5 minutes instead of 23 hours, but booked fewer meetings, 15% against 23%. Faster was not better, so I advocated for pausing it rather than scaling it.',
+    role: 'Staff Product Designer. Designed the conversation and wrote the prompts, ran the tests and the candidate research.',
     visual: 'Screenshot · AI voice agent',
   },
   {
@@ -82,11 +82,11 @@ export const workEs: WorkItem[] = [
   },
   {
     kind: 'card',
-    title: 'Saber cuándo debe parar un agente de voz con IA',
+    title: 'Diseñar un agente de voz con IA, y saber cuándo no escalarlo',
     href: '/es/proyectos/ai-voice-agent/',
     meta: 'OpenClassrooms · EdTech',
-    summary: 'Los candidatos esperaban casi un día para recibir una primera llamada. El agente de IA llamaba en minutos, pero conseguía menos citas. Más rápido no era mejor.',
-    role: 'Staff Product Designer. Definí el diseño conversacional y los límites éticos, e hice las pruebas con la IA y con usuarios.',
+    summary: 'El agente de IA contactaba a los candidatos en menos de 5 minutos en lugar de 23 horas, pero conseguía menos citas, 15 % frente a 23 %. Más rápido no era mejor, así que defendí pausarlo en lugar de escalarlo.',
+    role: 'Staff Product Designer. Diseñé la conversación y escribí los prompts, e hice las pruebas y la investigación con candidatos.',
     visual: 'Captura · Agente de voz con IA',
   },
   {
