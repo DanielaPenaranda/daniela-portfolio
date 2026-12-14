@@ -366,7 +366,7 @@ header.nav>.wrap{position:relative}
 @supports (animation-timeline: scroll()){.c .subbar{animation-name:subin;animation-timing-function:linear;animation-fill-mode:both;animation-duration:auto;animation-timeline:scroll(root);animation-range:320px 380px}}
 @supports not (animation-timeline: scroll()){.c .subbar{max-height:none;visibility:visible}}
 @media (prefers-reduced-motion:reduce){@supports (animation-timeline: scroll()){.c .subbar{animation-range:349px 350px}}}
-html:has(.subbar){scroll-padding-top:calc(150px + var(--sp-24))}
+html:has(.subbar){scroll-padding-top:174px}
 @media (min-width:1200px) and (min-height:640px){.c .cs-aside{top:160px;max-height:calc(100vh - 160px)}}
 @media (max-height:520px){.c .subbar{display:none}}
 .c .sub-client{font-weight:var(--fw-medium);color:var(--ink);white-space:nowrap;flex:none}
