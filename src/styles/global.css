@@ -647,7 +647,7 @@ html:has(.subbar){scroll-padding-top:150px}
 .how p{margin:0;color:var(--ink)}
 @media (max-width:1200px){.how ul{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:640px){.how ul{grid-template-columns:1fr}.how li{padding:var(--sp-24)}}
-.skills .tags{margin-top:var(--sp-12)}
+.skills .tags{margin:var(--sp-16) 0 var(--sp-32)}
 .q-key{font-weight:var(--fw-bold)}
 @media (min-width:961px){.community .stats-4{grid-template-columns:repeat(4,1fr)}}
 @media (min-width:641px) and (max-width:960px){.community .stats-4{grid-template-columns:repeat(2,1fr)}}

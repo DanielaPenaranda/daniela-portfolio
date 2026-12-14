@@ -8,8 +8,8 @@ export interface WorkItem {
   meta?: string;          // cards: Company · Sector
   summary?: string;       // cards
   stat?: { value: string; label: string }; // lead card only
-  role?: string;          // cards: "My role." line, first sentence shown
-  skills?: string[];      // cards: skills shown as tags under the role
+  role?: string;
+  skills?: string[];      // cards: skills shown as tags, the role goes in the meta line
   visual?: string;        // cards: placeholder label until the real image
   rowMeta?: string;       // rows: Role · Company · Sector
   linkLabel?: string;     // default "Read the case"
@@ -20,33 +20,33 @@ export interface WorkItem {
 export const work: WorkItem[] = [
   {
     kind: 'lead',
-    title: 'From automated applications to candidates in control',
+    title: 'Rethinking candidate matching, from sending more applications to giving people back control',
     href: '/work/candidate-matching/',
-    meta: 'OpenClassrooms · EdTech',
-    summary: 'Candidates were sending more applications than ever and hearing back less. Research with 31 candidates and 102 survey answers showed why automation was hurting matches. Leadership stopped AutoApply on offers posted by employers.',
-    stat: { value: '77% → 92%', label: 'candidate satisfaction with matching, April 2025 to November 2026, a team result' },
+    meta: 'Staff Product Designer · OpenClassrooms · EdTech',
+    summary: 'Candidates were sending more applications without finding more opportunities. I helped the team question the role of automation in the job search.',
+    stat: { value: '77% → 92%', label: 'candidate satisfaction with matching, April 2025 to November 2026' },
     role: 'Staff Product Designer. Led discovery and the design of the new experience.',
-    skills: ['Discovery','Service design','AI prototyping'],
+    skills: ['Product strategy','Discovery','Service design','AI prototyping'],
     visual: 'Screenshot · Candidate matching',
   },
   {
     kind: 'card',
     title: 'Designing an AI voice agent, and knowing when not to scale it',
     href: '/work/ai-voice-agent/',
-    meta: 'OpenClassrooms · EdTech',
-    summary: 'The AI agent reached candidates in under 5 minutes instead of 23 hours, but booked fewer meetings, 15% against 23%. Faster was not better, so I advocated for pausing it rather than scaling it.',
+    meta: 'Staff Product Designer · OpenClassrooms · EdTech',
+    summary: 'An AI agent called candidates within minutes but booked fewer meetings. I helped the team decide to pause it rather than scale it.',
     role: 'Staff Product Designer. Designed the conversation and wrote the prompts, ran the tests and the candidate research.',
-    skills: ['Conversational AI','Prompt design','AI prototyping'],
+    skills: ['Responsible AI','Conversational design','Prompt design','User research'],
     visual: 'Screenshot · AI voice agent',
   },
   {
     kind: 'card',
     title: 'Making accessibility everyone’s job',
     href: '/work/accessibility/',
-    meta: 'OpenClassrooms · EdTech',
-    summary: 'Accessibility depended on what each person happened to know. I turned it into a shared practice across four product squads and the teams around them.',
+    meta: 'Staff Product Designer · OpenClassrooms · EdTech',
+    summary: 'A ten month plan that turned accessibility into a shared practice across four product squads.',
     role: 'Staff Product Designer. Started and led the accessibility practice across four squads.',
-    skills: ['Accessibility','Design ops','Cross-team leadership'],
+    skills: ['Accessibility strategy','Design systems','Design ops','Cross-team leadership'],
     visual: 'Screenshot · Accessibility practice',
   },
   {
@@ -76,33 +76,33 @@ export const work: WorkItem[] = [
 export const workEs: WorkItem[] = [
   {
     kind: 'lead',
-    title: 'De las candidaturas automáticas a candidatos con el control',
+    title: 'Repensar el matching de candidatos, de enviar más candidaturas a devolver el control a las personas',
     href: '/es/proyectos/candidate-matching/',
-    meta: 'OpenClassrooms · EdTech',
-    summary: 'Los candidatos enviaban más candidaturas que nunca y recibían menos respuestas. La investigación con 31 candidatos y 102 respuestas mostró por qué la automatización perjudicaba los matches. La dirección detuvo AutoApply en las ofertas publicadas por empresas.',
-    stat: { value: '77 % → 92 %', label: 'satisfacción de los candidatos con el matching, de abril de 2025 a noviembre de 2026, un resultado de equipo' },
+    meta: 'Staff Product Designer · OpenClassrooms · EdTech',
+    summary: 'Los candidatos enviaban más candidaturas sin encontrar más oportunidades. Ayudé al equipo a cuestionar el papel de la automatización en la búsqueda de empleo.',
+    stat: { value: '77 % → 92 %', label: 'satisfacción de los candidatos con el matching, de abril de 2025 a noviembre de 2026' },
     role: 'Staff Product Designer. Lideré la investigación y el diseño de la nueva experiencia.',
-    skills: ['Discovery','Diseño de servicio','Prototipado con IA'],
+    skills: ['Estrategia de producto','Discovery','Diseño de servicio','Prototipado con IA'],
     visual: 'Captura · Matching de candidatos',
   },
   {
     kind: 'card',
     title: 'Diseñar un agente de voz con IA, y saber cuándo no escalarlo',
     href: '/es/proyectos/ai-voice-agent/',
-    meta: 'OpenClassrooms · EdTech',
-    summary: 'El agente de IA contactaba a los candidatos en menos de 5 minutos en lugar de 23 horas, pero conseguía menos citas, 15 % frente a 23 %. Más rápido no era mejor, así que defendí pausarlo en lugar de escalarlo.',
+    meta: 'Staff Product Designer · OpenClassrooms · EdTech',
+    summary: 'Un agente de IA llamaba a los candidatos en minutos, pero conseguía menos citas. Contribuí a la decisión de pausarlo en lugar de escalarlo.',
     role: 'Staff Product Designer. Diseñé la conversación y escribí los prompts, e hice las pruebas y la investigación con candidatos.',
-    skills: ['IA conversacional','Diseño de prompts','Prototipado con IA'],
+    skills: ['IA responsable','Diseño conversacional','Diseño de prompts','Investigación con usuarios'],
     visual: 'Captura · Agente de voz con IA',
   },
   {
     kind: 'card',
     title: 'Hacer de la accesibilidad un trabajo de todos',
     href: '/es/proyectos/accessibility/',
-    meta: 'OpenClassrooms · EdTech',
-    summary: 'La accesibilidad dependía de lo que cada persona supiera. La convertí en una práctica compartida por cuatro squads de producto y los equipos de su alrededor.',
+    meta: 'Staff Product Designer · OpenClassrooms · EdTech',
+    summary: 'Un plan de diez meses para convertir la accesibilidad en una práctica compartida por cuatro squads de producto.',
     role: 'Staff Product Designer. Inicié y lideré la práctica de accesibilidad en cuatro squads.',
-    skills: ['Accesibilidad','Design ops','Liderazgo transversal'],
+    skills: ['Estrategia de accesibilidad','Design systems','Design ops','Liderazgo transversal'],
     visual: 'Captura · Práctica de accesibilidad',
   },
   {
