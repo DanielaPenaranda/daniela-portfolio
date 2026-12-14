@@ -24,9 +24,9 @@ export const work: WorkItem[] = [
     href: '/work/candidate-matching/',
     meta: 'Staff Product Designer · OpenClassrooms · EdTech',
     summary: 'Candidates were sending more applications without finding more opportunities. I helped the team question the role of automation in the job search.',
-    stat: { value: '77% → 92%', label: 'candidate satisfaction with matching, April 2025 to November 2026, a team result' },
+    stat: { value: '77% → 92%', label: 'candidate satisfaction with matching, April 2025 to November 2026' },
     role: 'Staff Product Designer. Led discovery and the design of the new experience.',
-    skills: ['Discovery','Service design','AI prototyping'],
+    skills: ['Product strategy','Discovery','Service design','AI prototyping'],
     visual: 'Screenshot · Candidate matching',
   },
   {
@@ -36,7 +36,7 @@ export const work: WorkItem[] = [
     meta: 'Staff Product Designer · OpenClassrooms · EdTech',
     summary: 'An AI agent called candidates within minutes but booked fewer meetings. I helped the team decide to pause it rather than scale it.',
     role: 'Staff Product Designer. Designed the conversation and wrote the prompts, ran the tests and the candidate research.',
-    skills: ['Conversational AI','Prompt design','AI prototyping'],
+    skills: ['Responsible AI','Conversational design','Prompt design','User research'],
     visual: 'Screenshot · AI voice agent',
   },
   {
@@ -46,7 +46,7 @@ export const work: WorkItem[] = [
     meta: 'Staff Product Designer · OpenClassrooms · EdTech',
     summary: 'A ten month plan that turned accessibility into a shared practice across four product squads.',
     role: 'Staff Product Designer. Started and led the accessibility practice across four squads.',
-    skills: ['Accessibility','Design ops','Cross-team leadership'],
+    skills: ['Accessibility strategy','Design systems','Design ops','Cross-team leadership'],
     visual: 'Screenshot · Accessibility practice',
   },
   {
@@ -80,9 +80,9 @@ export const workEs: WorkItem[] = [
     href: '/es/proyectos/candidate-matching/',
     meta: 'Staff Product Designer · OpenClassrooms · EdTech',
     summary: 'Los candidatos enviaban más candidaturas sin encontrar más oportunidades. Ayudé al equipo a cuestionar el papel de la automatización en la búsqueda de empleo.',
-    stat: { value: '77 % → 92 %', label: 'satisfacción de los candidatos con el matching, de abril de 2025 a noviembre de 2026, un resultado de equipo' },
+    stat: { value: '77 % → 92 %', label: 'satisfacción de los candidatos con el matching, de abril de 2025 a noviembre de 2026' },
     role: 'Staff Product Designer. Lideré la investigación y el diseño de la nueva experiencia.',
-    skills: ['Discovery','Diseño de servicio','Prototipado con IA'],
+    skills: ['Estrategia de producto','Discovery','Diseño de servicio','Prototipado con IA'],
     visual: 'Captura · Matching de candidatos',
   },
   {
@@ -92,7 +92,7 @@ export const workEs: WorkItem[] = [
     meta: 'Staff Product Designer · OpenClassrooms · EdTech',
     summary: 'Un agente de IA llamaba a los candidatos en minutos, pero conseguía menos citas. Contribuí a la decisión de pausarlo en lugar de escalarlo.',
     role: 'Staff Product Designer. Diseñé la conversación y escribí los prompts, e hice las pruebas y la investigación con candidatos.',
-    skills: ['IA conversacional','Diseño de prompts','Prototipado con IA'],
+    skills: ['IA responsable','Diseño conversacional','Diseño de prompts','Investigación con usuarios'],
     visual: 'Captura · Agente de voz con IA',
   },
   {
@@ -102,7 +102,7 @@ export const workEs: WorkItem[] = [
     meta: 'Staff Product Designer · OpenClassrooms · EdTech',
     summary: 'Un plan de diez meses para convertir la accesibilidad en una práctica compartida por cuatro squads de producto.',
     role: 'Staff Product Designer. Inicié y lideré la práctica de accesibilidad en cuatro squads.',
-    skills: ['Accesibilidad','Design ops','Liderazgo transversal'],
+    skills: ['Estrategia de accesibilidad','Design systems','Design ops','Liderazgo transversal'],
     visual: 'Captura · Práctica de accesibilidad',
   },
   {
