@@ -53,7 +53,7 @@ export const work: WorkItem[] = [
   },
   {
     kind: 'row',
-    title: 'From 10 to 80 clients with a new dashboard',
+    title: 'From 10 to 80 clients, building the design foundations for growth',
     href: '/work/publisher-dashboard/',
     rowMeta: 'Head of Design · Poool · Media SaaS',
   },
@@ -106,7 +106,7 @@ export const workEs: WorkItem[] = [
   },
   {
     kind: 'row',
-    title: 'De 10 a 80 clientes con un nuevo panel',
+    title: 'De 10 a 80 clientes, construir las bases de diseño para crecer',
     href: '/es/proyectos/publisher-dashboard/',
     rowMeta: 'Head of Design · Poool · SaaS para medios',
   },
