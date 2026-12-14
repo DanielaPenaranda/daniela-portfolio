@@ -615,7 +615,7 @@ html:has(.subbar){scroll-padding-top:150px}
 .cs-body>ul li+li,.pg-item li+li{margin-top:var(--sp-8)}
 .cs-body>.cs-h3{font-size:var(--fs-lg);line-height:var(--lh-ui);letter-spacing:var(--ls-h4);margin:var(--sp-40) 0 var(--sp-8)}
 .cs-body>.cs-stats+p{margin-top:var(--sp-40)}
-.cs-body>:is(.pg-grid2,.pg-grid3,.cs-img,.cs-stats,.cs-box,.cs-quote)+p{margin-top:var(--sp-24)}
+.cs-body>:is(.pg-grid2,.pg-grid3,.cs-img,.cs-fig,.flow,.cs-stats,.cs-box,.cs-quote)+p{margin-top:var(--sp-24)}
 
 /* Case figures (14 dic): real artefacts or faithful rebuilds, with a caption that says what to look at */
 .cs-fig{margin:var(--sp-40) 0 0}
@@ -632,3 +632,6 @@ html:has(.subbar){scroll-padding-top:150px}
 .cs-body>.flow+.tscroll{margin-top:var(--sp-24)}
 @media (max-width:960px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.flow{grid-template-columns:1fr}}
+
+/* Closing statement of a case (14 dic). Quiet and typographic, no box */
+.cs-body>.cs-end{margin:var(--sp-56) 0 0;max-width:var(--col-8);font-size:var(--fs-h3);line-height:var(--lh-title);letter-spacing:var(--ls-h3);font-weight:var(--fw-bold);color:var(--ink);text-wrap:balance}
