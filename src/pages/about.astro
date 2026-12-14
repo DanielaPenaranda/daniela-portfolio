@@ -1,7 +1,6 @@
 ---
 import Page from '../layouts/Page.astro';
 import Timeline from '../components/content/Timeline.astro';
-import HowIWork from '../components/content/HowIWork.astro';
 import Icon from '../components/Icon.astro';
 import { path } from '../data/path';
 import { site } from '../data/site';
@@ -10,5 +9,5 @@ import p1 from '../fragments/about-1.html?raw';
 import p2 from '../fragments/about-2.html?raw';
 ---
 <Page title="About · Daniela Peñaranda" description="12+ years in UX and product design across Spain, France and the US. How I work, the path that shaped it, and what colleagues say." current="about">
-  <Fragment set:html={p0.split('<!--HOW-->')[0]} /><HowIWork lang="en" /><Fragment set:html={p0.split('<!--HOW-->')[1]} /><Timeline steps={path} /><Fragment set:html={p1} /><a class="btn btn-s" href={site.resume} download>Download my résumé (PDF, 80 KB) <Icon name="down" /></a><Fragment set:html={p2} />
+  <Fragment set:html={p0.split('<!--HOW-->')[0]} /><Fragment set:html={p0.split('<!--HOW-->')[1]} /><Timeline steps={path} /><Fragment set:html={p1} /><a class="btn btn-s" href={site.resume} download>Download my résumé (PDF, 80 KB) <Icon name="down" /></a><Fragment set:html={p2} />
 </Page>
