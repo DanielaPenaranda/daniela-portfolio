@@ -44,7 +44,7 @@ export const work: WorkItem[] = [
     title: 'Making accessibility everyone’s job',
     href: '/work/accessibility/',
     meta: 'Staff Product Designer · OpenClassrooms · EdTech',
-    summary: 'A ten month plan that turned accessibility into a shared practice across four product squads.',
+    summary: 'A ten-month plan that turned accessibility into a shared practice across four product squads.',
     role: 'Staff Product Designer. Started and led the accessibility practice across four squads.',
     skills: ['Accessibility strategy','Design systems','Design ops','Cross-team leadership'],
     visual: 'Screenshot · Accessibility practice',
