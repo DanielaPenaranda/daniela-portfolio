@@ -154,3 +154,12 @@
 [data-v=m] .lab-beyond{display:block}
 @media (min-width:961px){[data-v=m] .lab-beyond .stats-4{grid-template-columns:repeat(4,1fr)}}
 @media (min-width:641px) and (max-width:960px){[data-v=m] .lab-beyond .stats-4{grid-template-columns:repeat(2,1fr)}}
+/* M · testimonials ordered by reading heat (F pattern: first row, left first) with the most Staff signals first, and the key phrase in bold */
+.lab-key{font-weight:inherit}
+[data-v=m] .c .qgrid .lab-key{font-weight:var(--fw-bold)}
+[data-v=m] .c .qgrid>:nth-child(2){order:1}
+[data-v=m] .c .qgrid>:nth-child(1){order:2}
+[data-v=m] .c .qgrid>:nth-child(5){order:3}
+[data-v=m] .c .qgrid>:nth-child(4){order:4}
+[data-v=m] .c .qgrid>:nth-child(3){order:5}
+[data-v=m] .c .qgrid>:nth-child(6){order:6}

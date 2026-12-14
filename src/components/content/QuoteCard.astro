@@ -4,5 +4,6 @@ import { langOf, ui } from '../../i18n';
 interface Props { t: Testimonial }
 const { t } = Astro.props;
 const u = ui[langOf(Astro.url.pathname)];
+const [a, b] = t.key && t.quote.includes(t.key) ? t.quote.split(t.key) : [t.quote, undefined];
 ---
-<figure class="qc"><blockquote>“{t.quote}”</blockquote><figcaption class="who"><span>{t.name}<small>{t.role}{t.translated && u.translated(t.translated)}</small></span></figcaption></figure>
+<figure class="qc"><blockquote>“{a}{b !== undefined && <><b class="lab-key">{t.key}</b>{b}</>}”</blockquote><figcaption class="who"><span>{t.name}<small>{t.role}{t.translated && u.translated(t.translated)}</small></span></figcaption></figure>
