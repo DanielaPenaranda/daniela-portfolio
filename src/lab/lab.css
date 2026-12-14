@@ -146,7 +146,12 @@
 [data-v=m] .lab-props-m{display:block;margin-top:var(--sp-64)}
 [data-v=m] .lab-props-m li{border:1px solid var(--line)}
 [data-v=m] .lab-props-m .lp-ico{background:var(--sage)}
-[data-v=m] .lab-props-m p{font-size:var(--fs-md);line-height:var(--lh-text);color:var(--ink)}
+/* Principle cards follow the case card: same padding and gap, h3 at the card title style, body text at the default size, the hero tag at the bottom */
+[data-v=m] .lab-props-m>ul>li{padding:var(--sp-32);gap:var(--sp-16)}
+[data-v=m] .lab-props-m h3{font-size:var(--fs-h3);line-height:var(--lh-title);letter-spacing:var(--ls-h3);font-weight:var(--fw-bold)}
+[data-v=m] .lab-props-m p{margin:0;font-size:inherit;line-height:inherit;color:var(--ink)}
+[data-v=m] .lab-props-m .tags{display:flex;flex-wrap:wrap;margin:auto 0 0;padding-top:var(--sp-8)}
+@media (max-width:640px){[data-v=m] .lab-props-m li{padding:var(--sp-24)}}
 [data-v=m] .c .card .body>.role{display:none}
 [data-v=m] .lab-skills{display:block}
 [data-v=m] .lab-skills .tags{margin-top:var(--sp-12)}
@@ -174,3 +179,5 @@
 @media (max-width:480px){[data-v=m] .lab-cert-logos{grid-template-columns:repeat(2,minmax(0,1fr))}}
 [data-v=m] .lab-cert-logos .logo{height:auto;max-width:100%}
 [data-v=m] .lab-certs .lab-certs-link{margin-top:0}
+/* M · tags inside the principle cards keep the tag component, not the card rules */
+[data-v=m] .lab-props-m .tags li{display:inline-block;white-space:nowrap;background:var(--sage);border:0;border-radius:var(--r-pill);padding:var(--sp-8) var(--sp-16);gap:0;font-size:var(--fs-sm);font-weight:var(--fw-medium)}

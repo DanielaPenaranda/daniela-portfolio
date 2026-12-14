@@ -22,16 +22,16 @@ const label = lang === 'es' ? 'Cómo trabajo' : 'How I work';
 const ms = {"compass": {"vb": "0 -960 960 960", "d": "m261.91-261.91 300.72-135.46 135.46-300.72-300.72 135.46-135.46 300.72ZM480-440q-17 0-28.5-11.5T440-480q0-17 11.5-28.5T480-520q17 0 28.5 11.5T520-480q0 17-11.5 28.5T480-440Zm0 368.13q-84.91 0-159.34-32.12-74.44-32.12-129.5-87.17-55.05-55.06-87.17-129.5Q71.87-395.09 71.87-480t32.12-159.34q32.12-74.44 87.17-129.5 55.06-55.05 129.5-87.17 74.43-32.12 159.34-32.12t159.34 32.12q74.44 32.12 129.5 87.17 55.05 55.06 87.17 129.5 32.12 74.43 32.12 159.34t-32.12 159.34q-32.12 74.44-87.17 129.5-55.06 55.05-129.5 87.17Q564.91-71.87 480-71.87Zm0-91q133.04 0 225.09-92.04 92.04-92.05 92.04-225.09 0-133.04-92.04-225.09-92.05-92.04-225.09-92.04-133.04 0-225.09 92.04-92.04 92.05-92.04 225.09 0 133.04 92.04 225.09 92.05 92.04 225.09 92.04ZM480-480Z"}, "search": {"vb": "0 -960 960 960", "d": "M783.52-110.91 529.85-364.59q-29.76 23.05-68.64 36.57-38.88 13.52-83.12 13.52-111.16 0-188.33-77.17-77.17-77.18-77.17-188.33t77.17-188.33q77.17-77.17 188.33-77.17 111.15 0 188.32 77.17 77.18 77.18 77.18 188.33 0 44.48-13.52 83.12-13.53 38.64-36.57 68.16l253.91 254.15-63.89 63.66ZM378.09-405.5q72.84 0 123.67-50.83 50.83-50.82 50.83-123.67t-50.83-123.67q-50.83-50.83-123.67-50.83-72.85 0-123.68 50.83-50.82 50.82-50.82 123.67t50.82 123.67q50.83 50.83 123.68 50.83Z"}, "spark": {"vb": "0 0 24 24", "d": "M19 9.175 17.7 6.3 14.825 5 17.7 3.7 19 .825 20.325 3.7l2.85 1.3-2.85 1.3Zm0 14L17.7 20.3 14.825 19l2.875-1.3 1.3-2.875 1.325 2.875 2.85 1.3-2.85 1.3Zm-9.975-2.95-2.55-5.65L.825 12l5.65-2.575 2.55-5.65 2.575 5.65L17.25 12l-5.65 2.575Zm0-5.075 1-2.15 2.15-1-2.15-1-1-2.15-1 2.15-2.15 1 2.15 1Zm0-3.15Z"}, "a11y": {"vb": "0 -960 960 960", "d": "M480.03-721.91q-34.46 0-59.04-24.55-24.58-24.54-24.58-59.01 0-34.46 24.55-59.04 24.54-24.58 59.01-24.58 34.46 0 59.04 24.55 24.58 24.54 24.58 59.01 0 34.46-24.55 59.04-24.54 24.58-59.01 24.58ZM355.7-77.37V-595.7q-59.54-4.9-121.05-14.71-61.52-9.81-118-25.29l21.92-86.45q78.95 21.48 167.31 30.86 88.36 9.38 174.12 9.38t174.24-9.38q88.48-9.38 167.67-30.86l21.68 86.45q-56.96 15-118.24 25-61.28 10-121.05 14.99v518.34h-87.17V-320h-74.26v242.63H355.7Z"}}; // Material Symbols Outlined, fill 0, weight 500, grade 0, optical size 24, 32 px in a 48 px circle, chosen by Daniela in Figma (frame 47:2723) (Apache 2.0), option M
 const strong = {
   en: [
-    { i: 'compass', t: 'Frame the right problems', b: 'Discovery, user research and data to find the problem that truly matters to the business.' },
-    { i: 'search', t: 'Decide what to build', b: 'I prioritise with product and business, validate hypotheses before the build and align teams around a shared strategy.' },
-    { i: 'spark', t: 'Design AI people can trust', b: 'Transparent, controllable AI experiences, with clear limits and risk assessment from the design stage.' },
-    { i: 'a11y', t: 'Accessible from the start', b: 'WCAG 2.2 AA and ecodesign built into the design system and every release.' },
+    { i: 'compass', t: 'Frame the right problems', tag: 'Product discovery', b: 'Discovery, user research and data to find the problem that truly matters to the business.' },
+    { i: 'search', t: 'Decide what to build', tag: 'Product strategy', b: 'I prioritise with product and business, validate hypotheses before the build and align teams around a shared strategy.' },
+    { i: 'spark', t: 'Design AI people can trust', tag: 'AI product design', b: 'Transparent, controllable AI experiences, with clear limits and risk assessment from the design stage.' },
+    { i: 'a11y', t: 'Accessible from the start', tag: 'Accessibility', b: 'WCAG 2.2 AA and ecodesign built into the design system and every release.' },
   ],
   es: [
-    { i: 'compass', t: 'Plantear los problemas correctos', b: 'Discovery, investigación con usuarios y datos para encontrar el problema que de verdad importa al negocio.' },
-    { i: 'search', t: 'Decidir qué construir', b: 'Priorizo con producto y negocio, valido hipótesis antes de construir y alineo a los equipos en torno a una estrategia común.' },
-    { i: 'spark', t: 'Diseñar IA en la que confiar', b: 'Experiencias con IA transparentes y controlables, con límites claros y evaluación de riesgos desde el diseño.' },
-    { i: 'a11y', t: 'Accesible desde el inicio', b: 'WCAG 2.2 AA y ecodiseño integrados en el sistema de diseño y en cada entrega.' },
+    { i: 'compass', t: 'Plantear los problemas correctos', tag: 'Product discovery', b: 'Discovery, investigación con usuarios y datos para encontrar el problema que de verdad importa al negocio.' },
+    { i: 'search', t: 'Decidir qué construir', tag: 'Estrategia de producto', b: 'Priorizo con producto y negocio, valido hipótesis antes de construir y alineo a los equipos en torno a una estrategia común.' },
+    { i: 'spark', t: 'Diseñar IA en la que confiar', tag: 'Diseño de producto con IA', b: 'Experiencias con IA transparentes y controlables, con límites claros y evaluación de riesgos desde el diseño.' },
+    { i: 'a11y', t: 'Accesible desde el inicio', tag: 'Accesibilidad', b: 'WCAG 2.2 AA y ecodiseño integrados en el sistema de diseño y en cada entrega.' },
   ],
 }[lang];
 // Option L (14 dic): the same four ideas as a typographic row. No icons, no card, short lines that do not repeat the lead.
@@ -57,12 +57,12 @@ const pillars = {
     {x.i === 'search' && <><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/><path d="M8 10.5h5M10.5 8v5"/></>}
     {x.i === 'spark' && <><path d="M12 3.5c.6 3.9 2.6 5.9 6.5 6.5-3.9.6-5.9 2.6-6.5 6.5-.6-3.9-2.6-5.9-6.5-6.5 3.9-.6 5.9-2.6 6.5-6.5z"/><path d="M18.5 16v4M16.5 18h4"/></>}
     {x.i === 'a11y' && <><circle cx="12" cy="12" r="9"/><circle cx="12" cy="7.6" r="1.2"/><path d="M7.5 10h9M12 10v4l-2.2 4M12 14l2.2 4"/></>}
-  </svg></span><h3>{x.t}</h3><p set:html={x.b} /></li>
+  </svg></span><h3>{x.t}</h3><p set:html={x.b} />{x.tag && <ul class="tags"><li>{x.tag}</li></ul>}</li>
 ))}
 </ul></section>
 <section class="lab-props lab-props-m" aria-label={label}><ul>
 {strong.map((x) => (
-  <li><span class="lp-ico" aria-hidden="true"><svg viewBox={ms[x.i].vb} width="32" height="32" fill="currentColor" focusable="false"><path d={ms[x.i].d} /></svg></span><h3>{x.t}</h3><p set:html={x.b} /></li>
+  <li><span class="lp-ico" aria-hidden="true"><svg viewBox={ms[x.i].vb} width="32" height="32" fill="currentColor" focusable="false"><path d={ms[x.i].d} /></svg></span><h3>{x.t}</h3><p set:html={x.b} />{x.tag && <ul class="tags"><li>{x.tag}</li></ul>}</li>
 ))}
 </ul></section>
 <section class="lab-pillars" aria-label={label}><ol>
