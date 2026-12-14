@@ -5,16 +5,16 @@ const { lang = 'en' } = Astro.props;
 const ms = {"compass": {"vb": "0 0 32 32", "d": "M2.86621 29.1334V2.8667H29.1329V29.1334H2.86621ZM7.06621 24.9334H24.9329V7.0667H7.06621V24.9334ZM15.9995 20.9334C14.6218 20.9334 13.4529 20.4578 12.4929 19.5067C11.5329 18.5556 11.0573 17.3867 11.0662 16C11.0751 14.6134 11.5551 13.4489 12.5062 12.5067C13.4573 11.5645 14.6218 11.0845 15.9995 11.0667C17.3773 11.0489 18.5462 11.5289 19.5062 12.5067C20.4662 13.4845 20.9418 14.6489 20.9329 16C20.924 17.3511 20.444 18.52 19.4929 19.5067C18.5418 20.4934 17.3773 20.9689 15.9995 20.9334Z"}, "search": {"vb": "0 0 32 32", "d": "M14.4801 29.6V24.4667H7.90673L3.7334 20.28L7.92006 16.0934H14.4934V13.4267H5.06673V5.06669H14.4934V2.40002H17.5334V5.06669H24.1067L28.2667 9.24002L24.0801 13.4267H17.5201V16.0934H26.9334V24.4667H17.5201V29.6H14.4801Z"}, "spark": {"vb": "0 0 32 32", "d": "M25.3329 12.2333L23.5996 8.39998L19.7663 6.66664L23.5996 4.93331L25.3329 1.09998L27.0996 4.93331L30.8996 6.66664L27.0996 8.39998L25.3329 12.2333ZM25.3329 30.9L23.5996 27.0666L19.7663 25.3333L23.5996 23.6L25.3329 19.7666L27.0996 23.6L30.8996 25.3333L27.0996 27.0666L25.3329 30.9ZM12.0329 26.9666L8.63294 19.4333L1.09961 16L8.63294 12.5666L12.0329 5.03331L15.4663 12.5666L22.9996 16L15.4663 19.4333L12.0329 26.9666Z"}, "a11y": {"vb": "0 0 32 32", "d": "M14.0269 7.11995C13.4847 6.56884 13.2136 5.91106 13.2136 5.14662C13.2136 4.38218 13.4847 3.7244 14.0269 3.17329C14.5691 2.62218 15.2269 2.35106 16.0002 2.35995C16.7736 2.36884 17.4313 2.63995 17.9736 3.17329C18.5158 3.70662 18.7869 4.3644 18.7869 5.14662C18.7869 5.92884 18.5158 6.58662 17.9736 7.11995C17.4313 7.65329 16.7736 7.9244 16.0002 7.93329C15.2269 7.94217 14.5691 7.67106 14.0269 7.11995ZM11.8536 29.4266V12.1466C10.5291 12.0311 9.18689 11.8666 7.82689 11.6533C6.46689 11.44 5.15578 11.16 3.89355 10.8133L4.61355 7.93329C6.37355 8.4044 8.23578 8.74662 10.2002 8.95995C12.1647 9.17329 14.098 9.27551 16.0002 9.26662C17.9024 9.25773 19.8402 9.15551 21.8136 8.95995C23.7869 8.7644 25.6491 8.42217 27.4002 7.93329L28.1202 10.8133C26.858 11.1511 25.5424 11.4311 24.1736 11.6533C22.8047 11.8755 21.4624 12.04 20.1469 12.1466V29.4266H17.2402V21.3333H14.7602V29.4266H11.8536Z"}};
 const items = {
   en: [
-    { i: 'compass', t: 'Frame the right problems', b: 'Discovery, user research and data to find the problem that truly matters.' },
-    { i: 'search', t: 'Decide what to build', b: 'I prioritise with product and business, validate hypotheses before the build and align teams around a shared strategy.' },
-    { i: 'spark', t: 'Design AI people can trust', b: 'I design transparent, controllable AI experiences, with clear limits and risk assessment from the design stage.' },
-    { i: 'a11y', t: 'Design for everyone', b: 'I build WCAG 2.2 AA and ecodesign into the design system and every release.' },
+    { i: 'compass', t: 'Frame the right problem', b: 'Research and data to find what truly matters.' },
+    { i: 'search', t: 'Decide what to build', b: 'I validate hypotheses and align product and business around a shared strategy.' },
+    { i: 'spark', t: 'AI people can trust', b: 'Transparent experiences, with clear limits and risks assessed from the design stage.' },
+    { i: 'a11y', t: 'Design for everyone', b: 'WCAG 2.2 AA accessibility and ecodesign in the system and in every release.' },
   ],
   es: [
-    { i: 'compass', t: 'Plantear los problemas correctos', b: 'Discovery, investigación con usuarios y datos para encontrar el problema que de verdad importa.' },
-    { i: 'search', t: 'Decidir qué construir', b: 'Priorizo con producto y negocio, valido hipótesis antes de construir y alineo a los equipos en torno a una estrategia común.' },
-    { i: 'spark', t: 'Diseñar IA en la que confiar', b: 'Diseño experiencias con IA transparentes y controlables, con límites claros y evaluación de riesgos desde el diseño.' },
-    { i: 'a11y', t: 'Diseñar para todas las personas', b: 'Integro WCAG 2.2 AA y ecodiseño en el sistema de diseño y en cada entrega.' },
+    { i: 'compass', t: 'Plantear el problema correcto', b: 'Investigación y datos para encontrar lo que de verdad importa.' },
+    { i: 'search', t: 'Decidir qué construir', b: 'Valido hipótesis y alineo a producto y negocio en una estrategia común.' },
+    { i: 'spark', t: 'IA en la que confiar', b: 'Experiencias transparentes, con límites claros y riesgos evaluados desde el diseño.' },
+    { i: 'a11y', t: 'Diseñar para todas las personas', b: 'Accesibilidad WCAG 2.2 AA y ecodiseño en el sistema y en cada entrega.' },
   ],
 }[lang];
 const k = lang === 'es' ? { kicker: 'Principios', title: 'Cómo trabajo' } : { kicker: 'Principles', title: 'How I work' };
