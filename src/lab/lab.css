@@ -149,7 +149,7 @@
 /* Principle cards follow the case card: same padding and gap, h3 at the card title style, body text at the default size, the hero tag at the bottom */
 [data-v=m] .lab-props-m>ul>li{padding:var(--sp-32);gap:var(--sp-16)}
 [data-v=m] .lab-props-m h3{font-size:var(--fs-h3);line-height:var(--lh-title);letter-spacing:var(--ls-h3);font-weight:var(--fw-bold)}
-[data-v=m] .lab-props-m p{margin:0;font-size:inherit;line-height:inherit;color:var(--ink)}
+[data-v=m] .lab-props-m li p{margin:0;font-size:inherit;line-height:inherit;color:var(--ink)}
 [data-v=m] .lab-props-m .tags{display:flex;flex-wrap:wrap;margin:auto 0 0;padding-top:var(--sp-8)}
 @media (max-width:640px){[data-v=m] .lab-props-m li{padding:var(--sp-24)}}
 [data-v=m] .c .card .body>.role{display:none}
