@@ -684,3 +684,4 @@ html:has(.subbar){scroll-padding-top:calc(150px + var(--sp-24))}
 /* Home on a neutral background, so quotes on --sage read well */
 .c:has(.hero){background:var(--bg)}
 .c .cs-body>:is(.quote,.quotes)+p{margin-top:var(--sp-24)}
+.c .pg-sec>.pg-grid3+p{margin-top:var(--sp-24)}
