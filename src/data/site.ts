@@ -3,6 +3,6 @@ export const site = {
   name: 'Daniela Peñaranda',
   email: 'danielapenaranda.designer@gmail.com',
   linkedin: 'https://www.linkedin.com/in/daniela-penaranda/',
-  resume: '#',      // English résumé PDF
-  resumeEs: '#',    // CV en español (PDF)
+  resume: '/cv/Daniela-Penaranda-CV-EN.pdf',      // English résumé PDF
+  resumeEs: '/cv/Daniela-Penaranda-CV-ES.pdf',    // CV en español (PDF)
 };
