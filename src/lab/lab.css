@@ -80,21 +80,24 @@
    Provisional colours until she sends screenshots with the exact codes. Same type scale and spacing tokens, only colour tokens change.
    Deeper black text, a warm brown for eyebrows and the menu, a sand band behind Featured work, butter cards for testimonials,
    one card line everywhere, a deep brown contact block, and the header Let's talk as a secondary button. ---------- */
-[data-v=g] .c{--ink:#0B0B0B;--brown:#7A4E2D;--brown-deep:#3B2819;--sand:#F2EADF;--sand-line:#D9C7B0;--butter:#FBF2D5;--butter-line:#E6D49C;--line:var(--sand-line)}
+:is([data-v=g],[data-v=h]) .c{--ink:#0B0B0B;--brown:#7A4E2D;--brown-deep:#3B2819;--sand:#F2EADF;--sand-line:#D9C7B0;--butter:#FBF2D5;--butter-line:#E6D49C;--line:var(--sand-line)}
 /* menu and eyebrows in brown; the hero role one step bigger, like their section kicker */
-[data-v=g] .c .links a:not(.btn),[data-v=g] .c .langsel>summary{color:var(--brown)!important}
-[data-v=g] .c .links a[aria-current]:not(.btn){color:var(--ink)!important}
-[data-v=g] .c .hero .eyebrow{font-size:var(--fs-h4);color:var(--brown)!important}
-[data-v=g] .c .kicker,[data-v=g] .c .head .kicker,[data-v=g] .c .pg-sec>.label,[data-v=g] .c .cs-sec>.label,[data-v=g] .c .next>.label{color:var(--brown)!important}
+:is([data-v=g],[data-v=h]) .c .links a:not(.btn),:is([data-v=g],[data-v=h]) .c .langsel>summary{color:var(--brown)!important}
+:is([data-v=g],[data-v=h]) .c .links a[aria-current]:not(.btn){color:var(--ink)!important}
+:is([data-v=g],[data-v=h]) .c .hero .eyebrow{font-size:var(--fs-h4);color:var(--brown)!important}
+:is([data-v=g],[data-v=h]) .c .kicker,:is([data-v=g],[data-v=h]) .c .head .kicker,:is([data-v=g],[data-v=h]) .c .pg-sec>.label,:is([data-v=g],[data-v=h]) .c .cs-sec>.label,:is([data-v=g],[data-v=h]) .c .next>.label{color:var(--brown)!important}
 /* Featured work on a full-width sand band, white cards with one line colour (cards and list rows alike) */
-[data-v=g] .c .sec:has(#work){position:relative;background:var(--sand);box-shadow:0 0 0 100vmax var(--sand);clip-path:inset(0 -100vmax);padding-block:var(--sp-80)}
-[data-v=g] .c .sec:has(#work) .card,[data-v=g] .c .sec:has(#work) .li{background:var(--surf);border-color:var(--sand-line)}
+:is([data-v=g],[data-v=h]) .c .sec:has(#work){position:relative;background:var(--sand);box-shadow:0 0 0 100vmax var(--sand);clip-path:inset(0 -100vmax);padding-block:var(--sp-80)}
+:is([data-v=g],[data-v=h]) .c .sec:has(#work) .card,:is([data-v=g],[data-v=h]) .c .sec:has(#work) .li{background:var(--surf);border-color:var(--sand-line)}
 /* testimonials on butter cards */
-[data-v=g] .c .voices .qc{background:var(--butter);border-color:var(--butter-line)}
-[data-v=g] .c .voices .who{border-top-color:var(--butter-line)}
+:is([data-v=g],[data-v=h]) .c .voices .qc{background:var(--butter);border-color:var(--butter-line)}
+:is([data-v=g],[data-v=h]) .c .voices .who{border-top-color:var(--butter-line)}
 /* Let's talk block in deep brown */
-[data-v=g] .c .contact{background:var(--brown-deep)!important}
+:is([data-v=g],[data-v=h]) .c .contact{background:var(--brown-deep)!important}
 /* header Let's talk becomes secondary, so the page has one strong call to action at the end */
-[data-v=g] .c .nav .btn-p{background:var(--surf)!important;color:var(--ink)!important;box-shadow:inset 0 0 0 1px var(--line-strong)}
-@media (hover:hover){[data-v=g] .c .nav .btn-p:hover{background:var(--ink)!important;color:var(--surf)!important;box-shadow:none}}
-[data-v=g] .c .contact .kicker{color:#E9D9C4!important}
+:is([data-v=g],[data-v=h]) .c .nav .btn-p{background:var(--surf)!important;color:var(--ink)!important;box-shadow:inset 0 0 0 1px var(--line-strong)}
+@media (hover:hover){:is([data-v=g],[data-v=h]) .c .nav .btn-p:hover{background:var(--ink)!important;color:var(--surf)!important;box-shadow:none}}
+:is([data-v=g],[data-v=h]) .c .contact .kicker{color:#E9D9C4!important}
+
+/* H · Marrón y salvia sin degradado (14 dic): same as G, page background flat instead of turning sage at the bottom */
+[data-v=h] .c:has(.hero){background:var(--bg)}
