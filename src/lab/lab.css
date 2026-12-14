@@ -34,9 +34,6 @@
 [data-v=i] .c .card .meta{display:inline-block;align-self:flex-start;background:var(--blush);border-radius:999px;padding:var(--sp-4) var(--sp-12);color:var(--ink)}
 [data-v=i] .c .more,[data-v=i] .c .btn-s{border-color:var(--burgundy);color:var(--burgundy)}
 [data-v=i] .c .stat b{color:var(--ink)}
-/* Listing rows as pills, like the FAQ */
-[data-v=i] .c .cell-row .li{border-radius:999px;padding:var(--sp-20) var(--sp-40)}
-@media (max-width:960px){[data-v=i] .c .cell-row .li{border-radius:24px;padding:var(--sp-20) var(--sp-24)}}
 /* Speaking figures as soft blush cards without line, text at the bottom */
 [data-v=i] .c .st{background:var(--blush);border-color:transparent;display:flex;flex-direction:column;gap:var(--sp-32)}
 [data-v=i] .c .st b{font-weight:var(--fw-regular);color:var(--ink)}
@@ -48,7 +45,7 @@
 /* Contact in burgundy, footer in cocoa */
 [data-v=i] .c .contact{background:var(--burgundy)!important}
 [data-v=i] .c .contact .kicker{color:#E9D3D3!important}
-[data-v=i] .c .foot{background:var(--cocoa);color:var(--on-dark);box-shadow:0 0 0 100vmax var(--cocoa);clip-path:inset(0 -100vmax);padding-block:var(--sp-48)}
+[data-v=i] .c .foot{background:var(--cocoa);color:var(--on-dark);box-shadow:0 0 0 100vmax var(--cocoa);clip-path:inset(0 -100vmax);padding-block:var(--sp-24)}
 [data-v=i] .c .foot a{color:var(--on-dark)!important}
 /* I: lighter weights everywhere, like NN/g (headings medium, cards and quotes regular) */
 [data-v=i] .c main h2:not(.lg-sec h2),[data-v=i] .c .contact h2,[data-v=i] .c h1{font-weight:var(--fw-medium)!important}
@@ -57,9 +54,9 @@
 [data-v=i] .c .st b{font-weight:var(--fw-regular)!important}
 [data-v=i] .c .st p{color:var(--ink)!important}
 [data-v=i] .c .voices .qc blockquote{font-weight:var(--fw-regular)}
-/* I: no sage smile, a soft lavender light at the top right instead */
-[data-v=i] .c .hero::before{display:none}
-[data-v=i] .c:has(.hero){background:radial-gradient(50% 45% at 100% 0,var(--lav),transparent 75%) no-repeat,var(--bg)}
+/* I: the same blurred smile as Actual, in lavender, on a flat white page */
+[data-v=i] .c{--smile-i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='45 0 38 19'%3E%3Cpath fill='%23D2C6FA' d='M64.1 9.4C58.9 9.4 54.7 5.2 54.7 0H45.3C45.3 10.4 53.7 18.8 64.1 18.8C74.5 18.8 82.9 10.4 82.9 0H73.6C73.6 5.2 69.3 9.4 64.1 9.4Z'/%3E%3C/svg%3E")}
+[data-v=i] .c .hero::before{background-image:var(--smile-i)}
 /* I: header on scroll stays white with a thin blush line, never sage */
 [data-v=i] .c .nav.is-scrolled{background:var(--surf);border-bottom:1px solid var(--blush-line)}
 @media (prefers-reduced-motion:no-preference){@supports (animation-timeline: scroll()){[data-v=i] .c .nav{animation-name:lab-i-hdr}}}
