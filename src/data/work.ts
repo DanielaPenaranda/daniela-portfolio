@@ -20,7 +20,7 @@ export interface WorkItem {
 export const work: WorkItem[] = [
   {
     kind: 'lead',
-    title: 'Rethinking candidate matching, from sending more applications to giving people back control',
+    title: 'From sending more applications to giving people back control',
     href: '/work/candidate-matching/',
     meta: 'Staff Product Designer · OpenClassrooms · EdTech',
     summary: 'Students looking for a company for their training were sending more applications without finding more opportunities. I helped the team question the role of automation in the job search.',
@@ -76,7 +76,7 @@ export const work: WorkItem[] = [
 export const workEs: WorkItem[] = [
   {
     kind: 'lead',
-    title: 'Repensar el matching de candidatos, de enviar más candidaturas a devolver el control a las personas',
+    title: 'De enviar más candidaturas a devolver el control a las personas',
     href: '/es/proyectos/candidate-matching/',
     meta: 'Staff Product Designer · OpenClassrooms · EdTech',
     summary: 'Los estudiantes que buscaban una empresa para su formación enviaban más candidaturas sin encontrar más oportunidades. Ayudé al equipo a cuestionar el papel de la automatización en la búsqueda de empleo.',
