@@ -62,7 +62,7 @@
 :is([data-v=i],[data-v=j],[data-v=k]) .c .foot a{color:var(--o-foot-ink)!important}
 @media (hover:hover){:is([data-v=j],[data-v=k]) .c .foot a:hover{color:var(--ink)!important}}
 /* K: text links with an arrow keep one continuous underline, under the arrow too */
-[data-v=k] .c :is(.contact .ce-li,.tlink,.foot a){text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 calc(50% + .75em)/100% 1px no-repeat}
+[data-v=k] .c :is(.contact .ce-li,.tlink,.foot a){text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 calc(50% + .75em)/100% 1px no-repeat content-box}
 @media (hover:hover){[data-v=k] .c :is(.contact .ce-li,.tlink,.foot a):hover{background-size:100% 2px}}
 /* One button system: every outline button (Read the case, Read the original, Menu, header Let's talk) is deep brown, and fills deep brown on hover */
 @media (hover:hover){:is([data-v=i],[data-v=j],[data-v=k]) .c :is(.more,.btn-s,.nav .btn-p):hover{background:var(--o-brown-deep)!important;border-color:var(--o-brown-deep)!important;color:var(--surf)!important}}
@@ -70,3 +70,6 @@
    sage only for surfaces and lines, one grey (muted-strong) for meta. Text on a sage surface is ink. */
 [data-v=k] .c .card .meta,[data-v=k] .c .stat span{color:var(--ink)!important}
 [data-v=k] .c .contact p{color:var(--on-dark)!important}
+/* K: no cold greys. The existing grey tokens take warm brown values (secondary text, lines, placeholders, soft fills) */
+[data-v=k] .c{--muted-strong:#5C4540;--muted:var(--muted-strong);--line-strong:#8A7570;--soft:#F4F0EC;--ph-bg:#EEE8E3;--ph-icon:var(--line-strong)}
+[data-v=k] .c{--on-dark:#F7F2ED;--navy:var(--o-brown);--lav:var(--sage);--lav2:var(--sage-line)}
