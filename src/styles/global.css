@@ -671,3 +671,7 @@ html:has(.subbar){scroll-padding-top:calc(150px + var(--sp-24))}
 @media (min-width:961px){.cs-quotes{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (min-width:641px){.c .cs-results:has(>div:nth-child(4):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (min-width:1101px){.c .cs-results:has(>div:nth-child(4):last-child){grid-template-columns:repeat(4,minmax(0,1fr))}}
+/* Cases · figures open with a top rule, quotes on sage (decided 14 Dec) */
+html:root .c .cs-main :is(.cs-stats,.cs-results)>div,html:root .c .pg-hero .cs-results>div{background:transparent;border:0;border-top:1px solid var(--line-strong);border-radius:0;padding:var(--sp-24) 0 0}
+html:root .c .cs-quote{background:var(--sage);border-color:var(--sage)}
+:root .c .cs-quote footer{border-top-color:var(--sage-line)}
