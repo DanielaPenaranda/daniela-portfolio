@@ -94,3 +94,20 @@
 [data-v=k] .c .voices .who small{color:var(--ink)!important}
 [data-v=k] .c :is(.cs-results,.cs-stats,.bp-stats)>div{display:flex;flex-direction:column;gap:var(--sp-32)}
 [data-v=k] .c :is(.cs-results span,.cs-stats span,.bp-stats dd){margin-top:auto!important}
+
+/* L and M (14 dic). Base = Actual (bold display, black Let's talk, sage chips palette). Only the hero changes.
+   Both: lead in ink and one step bigger, for contrast on the gradient. L: chips become a typographic row of four pillars.
+   M: no chips, so Featured work comes up. */
+.lab-pillars{display:none}
+:is([data-v=l],[data-v=m]) .c .hero .lead{font-size:var(--fs-h4);line-height:var(--lh-ui);color:var(--ink)}
+:is([data-v=l],[data-v=m]) .c .hero .tags{display:none}
+[data-v=l] .lab-pillars{display:block;margin-top:var(--sp-64)}
+.lab-pillars ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:var(--sp-32)}
+.lab-pillars li{border-top:2px solid var(--ink);padding-top:var(--sp-16);display:flex;flex-direction:column;gap:var(--sp-8)}
+.lab-pillars .lpl-n{font-size:var(--fs-sm);font-weight:var(--fw-semibold);color:var(--muted-strong);font-variant-numeric:tabular-nums}
+.lab-pillars h3{margin:0;font-size:var(--fs-h4);line-height:var(--lh-ui);letter-spacing:var(--ls-h4);font-weight:var(--fw-bold);text-wrap:balance}
+.lab-pillars p{margin:0;font-size:var(--fs-sm);line-height:var(--lh-sm);color:var(--muted-strong)}
+@media (max-width:1100px){.lab-pillars ol{grid-template-columns:repeat(2,1fr);row-gap:var(--sp-40)}}
+@media (max-width:640px){.lab-pillars ol{grid-template-columns:1fr;row-gap:var(--sp-24)}}
+[data-v=m] .c .sec:has(#work){padding-top:var(--sp-80)}
+[data-v=l] .c .sec:has(#work){padding-top:var(--sp-96)}

@@ -18,6 +18,21 @@ const items = {
   ],
 }[lang];
 const label = lang === 'es' ? 'Cómo trabajo' : 'How I work';
+// Option L (14 dic): the same four ideas as a typographic row. No icons, no card, short lines that do not repeat the lead.
+const pillars = {
+  en: [
+    { t: 'Frame the right problem', b: 'Discovery with product and business leaders' },
+    { t: 'Decide what to build', b: 'Research, scenarios and tests before the build' },
+    { t: 'AI people can trust', b: 'Matching, voice agents and assistants' },
+    { t: 'Accessible from the first sketch', b: 'WCAG 2.2 AA and ecodesign, never fixed at the end' },
+  ],
+  es: [
+    { t: 'Plantear el problema correcto', b: 'Discovery con responsables de producto y negocio' },
+    { t: 'Decidir qué construir', b: 'Investigación, escenarios y pruebas antes de construir' },
+    { t: 'IA en la que confiar', b: 'Matching, agentes de voz y asistentes' },
+    { t: 'Accesible desde el primer boceto', b: 'WCAG 2.2 AA y ecodiseño, nunca corregidos al final' },
+  ],
+}[lang];
 ---
 <section class="lab-props" aria-label={label}><ul>
 {items.map((x) => (
@@ -29,3 +44,8 @@ const label = lang === 'es' ? 'Cómo trabajo' : 'How I work';
   </svg></span><h3>{x.t}</h3><p set:html={x.b} /></li>
 ))}
 </ul></section>
+<section class="lab-pillars" aria-label={label}><ol>
+{pillars.map((x, n) => (
+  <li><span class="lpl-n" aria-hidden="true">{String(n + 1).padStart(2, '0')}</span><h3>{x.t}</h3><p>{x.b}</p></li>
+))}
+</ol></section>

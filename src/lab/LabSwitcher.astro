@@ -8,6 +8,8 @@
     <label><input type="radio" name="lab-v" value="i" /> Inspiración NN/g</label>
     <label><input type="radio" name="lab-v" value="j" /> Mezcla</label>
     <label><input type="radio" name="lab-v" value="k" /> Actual + salvia</label>
+    <label><input type="radio" name="lab-v" value="l" /> Actual + pilares</label>
+    <label><input type="radio" name="lab-v" value="m" /> Actual sin chips</label>
   </fieldset>
 </form>
 <script>
@@ -15,7 +17,7 @@
   const q = new URLSearchParams(location.search).get('v');
   let v = q ?? '';
   if (q === null) { try { v = localStorage.getItem('lab-v') ?? ''; } catch {} }
-  if (!['', 'i', 'j', 'k'].includes(v)) v = ''; // retired directions fall back to the current site
+  if (!['', 'i', 'j', 'k', 'l', 'm'].includes(v)) v = ''; // retired directions fall back to the current site
   const set = (val: string) => {
     if (val) root.dataset.v = val; else delete root.dataset.v;
     try { localStorage.setItem('lab-v', val); } catch {}
