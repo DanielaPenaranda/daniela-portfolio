@@ -6,20 +6,20 @@
 /* Option I "Inspiración NN/g" (14 dic): structure and hierarchy close to NN/g course pages, with Daniela's content, tokens and original icons.
    Colours sampled from her screenshots. Headings medium weight, card titles regular, big regular lead. */
 .lab-props{display:none}
-:is([data-v=i],[data-v=j]) .c{--ink:#000;--kicker:#725252;--lav:#E8E1FD;--lav-line:#B5A3F3;--violet:#483594;--blush:#F4EDED;--blush-line:#DAC6C6;--butter:#F7DE96;--burgundy:#3C1416;--burgundy-2:#6C2529;--cocoa:#261212;--line:var(--blush-line);--bg:#fff}
-:is([data-v=i],[data-v=j]) .c:has(.hero){background:var(--bg)}
-:is([data-v=i],[data-v=j]) .c h1,:is([data-v=i],[data-v=j]) .c h2,:is([data-v=i],[data-v=j]) .c .contact h2{font-weight:var(--fw-medium)}
-:is([data-v=i],[data-v=j]) .c h3,:is([data-v=i],[data-v=j]) .c .h3l{font-weight:var(--fw-regular)}
-:is([data-v=i],[data-v=j]) .c .links a:not(.btn),:is([data-v=i],[data-v=j]) .c .langsel>summary{color:var(--ink)!important}
-:is([data-v=i],[data-v=j]) .c .nav .btn-p{background:var(--surf)!important;color:var(--burgundy)!important;box-shadow:inset 0 0 0 1px var(--burgundy)}
-@media (hover:hover){:is([data-v=i],[data-v=j]) .c .nav .btn-p:hover{background:var(--burgundy)!important;color:var(--surf)!important}}
-:is([data-v=i],[data-v=j]) .c .hero .eyebrow{font-size:var(--fs-h4);font-weight:var(--fw-medium);color:var(--kicker)!important}
-:is([data-v=i],[data-v=j]) .c .hero .lead{font-size:var(--fs-h4);line-height:var(--lh-ui);color:var(--ink)}
-:is([data-v=i],[data-v=j]) .c .hero .tags{display:none}
-:is([data-v=i],[data-v=j]) .c .kicker,:is([data-v=i],[data-v=j]) .c .pg-sec>.label,:is([data-v=i],[data-v=j]) .c .cs-sec>.label,:is([data-v=i],[data-v=j]) .c .next>.label{color:var(--kicker)!important}
-:is([data-v=i],[data-v=j]) .c .head p.sub{color:var(--ink)}
+:is([data-v=i],[data-v=j],[data-v=k]) .c{--ink:#000;--kicker:#725252;--lav:#E8E1FD;--lav-line:#B5A3F3;--violet:#483594;--blush:#F4EDED;--blush-line:#DAC6C6;--butter:#F7DE96;--burgundy:#3C1416;--burgundy-2:#6C2529;--cocoa:#261212;--line:var(--blush-line);--bg:#fff}
+:is([data-v=i],[data-v=j],[data-v=k]) .c:has(.hero){background:var(--bg)}
+:is([data-v=i],[data-v=j],[data-v=k]) .c h1,:is([data-v=i],[data-v=j],[data-v=k]) .c h2,:is([data-v=i],[data-v=j],[data-v=k]) .c .contact h2{font-weight:var(--fw-medium)}
+:is([data-v=i],[data-v=j],[data-v=k]) .c h3,:is([data-v=i],[data-v=j],[data-v=k]) .c .h3l{font-weight:var(--fw-regular)}
+:is([data-v=i],[data-v=j],[data-v=k]) .c .links a:not(.btn),:is([data-v=i],[data-v=j],[data-v=k]) .c .langsel>summary{color:var(--ink)!important}
+:is([data-v=i],[data-v=j],[data-v=k]) .c .nav .btn-p{background:var(--surf)!important;color:var(--burgundy)!important;box-shadow:inset 0 0 0 1px var(--burgundy)}
+@media (hover:hover){:is([data-v=i],[data-v=j],[data-v=k]) .c .nav .btn-p:hover{background:var(--burgundy)!important;color:var(--surf)!important}}
+:is([data-v=i],[data-v=j],[data-v=k]) .c .hero .eyebrow{font-size:var(--fs-h4);font-weight:var(--fw-medium);color:var(--kicker)!important}
+:is([data-v=i],[data-v=j],[data-v=k]) .c .hero .lead{font-size:var(--fs-h4);line-height:var(--lh-ui);color:var(--ink)}
+:is([data-v=i],[data-v=j],[data-v=k]) .c .hero .tags{display:none}
+:is([data-v=i],[data-v=j],[data-v=k]) .c .kicker,:is([data-v=i],[data-v=j],[data-v=k]) .c .pg-sec>.label,:is([data-v=i],[data-v=j],[data-v=k]) .c .cs-sec>.label,:is([data-v=i],[data-v=j],[data-v=k]) .c .next>.label{color:var(--kicker)!important}
+:is([data-v=i],[data-v=j],[data-v=k]) .c .head p.sub{color:var(--ink)}
 /* Lavender panel with four propositions */
-:is([data-v=i],[data-v=j]) .lab-props{display:block;margin-top:var(--sp-48)}
+:is([data-v=i],[data-v=j],[data-v=k]) .lab-props{display:block;margin-top:var(--sp-48)}
 .lab-props ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:var(--sp-24)}
 .lab-props li{background:var(--surf);border:1px solid var(--lav-line);border-radius:24px;padding:var(--sp-32);display:flex;flex-direction:column;gap:var(--sp-24)}
 .lab-props .lp-ico{width:48px;height:48px;border-radius:50%;background:var(--lav);display:inline-flex;align-items:center;justify-content:center;color:var(--ink)}
@@ -29,43 +29,51 @@
 @media (max-width:1200px){.lab-props ul{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:640px){.lab-props ul{grid-template-columns:1fr}.lab-props li{padding:var(--sp-24)}}
 /* Featured work on a full width blush band, white cards with a thin blush line */
-:is([data-v=i],[data-v=j]) .c .sec:has(#work){position:relative;background:var(--blush);box-shadow:0 0 0 100vmax var(--blush);clip-path:inset(0 -100vmax);padding-block:var(--sp-80);margin-top:var(--sp-80)}
-:is([data-v=i],[data-v=j]) .c .sec:has(#work) .card,:is([data-v=i],[data-v=j]) .c .cell-row .li,:is([data-v=i],[data-v=j]) .c .st,:is([data-v=i],[data-v=j]) .c .press{background:var(--surf);border-color:var(--blush-line)}
-:is([data-v=i],[data-v=j]) .c .card .meta{display:inline-block;align-self:flex-start;background:var(--blush);border-radius:999px;padding:var(--sp-4) var(--sp-12);color:var(--ink)}
-:is([data-v=i],[data-v=j]) .c .more,:is([data-v=i],[data-v=j]) .c .btn-s{border-color:var(--burgundy);color:var(--burgundy)}
-:is([data-v=i],[data-v=j]) .c .stat b{color:var(--ink)}
+:is([data-v=i],[data-v=j],[data-v=k]) .c .sec:has(#work){position:relative;background:var(--blush);box-shadow:0 0 0 100vmax var(--blush);clip-path:inset(0 -100vmax);padding-block:var(--sp-80);margin-top:var(--sp-80)}
+:is([data-v=i],[data-v=j],[data-v=k]) .c .sec:has(#work) .card,:is([data-v=i],[data-v=j],[data-v=k]) .c .cell-row .li,:is([data-v=i],[data-v=j],[data-v=k]) .c .st,:is([data-v=i],[data-v=j],[data-v=k]) .c .press{background:var(--surf);border-color:var(--blush-line)}
+:is([data-v=i],[data-v=j],[data-v=k]) .c .card .meta{display:inline-block;align-self:flex-start;background:var(--blush);border-radius:999px;padding:var(--sp-4) var(--sp-12);color:var(--ink)}
+:is([data-v=i],[data-v=j],[data-v=k]) .c .more,:is([data-v=i],[data-v=j],[data-v=k]) .c .btn-s{border-color:var(--burgundy);color:var(--burgundy)}
+:is([data-v=i],[data-v=j],[data-v=k]) .c .stat b{color:var(--ink)}
 /* Speaking figures as soft blush cards without line, text at the bottom */
-:is([data-v=i],[data-v=j]) .c .st{background:var(--blush);border-color:transparent;display:flex;flex-direction:column;gap:var(--sp-32)}
-:is([data-v=i],[data-v=j]) .c .st b{font-weight:var(--fw-regular);color:var(--ink)}
-:is([data-v=i],[data-v=j]) .c .st p{margin-top:auto;color:var(--ink)}
+:is([data-v=i],[data-v=j],[data-v=k]) .c .st{background:var(--blush);border-color:transparent;display:flex;flex-direction:column;gap:var(--sp-32)}
+:is([data-v=i],[data-v=j],[data-v=k]) .c .st b{font-weight:var(--fw-regular);color:var(--ink)}
+:is([data-v=i],[data-v=j],[data-v=k]) .c .st p{margin-top:auto;color:var(--ink)}
 /* Testimonials in butter yellow, very round, no line */
-:is([data-v=i],[data-v=j]) .c .voices .qc{background:var(--butter);border-color:transparent;border-radius:40px}
-:is([data-v=i],[data-v=j]) .c .voices .who{border-top-color:transparent}
-:is([data-v=i],[data-v=j]) .c .voices .who small{color:var(--ink)}
+:is([data-v=i],[data-v=j],[data-v=k]) .c .voices .qc{background:var(--butter);border-color:transparent;border-radius:40px}
+:is([data-v=i],[data-v=j],[data-v=k]) .c .voices .who{border-top-color:transparent}
+:is([data-v=i],[data-v=j],[data-v=k]) .c .voices .who small{color:var(--ink)}
 /* Contact in burgundy, footer in cocoa */
-:is([data-v=i],[data-v=j]) .c .contact{background:var(--burgundy)!important}
-:is([data-v=i],[data-v=j]) .c .contact .kicker{color:#E9D3D3!important}
-:is([data-v=i],[data-v=j]) .c .foot{background:var(--cocoa);color:var(--on-dark);box-shadow:0 0 0 100vmax var(--cocoa);clip-path:inset(0 -100vmax);padding-block:var(--sp-24)}
-:is([data-v=i],[data-v=j]) .c .foot a{color:var(--on-dark)!important}
+:is([data-v=i],[data-v=j],[data-v=k]) .c .contact{background:var(--burgundy)!important}
+:is([data-v=i],[data-v=j],[data-v=k]) .c .contact .kicker{color:#E9D3D3!important}
+:is([data-v=i],[data-v=j],[data-v=k]) .c .foot{background:var(--cocoa);color:var(--on-dark);box-shadow:0 0 0 100vmax var(--cocoa);clip-path:inset(0 -100vmax);padding-block:var(--sp-24)}
+:is([data-v=i],[data-v=j],[data-v=k]) .c .foot a{color:var(--on-dark)!important}
 /* I: lighter weights everywhere, like NN/g (headings medium, cards and quotes regular) */
-:is([data-v=i],[data-v=j]) .c main h2:not(.lg-sec h2),:is([data-v=i],[data-v=j]) .c .contact h2,:is([data-v=i],[data-v=j]) .c h1{font-weight:var(--fw-medium)!important}
-:is([data-v=i],[data-v=j]) .c .h3l,:is([data-v=i],[data-v=j]) .c .card h3,:is([data-v=i],[data-v=j]) .c .press blockquote,:is([data-v=i],[data-v=j]) .c .gr blockquote,:is([data-v=i],[data-v=j]) .c .gr .gr-title,:is([data-v=i],[data-v=j]) .c .next-t,:is([data-v=i],[data-v=j]) .c .li h3,:is([data-v=i],[data-v=j]) .c .lg-sec h2{font-weight:var(--fw-regular)!important}
-:is([data-v=i],[data-v=j]) .c .stat b,:is([data-v=i],[data-v=j]) .c .cs-results b,:is([data-v=i],[data-v=j]) .c .cs-stats b,:is([data-v=i],[data-v=j]) .c .bp-stats dt{font-weight:var(--fw-medium)!important}
-:is([data-v=i],[data-v=j]) .c .st b{font-weight:var(--fw-regular)!important}
-:is([data-v=i],[data-v=j]) .c .st p{color:var(--ink)!important}
-:is([data-v=i],[data-v=j]) .c .voices .qc blockquote{font-weight:var(--fw-regular)}
+:is([data-v=i],[data-v=j],[data-v=k]) .c main h2:not(.lg-sec h2),:is([data-v=i],[data-v=j],[data-v=k]) .c .contact h2,:is([data-v=i],[data-v=j],[data-v=k]) .c h1{font-weight:var(--fw-medium)!important}
+:is([data-v=i],[data-v=j],[data-v=k]) .c .h3l,:is([data-v=i],[data-v=j],[data-v=k]) .c .card h3,:is([data-v=i],[data-v=j],[data-v=k]) .c .press blockquote,:is([data-v=i],[data-v=j],[data-v=k]) .c .gr blockquote,:is([data-v=i],[data-v=j],[data-v=k]) .c .gr .gr-title,:is([data-v=i],[data-v=j],[data-v=k]) .c .next-t,:is([data-v=i],[data-v=j],[data-v=k]) .c .li h3,:is([data-v=i],[data-v=j],[data-v=k]) .c .lg-sec h2{font-weight:var(--fw-regular)!important}
+:is([data-v=i],[data-v=j],[data-v=k]) .c .stat b,:is([data-v=i],[data-v=j],[data-v=k]) .c .cs-results b,:is([data-v=i],[data-v=j],[data-v=k]) .c .cs-stats b,:is([data-v=i],[data-v=j],[data-v=k]) .c .bp-stats dt{font-weight:var(--fw-medium)!important}
+:is([data-v=i],[data-v=j],[data-v=k]) .c .st b{font-weight:var(--fw-regular)!important}
+:is([data-v=i],[data-v=j],[data-v=k]) .c .st p{color:var(--ink)!important}
+:is([data-v=i],[data-v=j],[data-v=k]) .c .voices .qc blockquote{font-weight:var(--fw-regular)}
 /* I: the same blurred smile as Actual, in lavender, on a flat white page */
-:is([data-v=i],[data-v=j]) .c{--smile-i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='45 0 38 19'%3E%3Cpath fill='%23D2C6FA' d='M64.1 9.4C58.9 9.4 54.7 5.2 54.7 0H45.3C45.3 10.4 53.7 18.8 64.1 18.8C74.5 18.8 82.9 10.4 82.9 0H73.6C73.6 5.2 69.3 9.4 64.1 9.4Z'/%3E%3C/svg%3E")}
-:is([data-v=i],[data-v=j]) .c .hero::before{background-image:var(--smile-i)}
+:is([data-v=i],[data-v=j],[data-v=k]) .c{--smile-i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='45 0 38 19'%3E%3Cpath fill='%23D2C6FA' d='M64.1 9.4C58.9 9.4 54.7 5.2 54.7 0H45.3C45.3 10.4 53.7 18.8 64.1 18.8C74.5 18.8 82.9 10.4 82.9 0H73.6C73.6 5.2 69.3 9.4 64.1 9.4Z'/%3E%3C/svg%3E")}
+:is([data-v=i],[data-v=j],[data-v=k]) .c .hero::before{background-image:var(--smile-i)}
 /* I: header on scroll stays white with a thin blush line, never sage */
-:is([data-v=i],[data-v=j]) .c .nav.is-scrolled{background:var(--surf);border-bottom:1px solid var(--blush-line)}
-@media (prefers-reduced-motion:no-preference){@supports (animation-timeline: scroll()){:is([data-v=i],[data-v=j]) .c .nav{animation-name:lab-i-hdr}}}
+:is([data-v=i],[data-v=j],[data-v=k]) .c .nav.is-scrolled{background:var(--surf);border-bottom:1px solid var(--blush-line)}
+@media (prefers-reduced-motion:no-preference){@supports (animation-timeline: scroll()){:is([data-v=i],[data-v=j],[data-v=k]) .c .nav{animation-name:lab-i-hdr}}}
 @keyframes lab-i-hdr{to{background-color:var(--surf);border-bottom-color:var(--blush-line)}}
 
 /* Option J "Mezcla" (14 dic): structure and browns of I, sage instead of lavender (propositions and smile),
    testimonials on warm sand instead of yellow, and the simple light footer of Actual. */
-[data-v=j] .c{--lav:var(--sage);--lav-line:#A7B994;--violet:#3D5530;--sand:#F2EADF;--smile-i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='45 0 38 19'%3E%3Cpath fill='%23D3DFC6' d='M64.1 9.4C58.9 9.4 54.7 5.2 54.7 0H45.3C45.3 10.4 53.7 18.8 64.1 18.8C74.5 18.8 82.9 10.4 82.9 0H73.6C73.6 5.2 69.3 9.4 64.1 9.4Z'/%3E%3C/svg%3E")}
-[data-v=j] .c .voices .qc{background:var(--sand)}
-[data-v=j] .c .foot{background:none;box-shadow:none;clip-path:none;color:var(--muted);padding-block:var(--sp-24);border-top:1px solid var(--blush-line)}
-[data-v=j] .c .foot a{color:var(--muted)!important}
-@media (hover:hover){[data-v=j] .c .foot a:hover{color:var(--ink)!important}}
+:is([data-v=j],[data-v=k]) .c{--lav:var(--sage);--lav-line:#A7B994;--violet:#3D5530;--sand:#F2EADF;--smile-i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='45 0 38 19'%3E%3Cpath fill='%23D3DFC6' d='M64.1 9.4C58.9 9.4 54.7 5.2 54.7 0H45.3C45.3 10.4 53.7 18.8 64.1 18.8C74.5 18.8 82.9 10.4 82.9 0H73.6C73.6 5.2 69.3 9.4 64.1 9.4Z'/%3E%3C/svg%3E")}
+:is([data-v=j],[data-v=k]) .c .voices .qc{background:var(--sand)}
+:is([data-v=j],[data-v=k]) .c .foot{background:none;box-shadow:none;clip-path:none;color:var(--muted);padding-block:var(--sp-24);border-top:1px solid var(--blush-line)}
+:is([data-v=j],[data-v=k]) .c .foot a{color:var(--muted)!important}
+@media (hover:hover){:is([data-v=j],[data-v=k]) .c .foot a:hover{color:var(--ink)!important}}
+
+/* Option K "Actual + salvia" (14 dic): Mezcla's structure and type with Actual's palette.
+   No blush or sand backgrounds. Brown text accents, sage lines on every card, flat sage blocks for testimonials and figures. */
+[data-v=k] .c{--bg:#F5F5F5;--blush:var(--sage);--blush-line:var(--lav-line);--line:var(--lav-line)}
+[data-v=k] .c:has(.hero){background:var(--bg)}
+[data-v=k] .c .sec:has(#work){background:none;box-shadow:none;clip-path:none}
+[data-v=k] .c .voices .qc{background:var(--sage)}
+[data-v=k] .c .foot{border-top:0}
