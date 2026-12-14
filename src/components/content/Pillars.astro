@@ -1,0 +1,16 @@
+---
+// Four pillars under the home hero (14 dic, option L "Actual + pilares"). Headlines only, numbered, no card.
+// Copy proposed by Claude, to be reviewed by Daniela.
+interface Props { lang?: 'en' | 'es' }
+const { lang = 'en' } = Astro.props;
+const pillars = {
+  en: ['Frame the right problem', 'Decide what to build', 'AI people can trust', 'Accessible from the first sketch'],
+  es: ['Plantear el problema correcto', 'Decidir qué construir', 'IA en la que confiar', 'Accesible desde el primer boceto'],
+}[lang];
+const label = lang === 'es' ? 'Cómo trabajo' : 'How I work';
+---
+<section class="pillars" aria-label={label}><ol>
+{pillars.map((t, n) => (
+  <li><span class="pl-n" aria-hidden="true">{String(n + 1).padStart(2, '0')}</span><h3>{t}</h3></li>
+))}
+</ol></section>
