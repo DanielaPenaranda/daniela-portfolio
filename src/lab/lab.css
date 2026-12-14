@@ -72,8 +72,7 @@
 
 /* Option K "Actual + salvia" (14 dic): Mezcla's structure and type with Actual's palette.
    No blush or sand backgrounds. Brown text accents, sage lines on every card, flat sage blocks for testimonials and figures. */
-[data-v=k] .c{--bg:#F5F5F5;--blush:var(--sage);--blush-line:var(--lav-line);--line:var(--lav-line)}
+[data-v=k] .c{--bg:#fff;--blush:var(--sage);--blush-line:var(--lav-line);--line:var(--lav-line)}
 [data-v=k] .c:has(.hero){background:var(--bg)}
-[data-v=k] .c .sec:has(#work){background:none;box-shadow:none;clip-path:none}
 [data-v=k] .c .voices .qc{background:var(--sage)}
 [data-v=k] .c .foot{border-top:0}
