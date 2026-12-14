@@ -111,3 +111,37 @@
 @media (max-width:640px){.lab-pillars ol{grid-template-columns:1fr;row-gap:var(--sp-24)}}
 [data-v=m] .c .sec:has(#work){padding-top:var(--sp-80)}
 [data-v=l] .c .sec:has(#work){padding-top:var(--sp-96)}
+
+/* L · Actual + pilares (14 dic, v2). K's colours and colour roles on Actual's type and background.
+   Kept from Actual: page and hero background (gradient and blurred smile), bold weights, no band behind Featured work.
+   Let's talk in the header is filled deep brown. */
+[data-v=l] .c{--o-brown:#3C1416;--o-brown-deep:var(--o-brown);--o-on-brown:var(--on-dark);--o-accent:var(--sage);--o-accent-line:var(--sage-line);--o-card-line:var(--sage-line);--o-quote:var(--sage);--o-stat:var(--sage);--o-nav:var(--sage);--o-nav-line:var(--ink);--sage-line:#A7B994;--sage-ink:#3D5530;--ink:#000;--line:var(--o-card-line);--muted-strong:#5C4540;--muted:var(--muted-strong);--line-strong:#8A7570;--soft:#F4F0EC;--ph-bg:#EEE8E3;--ph-icon:var(--line-strong);--on-dark:#F7F2ED;--navy:var(--o-brown);--lav:var(--sage);--lav2:var(--sage-line)}
+/* Accents in brown: eyebrow, kickers, section labels, pillar numbers */
+[data-v=l] .c .hero .eyebrow,[data-v=l] .c :is(.kicker,.pg-sec>.label,.cs-sec>.label,.next>.label),[data-v=l] .lab-pillars .lpl-n{color:var(--o-brown)!important}
+/* Reading text in ink */
+[data-v=l] .c .head p.sub,[data-v=l] .c .links a:not(.btn),[data-v=l] .c .langsel>summary,[data-v=l] .c :is(.pg-hero .pg-intro,.lg>.pg-intro,.pg-sec>.pg-intro,.next-d,.pg-time p,.cs-facts dd){color:var(--ink)!important}
+/* Header on scroll: sage with an ink line, as in Actual and K */
+[data-v=l] .c .nav.is-scrolled{background:var(--o-nav);border-bottom:1px solid var(--o-nav-line)}
+@media (prefers-reduced-motion:no-preference){@supports (animation-timeline: scroll()){[data-v=l] .c .nav{animation-name:lab-o-hdr}}}
+/* Buttons: header Let's talk filled deep brown; outline buttons deep brown, filled on hover */
+[data-v=l] .c .nav .btn-p{background:var(--o-brown-deep)!important;color:var(--on-dark)!important;box-shadow:none}
+@media (hover:hover){[data-v=l] .c .nav .btn-p:hover{background:var(--ink)!important}}
+[data-v=l] .c :is(.more,.btn-s){border-color:var(--o-brown-deep);color:var(--o-brown-deep)}
+@media (hover:hover){[data-v=l] .c :is(.more,.btn-s):hover{background:var(--o-brown-deep)!important;border-color:var(--o-brown-deep)!important;color:var(--surf)!important}}
+/* Cards: white with the sage line, sage chip for the meta, text on sage in ink */
+[data-v=l] .c :is(.card,.cell-row .li,.press,.cs-facts){background:var(--surf);border-color:var(--o-card-line)}
+[data-v=l] .c .cs-facts{border:1px solid var(--o-card-line)}
+[data-v=l] .c .card .meta{display:inline-block;align-self:flex-start;background:var(--sage);border-radius:999px;padding:var(--sp-4) var(--sp-12);color:var(--ink)!important}
+/* Flat sage blocks, no line: figures and quotes. Text on them in ink */
+[data-v=l] .c :is(.st,.cs-results>div,.cs-stats>div,.bp-stats>div,.quote,.cs-quote,.voices .qc){background:var(--sage);border-color:transparent}
+[data-v=l] .c :is(.voices .who,.quote footer){border-top-color:transparent}
+[data-v=l] .c :is(.st b,.st p,.stat span,.voices .who small,.cs-results b,.cs-results span,.cs-stats b,.cs-stats span,.bp-stats dt,.bp-stats dd,.cs-signals li,.cs-box strong,.cs-box .label,.cs-box .cs-small),[data-v=l] .c :is(.quote,.cs-quote) :is(blockquote,footer,footer *){color:var(--ink)!important}
+/* Contact in deep brown; footer text in warm grey */
+[data-v=l] .c .contact{background:var(--o-brown-deep)!important}
+[data-v=l] .c .contact .kicker{color:var(--o-on-brown)!important}
+[data-v=l] .c .contact p{color:var(--on-dark)!important}
+[data-v=l] .c .foot,[data-v=l] .c .foot a{color:var(--muted-strong)!important}
+@media (hover:hover){[data-v=l] .c .foot a:hover{color:var(--ink)!important}}
+/* Text links with an arrow: one continuous underline, as in K */
+[data-v=l] .c :is(.contact .ce-li,.tlink,.foot a){text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 calc(50% + .75em)/100% 1px no-repeat content-box}
+@media (hover:hover){[data-v=l] .c :is(.contact .ce-li,.tlink,.foot a):hover{background-size:100% 2px}}
