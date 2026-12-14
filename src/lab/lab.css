@@ -12,7 +12,7 @@
 /* J · Mezcla. I with sage instead of lavender, sand testimonials, light footer */
 [data-v=j] .c{--o-bg:#fff;--o-brown:#725252;--o-brown-deep:#3C1416;--o-on-brown:#E9D3D3;--o-accent:var(--sage);--o-accent-line:var(--sage-line);--o-accent-ink:var(--sage-ink);--o-band:#F4EDED;--o-chip:#F4EDED;--o-card-line:#DAC6C6;--o-quote:#F2EADF;--o-quote-r:40px;--o-stat:#F4EDED;--o-foot-bg:transparent;--o-foot-ink:var(--muted);--o-foot-line:#DAC6C6;--o-nav:var(--surf);--o-nav-line:#DAC6C6;--o-smile:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='45 0 38 19'%3E%3Cpath fill='%23D3DFC6' d='M64.1 9.4C58.9 9.4 54.7 5.2 54.7 0H45.3C45.3 10.4 53.7 18.8 64.1 18.8C74.5 18.8 82.9 10.4 82.9 0H73.6C73.6 5.2 69.3 9.4 64.1 9.4Z'/%3E%3C/svg%3E")}
 /* K · Actual + salvia. Actual's palette only: sage lines, flat sage blocks, a very light sage band, dark brown accents */
-[data-v=k] .c{--o-bg:#fff;--o-brown:#4B2621;--o-brown-deep:#3C1416;--o-on-brown:#E9D3D3;--o-accent:var(--sage);--o-accent-line:var(--sage-line);--o-accent-ink:var(--sage-ink);--o-band:var(--sage-soft);--o-chip:var(--sage);--o-card-line:var(--sage-line);--o-quote:var(--sage);--o-quote-r:24px;--o-stat:var(--sage);--o-foot-bg:transparent;--o-foot-ink:var(--muted);--o-foot-line:transparent;--o-nav:var(--sage);--o-nav-line:var(--ink);--o-smile:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='45 0 38 19'%3E%3Cpath fill='%23D3DFC6' d='M64.1 9.4C58.9 9.4 54.7 5.2 54.7 0H45.3C45.3 10.4 53.7 18.8 64.1 18.8C74.5 18.8 82.9 10.4 82.9 0H73.6C73.6 5.2 69.3 9.4 64.1 9.4Z'/%3E%3C/svg%3E")}
+[data-v=k] .c{--o-bg:#fff;--o-brown:#3C1416;--o-brown-deep:var(--o-brown);--o-on-brown:var(--on-dark);--o-accent:var(--sage);--o-accent-line:var(--sage-line);--o-accent-ink:var(--o-brown);--o-band:var(--sage-soft);--o-chip:var(--sage);--o-card-line:var(--sage-line);--o-quote:var(--sage);--o-quote-r:24px;--o-stat:var(--sage);--o-foot-bg:transparent;--o-foot-ink:var(--muted-strong);--o-foot-line:transparent;--o-nav:var(--sage);--o-nav-line:var(--ink);--o-smile:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='45 0 38 19'%3E%3Cpath fill='%23D3DFC6' d='M64.1 9.4C58.9 9.4 54.7 5.2 54.7 0H45.3C45.3 10.4 53.7 18.8 64.1 18.8C74.5 18.8 82.9 10.4 82.9 0H73.6C73.6 5.2 69.3 9.4 64.1 9.4Z'/%3E%3C/svg%3E")}
 :is([data-v=i],[data-v=j],[data-v=k]) .c{--sage-line:#A7B994;--sage-ink:#3D5530;--sage-soft:#F0F4EC;--ink:#000;--bg:var(--o-bg);--line:var(--o-card-line)}
 
 :is([data-v=i],[data-v=j],[data-v=k]) .c:has(.hero){background:var(--bg)}
@@ -64,3 +64,9 @@
 /* K: text links with an arrow keep one continuous underline, under the arrow too */
 [data-v=k] .c :is(.contact .ce-li,.tlink,.foot a){text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 calc(50% + .75em)/100% 1px no-repeat}
 @media (hover:hover){[data-v=k] .c :is(.contact .ce-li,.tlink,.foot a):hover{background-size:100% 2px}}
+/* One button system: every outline button (Read the case, Read the original, Menu, header Let's talk) is deep brown, and fills deep brown on hover */
+@media (hover:hover){:is([data-v=i],[data-v=j],[data-v=k]) .c :is(.more,.btn-s,.nav .btn-p):hover{background:var(--o-brown-deep)!important;border-color:var(--o-brown-deep)!important;color:var(--surf)!important}}
+/* K colour roles. Ink for all reading text, one brown for accents (eyebrow, kickers, highlights, buttons, contact),
+   sage only for surfaces and lines, one grey (muted-strong) for meta. Text on a sage surface is ink. */
+[data-v=k] .c .card .meta,[data-v=k] .c .stat span{color:var(--ink)!important}
+[data-v=k] .c .contact p{color:var(--on-dark)!important}
