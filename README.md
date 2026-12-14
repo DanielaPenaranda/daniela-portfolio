@@ -15,7 +15,7 @@ npm run build    # static files in dist/
 1. Push this folder to a GitHub repository.
 2. In Vercel, "Add New Project", import the repository. Vercel detects Astro, nothing to configure.
 3. Every push to `main` updates the site. Every other branch or pull request gets its own preview URL.
-4. If the final address is not `danielapenaranda.design`, change `site` in `astro.config.mjs` and the sitemap line in `public/robots.txt`.
+4. If the final address is not `danielapenaranda.com`, change `site` in `astro.config.mjs` and the sitemap line in `public/robots.txt`.
 
 ## Structure
 

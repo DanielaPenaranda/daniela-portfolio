@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://danielapenaranda.design/sitemap-index.xml
+Sitemap: https://danielapenaranda.com/sitemap-index.xml

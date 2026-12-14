@@ -13,7 +13,7 @@ interface Props {
 const { title, description, image = '/og/default.png', type = 'website', noindex = false } = Astro.props;
 const lang = Astro.props.lang ?? langOf(Astro.url.pathname);
 const t = ui[lang];
-const site = Astro.site ?? new URL('https://danielapenaranda.design');
+const site = Astro.site ?? new URL('https://danielapenaranda.com');
 const canonical = new URL(Astro.url.pathname, site).href;
 const ogImage = new URL(image, site).href;
 // hreflang: this page and its translation, plus x-default (English)

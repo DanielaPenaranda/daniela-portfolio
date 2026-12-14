@@ -6,7 +6,7 @@
 
 - **Repositorio:** github.com/DanielaPenaranda/daniela-portfolio (Astro, desplegado en Vercel, proyecto "danielapenaranda").
 - **Ramas:**
-  - `main`: web publicada en inglés y español → https://danielapenaranda.design (antes danielapenaranda.vercel.app)
+  - `main`: web publicada en inglés y español → https://danielapenaranda.com (antes danielapenaranda.vercel.app)
   - `es`: inglés + español con selector de idioma → https://danielapenaranda-git-es-daniela-penaranda-s-projects.vercel.app/es/ (se fusiona en `main` solo cuando Daniela lo apruebe).
   - `visual`: laboratorio visual (direcciones A, B, C, D, E con selector abajo a la izquierda). Exploración descartada salvo D; no se fusiona.
 - **Fuente de verdad:** el código. El canvas "Portfolio v3" está congelado como archivo (última actualización: sub-barra de los casos).
