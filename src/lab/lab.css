@@ -30,7 +30,7 @@
 [data-v=k] .c .nav .btn-p{background:var(--surf)!important;color:var(--o-brown-deep)!important;box-shadow:inset 0 0 0 1px var(--o-brown-deep)}
 @media (hover:hover){[data-v=k] .c .nav .btn-p:hover{background:var(--o-brown-deep)!important;color:var(--surf)!important}}
 /* Four propositions: white cards with the accent line, icon on an accent circle, key words in accent ink */
-[data-v=k] .lab-props{display:block;margin-top:var(--sp-48)}
+[data-v=k] .lab-props:not(.lab-props-m){display:block;margin-top:var(--sp-48)}
 .lab-props ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:var(--sp-24)}
 .lab-props li{background:var(--surf);border:1px solid var(--o-accent-line);border-radius:24px;padding:var(--sp-32);display:flex;flex-direction:column;gap:var(--sp-24)}
 .lab-props .lp-ico{width:var(--sp-48);height:var(--sp-48);border-radius:50%;background:var(--o-accent);display:inline-flex;align-items:center;justify-content:center;color:var(--ink)}
@@ -139,3 +139,18 @@
 /* Text links with an arrow: one continuous underline, as in K */
 [data-v=l] .c :is(.contact .ce-li,.tlink,.foot a){text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 calc(50% + .75em)/100% 1px no-repeat content-box}
 @media (hover:hover){[data-v=l] .c :is(.contact .ce-li,.tlink,.foot a):hover{background-size:100% 2px}}
+
+/* M · Home reforzada (14 dic). Actual palette and tokens, no colour change. Adds the four principles with skills, skills as tags in the case cards,
+   and "Beyond the product" in place of the speaking block. Information blocks use --line, clickable cards keep --sage-line. */
+.lab-props-m,.lab-skills,.lab-beyond{display:none}
+[data-v=m] .lab-props-m{display:block;margin-top:var(--sp-64)}
+[data-v=m] .lab-props-m li{border-color:var(--line)}
+[data-v=m] .lab-props-m .lp-ico{background:var(--sage)}
+[data-v=m] .lab-props-m p{font-size:var(--fs-md);line-height:var(--lh-text);color:var(--ink)}
+[data-v=m] .c .card .body>.role{display:none}
+[data-v=m] .lab-skills{display:block}
+[data-v=m] .lab-skills .tags{margin-top:var(--sp-12)}
+[data-v=m] .c .sec:has(.press){display:none}
+[data-v=m] .lab-beyond{display:block}
+@media (min-width:961px){[data-v=m] .lab-beyond .stats-4{grid-template-columns:repeat(4,1fr)}}
+@media (min-width:641px) and (max-width:960px){[data-v=m] .lab-beyond .stats-4{grid-template-columns:repeat(2,1fr)}}

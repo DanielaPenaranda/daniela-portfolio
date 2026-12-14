@@ -18,6 +18,21 @@ const items = {
   ],
 }[lang];
 const label = lang === 'es' ? 'Cómo trabajo' : 'How I work';
+// Option M (14 dic): the four principles with what Daniela knows how to do, in the words hiring managers use for a Staff Product Designer.
+const strong = {
+  en: [
+    { i: 'compass', t: 'Frame the right problems', b: 'Discovery, user research and data to find the problem that truly matters to the business.' },
+    { i: 'search', t: 'Decide what to build', b: 'I prioritise with product and business, validate hypotheses before the build and align teams on one strategy.' },
+    { i: 'spark', t: 'Design AI people can trust', b: 'Transparent, controllable AI experiences, with clear limits and risk assessment from the design stage.' },
+    { i: 'a11y', t: 'Accessible from the start', b: 'WCAG 2.2 AA and ecodesign built into the design system and every release, not a final review.' },
+  ],
+  es: [
+    { i: 'compass', t: 'Plantear los problemas correctos', b: 'Discovery, investigación con usuarios y datos para encontrar el problema que de verdad importa al negocio.' },
+    { i: 'search', t: 'Decidir qué construir', b: 'Priorizo con producto y negocio, valido hipótesis antes de construir y alineo a los equipos en una misma estrategia.' },
+    { i: 'spark', t: 'Diseñar IA en la que confiar', b: 'Experiencias con IA transparentes y controlables, con límites claros y evaluación de riesgos desde el diseño.' },
+    { i: 'a11y', t: 'Accesible desde el inicio', b: 'WCAG 2.2 AA y ecodiseño integrados en el sistema de diseño y en cada entrega, no como revisión final.' },
+  ],
+}[lang];
 // Option L (14 dic): the same four ideas as a typographic row. No icons, no card, short lines that do not repeat the lead.
 const pillars = {
   en: [
@@ -36,6 +51,16 @@ const pillars = {
 ---
 <section class="lab-props" aria-label={label}><ul>
 {items.map((x) => (
+  <li><span class="lp-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+    {x.i === 'compass' && <><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></>}
+    {x.i === 'search' && <><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/><path d="M8 10.5h5M10.5 8v5"/></>}
+    {x.i === 'spark' && <><path d="M12 3.5c.6 3.9 2.6 5.9 6.5 6.5-3.9.6-5.9 2.6-6.5 6.5-.6-3.9-2.6-5.9-6.5-6.5 3.9-.6 5.9-2.6 6.5-6.5z"/><path d="M18.5 16v4M16.5 18h4"/></>}
+    {x.i === 'a11y' && <><circle cx="12" cy="12" r="9"/><circle cx="12" cy="7.6" r="1.2"/><path d="M7.5 10h9M12 10v4l-2.2 4M12 14l2.2 4"/></>}
+  </svg></span><h3>{x.t}</h3><p set:html={x.b} /></li>
+))}
+</ul></section>
+<section class="lab-props lab-props-m" aria-label={label}><ul>
+{strong.map((x) => (
   <li><span class="lp-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false">
     {x.i === 'compass' && <><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></>}
     {x.i === 'search' && <><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/><path d="M8 10.5h5M10.5 8v5"/></>}
