@@ -529,7 +529,7 @@ html:has(.subbar){scroll-padding-top:150px}
 .cert-grid .cert{padding:var(--sp-32)}
 .cert-grid .cert h3{font-size:var(--fs-md)}
 .cert-grid .cert p{font-size:var(--fs-sm);color:var(--muted)}
-.quote footer b{font-weight:var(--fw-semibold)}.quote footer span::before{content:" · "}
+.c :is(.quote,.cs-quote) footer b{font-weight:var(--fw-semibold)}
 
 /* smile vs skill tags (13 dic): a touch lighter, and on mobile it sits lower, under the tags instead of behind them */
 .c .hero::before{opacity:.6}
@@ -539,13 +539,13 @@ html:has(.subbar){scroll-padding-top:150px}
 /* testimonials hierarchy (13 dic): three clear levels with the system font, no new files.
    1 quote: fs-lg medium, ink. 2 name: fs-sm bold ink. 3 role: fs-sm regular muted-strong.
    A thin line separates what was said from who said it. Same for home cards (.qc) and About quotes (.quote). */
-.c .voices .who,.c .quote footer{border-top:1px solid var(--line);padding-top:var(--sp-16);font-weight:var(--fw-bold);color:var(--ink)!important}
+.c .voices .who,.c .quote footer,.c .cs-quote footer{border-top:1px solid var(--line);padding-top:var(--sp-16);font-weight:var(--fw-bold);color:var(--ink)!important}
 .c .voices .who{width:100%}
 .c .voices .who small{margin-top:var(--sp-4);font-size:var(--fs-sm);font-weight:var(--fw-regular)}
 .c .quote{font-size:var(--fs-sm);font-weight:var(--fw-regular)}
-.c .quote footer b{display:block;font-weight:var(--fw-bold);color:var(--ink)}
-.c .quote footer span{display:block;margin-top:var(--sp-4);font-weight:var(--fw-regular);color:var(--muted)}
-.c .quote footer span::before{content:none}
+.c :is(.quote,.cs-quote) footer b{display:block;font-weight:var(--fw-bold);color:var(--ink)}
+.c :is(.quote,.cs-quote) footer span{display:block;margin-top:var(--sp-4);font-weight:var(--fw-regular);color:var(--muted)}
+
 
 /* one type scale (13 dic). Every size, weight, line height and tracking below comes from the tokens in global.css. No loose values. */
 .c .hero{grid-template-columns:minmax(0,var(--col-9))!important}
@@ -589,7 +589,7 @@ html:has(.subbar){scroll-padding-top:150px}
    Clickable cards (cases, list rows, press, next case) take the stronger sage line of L, keep a white surface on hover,
    and darken their line on hover and keyboard focus. Tokens only. */
 :root .c :is(.voices .qc,.quote,.cs-quote,.st,.cs-results>div,.cs-stats>div,.bp-stats>div,.pg-item,.gr:not(.gr-link),.cs-facts){border-color:var(--line)}
-:root .c :is(.voices .who,.quote footer){border-top-color:var(--line)}
+:root .c :is(.voices .who,.quote footer,.cs-quote footer){border-top-color:var(--line)}
 :root .c :is(.st,.cs-results>div,.cs-stats>div,.bp-stats>div){background:var(--surf)}
 :root .c :is(.card.lift,.cell-row .li,.press,.next-card,.gr-link){background:var(--surf)!important;border-color:var(--sage-line)}
 :root .c :is(.card.lift,.cell-row .li,.press,.next-card,.gr-link):is(:hover,:focus-within){background:var(--soft)!important;border-color:var(--ink)}
@@ -607,4 +607,12 @@ html:has(.subbar){scroll-padding-top:150px}
 /* One outline button: white surface everywhere (Read the case, next case, Read the original) */
 .c :is(.more,.next-go,.btn-s){background-color:var(--surf)}
 /* Testimonial attribution, one style everywhere (home, About, Speaking, cases) */
-.c :is(.who>span,.who small,.quote footer b,.quote footer span){line-height:var(--lh-sm)}
+.c :is(.who>span,.who small,.quote footer b,.quote footer span,.cs-quote footer b,.cs-quote footer span){line-height:var(--lh-sm)}
+
+/* Case body lists and sub titles (14 dic), same type as body text and info card titles */
+.cs-body>ul,.pg-item ul{margin:0 0 var(--sp-16);padding-left:var(--sp-24);max-width:var(--measure);font-size:var(--fs-md);line-height:var(--lh-text)}
+.pg-item ul{margin:0}
+.cs-body>ul li+li,.pg-item li+li{margin-top:var(--sp-8)}
+.cs-body>.cs-h3{font-size:var(--fs-lg);line-height:var(--lh-ui);letter-spacing:var(--ls-h4);margin:var(--sp-40) 0 var(--sp-8)}
+.cs-body>.cs-stats+p{margin-top:var(--sp-40)}
+.cs-body>:is(.pg-grid2,.pg-grid3,.cs-img,.cs-stats,.cs-box,.cs-quote)+p{margin-top:var(--sp-24)}
