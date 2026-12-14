@@ -166,10 +166,11 @@
 /* Certification logos as in Daniela's Figma (frame 47:2652): six equal cells, each logo centred at its own optical size */
 /* M · hero tags hidden (the four principles say the same, better), certifications as a bridge to About */
 [data-v=m] .c .hero .tags{display:none}
-[data-v=m] .lab-certs{margin-top:var(--sp-48);padding-top:var(--sp-32);border-top:1px solid var(--line)}
+[data-v=m] .lab-certs{margin-top:var(--sp-96)}
+[data-v=m] .lab-certs .head{margin-bottom:var(--sp-24)}
 [data-v=m] .lab-cert-logos{list-style:none;margin:var(--sp-24) 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:var(--sp-12)}
 [data-v=m] .lab-cert-logos li{display:flex;align-items:center;justify-content:center;height:var(--sp-96)}
 @media (max-width:960px){[data-v=m] .lab-cert-logos{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:480px){[data-v=m] .lab-cert-logos{grid-template-columns:repeat(2,minmax(0,1fr))}}
 [data-v=m] .lab-cert-logos .logo{height:auto;max-width:100%}
-[data-v=m] .lab-certs .lab-certs-link{margin-top:var(--sp-8)}
+[data-v=m] .lab-certs .lab-certs-link{margin-top:0}
