@@ -4,17 +4,17 @@ export const path: Step[] = [
   {
     "when": "2024 to today",
     "title": "Staff Product Designer and Accessibility referent · OpenClassrooms",
-    "text": "An online education platform that trains people for new jobs. I design the enrollment journey, from orientation to candidate matching, with teams in France and the US. I also lead accessibility and our AI principles across the product team."
+    "text": "Online training platform. I design the journey from orientation to employer matching and lead accessibility and the AI principles of the product team."
   },
   {
     "when": "2020 to 2024",
     "title": "Co-founder and Lead Product Designer · Team UX",
-    "text": "A UX and product design studio in France that worked with startups, international groups and public institutions. I co-founded it and led product design for 20+ clients across 15 sectors. We specialised in ecodesign and accessible design, especially for complex digital products."
+    "text": "Product design studio specialised in ecodesign and accessibility. I co-founded it and led design for more than 20 clients across 15 sectors, from startups to public institutions."
   },
   {
     "when": "2017 to 2020",
     "title": "Head of Design · Poool",
-    "text": "A SaaS startup that builds dynamic paywalls for news media. I owned the design direction across the product. I rebuilt the structure of the publisher dashboard as we grew from 10 to 80 clients, and built Junipero, an open source design system, with the CTO."
+    "text": "SaaS startup building paywalls for media. I led product design while we grew from 10 to 80 clients and created Junipero, an open source design system, with the CTO."
   },
   {
     "when": "From 2014",
@@ -29,9 +29,9 @@ export const path: Step[] = [
 ];
 
 export const pathEs: Step[] = [
-  { when: '2024 a hoy', title: 'Staff Product Designer y referente de accesibilidad · OpenClassrooms', text: 'Una plataforma de formación en línea que prepara a las personas para nuevos empleos. Diseño el recorrido de inscripción, de la orientación al matching con empresas, con equipos en Francia y Estados Unidos. También lidero la accesibilidad y nuestros principios de IA en el equipo de producto.' },
-  { when: '2020 a 2024', title: 'Cofundadora y Lead Product Designer · Team UX', text: 'Un estudio de diseño UX y de producto en Francia, que trabajó con startups, grupos internacionales e instituciones públicas. Lo cofundé y lideré el diseño de producto para más de 20 clientes de 15 sectores. Nos especializamos en ecodiseño y diseño accesible, sobre todo en productos digitales complejos.' },
-  { when: '2017 a 2020', title: 'Head of Design · Poool', text: 'Una startup SaaS que crea muros de pago dinámicos para medios de comunicación. Llevé la dirección de diseño de todo el producto. Rehíce la estructura del panel para editores mientras pasábamos de 10 a 80 clientes, y construí con el CTO Junipero, un design system de código abierto.' },
+  { when: '2024 a hoy', title: 'Staff Product Designer y referente de accesibilidad · OpenClassrooms', text: 'Plataforma de formación en línea. Diseño el recorrido de la orientación al matching con empresas y lidero la accesibilidad y los principios de IA del equipo de producto.' },
+  { when: '2020 a 2024', title: 'Cofundadora y Lead Product Designer · Team UX', text: 'Estudio de diseño de producto especializado en ecodiseño y accesibilidad. Lo cofundé y lideré el diseño para más de 20 clientes de 15 sectores, de startups a instituciones públicas.' },
+  { when: '2017 a 2020', title: 'Head of Design · Poool', text: 'Startup SaaS de muros de pago para medios. Dirigí el diseño del producto mientras pasábamos de 10 a 80 clientes y creé con el CTO Junipero, un design system de código abierto.' },
   { when: 'Desde 2014', title: 'Diseñadora UX/UI · Moonda', text: 'Un estudio que desarrolla productos digitales para sus clientes, entre ellos Orange, John Deere, Bosch, New Balance y BMW. Ayudé a que el UX y los componentes reutilizables formaran parte de su oferta.' },
   { when: 'Desde 2003', title: 'Diseño gráfico y dirección de arte', text: 'Directora de arte en publicidad y después directora de arte digital en España. Esa base me dio unos fundamentos de diseño sólidos y una comunicación clara.' },
 ];
