@@ -101,3 +101,61 @@
 
 /* H · Marrón y salvia sin degradado (14 dic): same as G, page background flat instead of turning sage at the bottom */
 [data-v=h] .c:has(.hero){background:var(--bg)}
+
+/* Option I "Inspiración NN/g" (14 dic): structure and hierarchy close to NN/g course pages, with Daniela's content, tokens and original icons.
+   Colours sampled from her screenshots. Headings medium weight, card titles regular, big regular lead. */
+.lab-props{display:none}
+[data-v=i] .c{--ink:#000;--kicker:#725252;--lav:#E8E1FD;--lav-line:#B5A3F3;--violet:#483594;--blush:#F4EDED;--blush-line:#DAC6C6;--butter:#F7DE96;--burgundy:#3C1416;--burgundy-2:#6C2529;--cocoa:#261212;--line:var(--blush-line);--bg:#fff}
+[data-v=i] .c:has(.hero){background:var(--bg)}
+[data-v=i] .c h1,[data-v=i] .c h2,[data-v=i] .c .contact h2{font-weight:var(--fw-medium)}
+[data-v=i] .c h3,[data-v=i] .c .h3l{font-weight:var(--fw-regular)}
+[data-v=i] .c .links a:not(.btn),[data-v=i] .c .langsel>summary{color:var(--ink)!important}
+[data-v=i] .c .nav .btn-p{background:var(--surf)!important;color:var(--burgundy)!important;box-shadow:inset 0 0 0 1px var(--burgundy)}
+@media (hover:hover){[data-v=i] .c .nav .btn-p:hover{background:var(--burgundy)!important;color:var(--surf)!important}}
+[data-v=i] .c .hero .eyebrow{font-size:var(--fs-h4);font-weight:var(--fw-medium);color:var(--kicker)!important}
+[data-v=i] .c .hero .lead{font-size:var(--fs-h4);line-height:var(--lh-ui);color:var(--ink)}
+[data-v=i] .c .hero .tags{display:none}
+[data-v=i] .c .kicker,[data-v=i] .c .pg-sec>.label,[data-v=i] .c .cs-sec>.label,[data-v=i] .c .next>.label{color:var(--kicker)!important}
+[data-v=i] .c .head p.sub{color:var(--ink)}
+/* Lavender panel with four propositions */
+[data-v=i] .lab-props{display:block;background:var(--lav);border:1px solid var(--lav-line);border-radius:32px;padding:var(--sp-32);margin-top:var(--sp-48)}
+.lab-props ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:var(--sp-12)}
+.lab-props li{background:var(--surf);border-radius:24px;padding:var(--sp-32);display:flex;flex-direction:column;gap:var(--sp-24)}
+.lab-props .lp-ico{width:48px;height:48px;border-radius:50%;background:var(--lav);display:inline-flex;align-items:center;justify-content:center;color:var(--ink)}
+.lab-props h3{margin:0;font-size:var(--fs-h3);line-height:var(--lh-title);letter-spacing:var(--ls-h3);font-weight:var(--fw-regular);text-wrap:balance}
+.lab-props p{margin:auto 0 0;font-size:var(--fs-sm);line-height:var(--lh-sm)}
+.lab-props b{color:var(--violet);font-weight:var(--fw-bold)}
+@media (max-width:1200px){.lab-props ul{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.lab-props ul{grid-template-columns:1fr}[data-v=i] .lab-props{padding:var(--sp-12);border-radius:28px}.lab-props li{padding:var(--sp-24)}}
+/* Featured work on a full width blush band, white cards with a thin blush line */
+[data-v=i] .c .sec:has(#work){position:relative;background:var(--blush);box-shadow:0 0 0 100vmax var(--blush);clip-path:inset(0 -100vmax);padding-block:var(--sp-80);margin-top:var(--sp-80)}
+[data-v=i] .c .sec:has(#work) .card,[data-v=i] .c .cell-row .li,[data-v=i] .c .st,[data-v=i] .c .press{background:var(--surf);border-color:var(--blush-line)}
+[data-v=i] .c .card .meta{display:inline-block;align-self:flex-start;background:var(--blush);border-radius:999px;padding:var(--sp-4) var(--sp-12);color:var(--ink)}
+[data-v=i] .c .more,[data-v=i] .c .btn-s{border-color:var(--burgundy);color:var(--burgundy)}
+[data-v=i] .c .stat b{color:var(--ink)}
+/* Listing rows as pills, like the FAQ */
+[data-v=i] .c .cell-row .li{border-radius:999px;padding:var(--sp-20) var(--sp-40)}
+@media (max-width:960px){[data-v=i] .c .cell-row .li{border-radius:24px;padding:var(--sp-20) var(--sp-24)}}
+/* Speaking figures as soft blush cards without line, text at the bottom */
+[data-v=i] .c .st{background:var(--blush);border-color:transparent;display:flex;flex-direction:column;gap:var(--sp-32)}
+[data-v=i] .c .st b{font-weight:var(--fw-regular);color:var(--ink)}
+[data-v=i] .c .st p{margin-top:auto;color:var(--ink)}
+/* Testimonials in butter yellow, very round, no line */
+[data-v=i] .c .voices .qc{background:var(--butter);border-color:transparent;border-radius:40px}
+[data-v=i] .c .voices .who{border-top-color:transparent}
+[data-v=i] .c .voices .who small{color:var(--ink)}
+/* Contact in burgundy, footer in cocoa */
+[data-v=i] .c .contact{background:var(--burgundy)!important}
+[data-v=i] .c .contact .kicker{color:#E9D3D3!important}
+[data-v=i] .c .foot{background:var(--cocoa);color:var(--on-dark);box-shadow:0 0 0 100vmax var(--cocoa);clip-path:inset(0 -100vmax);padding-block:var(--sp-48)}
+[data-v=i] .c .foot a{color:var(--on-dark)!important}
+/* I: lighter weights everywhere, like NN/g (headings medium, cards and quotes regular) */
+[data-v=i] .c main h2:not(.lg-sec h2),[data-v=i] .c .contact h2,[data-v=i] .c h1{font-weight:var(--fw-medium)!important}
+[data-v=i] .c .h3l,[data-v=i] .c .card h3,[data-v=i] .c .press blockquote,[data-v=i] .c .gr blockquote,[data-v=i] .c .gr .gr-title,[data-v=i] .c .next-t,[data-v=i] .c .li h3,[data-v=i] .c .lg-sec h2{font-weight:var(--fw-regular)!important}
+[data-v=i] .c .stat b,[data-v=i] .c .cs-results b,[data-v=i] .c .cs-stats b,[data-v=i] .c .bp-stats dt{font-weight:var(--fw-medium)!important}
+[data-v=i] .c .st b{font-weight:var(--fw-regular)!important}
+[data-v=i] .c .st p{color:var(--ink)!important}
+[data-v=i] .c .voices .qc blockquote{font-weight:var(--fw-regular)}
+/* I: no sage smile, a soft lavender light at the top right instead */
+[data-v=i] .c .hero::before{display:none}
+[data-v=i] .c:has(.hero){background:radial-gradient(50% 45% at 100% 0,var(--lav),transparent 75%) no-repeat,var(--bg)}

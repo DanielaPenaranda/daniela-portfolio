@@ -8,9 +8,11 @@ import { homeTestimonials } from '../data/testimonials';
 import heroWorkHead from '../fragments/home-hero-work-head.html?raw';
 import voicesHead from '../fragments/home-voices-head.html?raw';
 import speaking from '../fragments/home-speaking.html?raw';
+import LabProps from '../lab/LabProps.astro';
+const [heroHtml, workHead] = heroWorkHead.split(/(?=<section class="sec">)/);
 ---
 <Page title="Daniela Peñaranda · Staff Product Designer" description="Staff Product Designer. I help teams decide what to build and design accessible experiences from the start. Open to roles in Madrid, Barcelona or remote in Europe." current="home">
-  <Fragment set:html={heroWorkHead} /><ul class="grid work" aria-label="Case studies and articles">
+  <Fragment set:html={heroHtml} /><LabProps /><Fragment set:html={workHead} /><ul class="grid work" aria-label="Case studies and articles">
 {work.map((item) => (item.kind === 'row' ? <WorkRow item={item} /> : <CaseCard item={item} />))}
 </ul><Fragment set:html={voicesHead} /><div class="qgrid">{homeTestimonials.map((t) => <QuoteCard t={t} />)}</div><Fragment set:html={speaking} />
 </Page>

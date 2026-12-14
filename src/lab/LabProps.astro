@@ -1,0 +1,31 @@
+---
+// Visual lab only (option I, inspired by the structure of NN/g course pages). Hidden in every other option.
+// Original line icons, drawn for this site. Proposal copy, to be reviewed by Daniela.
+interface Props { lang?: 'en' | 'es' }
+const { lang = 'en' } = Astro.props;
+const items = {
+  en: [
+    { i: 'compass', t: 'Frame the right problems', b: 'I work with product and business leaders to <b>turn ambiguity into clear decisions</b> and a shared direction.' },
+    { i: 'search', t: 'Decide what to build', b: 'Research, scenarios and tests that <b>reduce risk before the team builds</b>.' },
+    { i: 'spark', t: 'Design AI people can trust', b: 'Matching, voice agents and assistants <b>designed for clear and fair decisions</b>.' },
+    { i: 'a11y', t: 'Accessible from the start', b: 'WCAG 2.2 AA and ecodesign <b>built in from the first sketch</b>, never fixed at the end.' },
+  ],
+  es: [
+    { i: 'compass', t: 'Plantear los problemas correctos', b: 'Trabajo con responsables de producto y negocio para <b>convertir la ambigüedad en decisiones claras</b> y un rumbo compartido.' },
+    { i: 'search', t: 'Decidir qué construir', b: 'Investigación, escenarios y pruebas que <b>reducen el riesgo antes de construir</b>.' },
+    { i: 'spark', t: 'Diseñar IA en la que confiar', b: 'Matching, agentes de voz y asistentes <b>diseñados para decisiones claras y justas</b>.' },
+    { i: 'a11y', t: 'Accesible desde el inicio', b: 'WCAG 2.2 AA y ecodiseño <b>integrados desde el primer boceto</b>, nunca corregidos al final.' },
+  ],
+}[lang];
+const label = lang === 'es' ? 'Cómo trabajo' : 'How I work';
+---
+<section class="lab-props" aria-label={label}><ul>
+{items.map((x) => (
+  <li><span class="lp-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+    {x.i === 'compass' && <><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></>}
+    {x.i === 'search' && <><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/><path d="M8 10.5h5M10.5 8v5"/></>}
+    {x.i === 'spark' && <><path d="M12 3.5c.6 3.9 2.6 5.9 6.5 6.5-3.9.6-5.9 2.6-6.5 6.5-.6-3.9-2.6-5.9-6.5-6.5 3.9-.6 5.9-2.6 6.5-6.5z"/><path d="M18.5 16v4M16.5 18h4"/></>}
+    {x.i === 'a11y' && <><circle cx="12" cy="12" r="9"/><circle cx="12" cy="7.6" r="1.2"/><path d="M7.5 10h9M12 10v4l-2.2 4M12 14l2.2 4"/></>}
+  </svg></span><h3>{x.t}</h3><p set:html={x.b} /></li>
+))}
+</ul></section>
