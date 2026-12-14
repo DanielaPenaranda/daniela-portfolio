@@ -168,7 +168,7 @@
 [data-v=m] .c .hero .tags{display:none}
 [data-v=m] .lab-certs{margin-top:var(--sp-96)}
 [data-v=m] .lab-certs .head{margin-bottom:var(--sp-24)}
-[data-v=m] .lab-cert-logos{list-style:none;margin:var(--sp-24) 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:var(--sp-12)}
+[data-v=m] .lab-cert-logos{list-style:none;margin:var(--sp-24) 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,calc(var(--sp-80) * 2)));gap:var(--sp-12)}
 [data-v=m] .lab-cert-logos li{display:flex;align-items:center;justify-content:center;height:var(--sp-96)}
 @media (max-width:960px){[data-v=m] .lab-cert-logos{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:480px){[data-v=m] .lab-cert-logos{grid-template-columns:repeat(2,minmax(0,1fr))}}
