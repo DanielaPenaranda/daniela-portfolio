@@ -47,7 +47,7 @@ export const work: WorkItem[] = [
   },
   {
     kind: 'row',
-    title: 'Real-time tracking for 1,000+ daily orders',
+    title: 'Redesigning the information system behind 1,000+ daily orders',
     href: '/work/real-time-tracking/',
     rowMeta: 'Lead Product Designer · Team UX for Ekino · Transport and logistics',
   },
@@ -100,7 +100,7 @@ export const workEs: WorkItem[] = [
   },
   {
     kind: 'row',
-    title: 'Seguimiento en tiempo real de más de 1.000 pedidos diarios',
+    title: 'Rediseñar el sistema de información detrás de más de 1.000 pedidos diarios',
     href: '/es/proyectos/real-time-tracking/',
     rowMeta: 'Lead Product Designer · Team UX para Ekino · Transporte y logística',
   },
