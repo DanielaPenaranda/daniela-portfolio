@@ -713,3 +713,16 @@ html:has(.subbar){scroll-padding-top:174px}
 @media (max-width:760px){.jr{padding:var(--sp-24)}.jr-steps{grid-template-columns:1fr;row-gap:var(--sp-32)}.jr-steps li .jr-step{min-height:0!important}
 .jr-steps li:not(:last-child)::after{content:"";position:absolute;background:var(--dg-line);right:auto;left:50%;top:auto;bottom:calc(-1 * var(--sp-32) + 6px);width:2px;height:calc(var(--sp-32) - 12px)}
 .jr-steps li:not(:last-child)::before{content:"";position:absolute;z-index:1;right:auto;left:calc(50% - 4px);top:auto;bottom:calc(-1 * var(--sp-32) + 3px);border:5px solid transparent;border-top:7px solid var(--dg-line);border-bottom:0}}
+
+/* Research story card (.st) */
+.cs-body>.st{margin-top:var(--sp-40)}
+.st{margin:0;background:var(--dg-bg);border-radius:var(--r-card);padding:var(--sp-40);color:var(--dg-ink)}
+.st-k{margin:0 0 var(--sp-8);font-size:var(--fs-sm);font-weight:var(--fw-semibold)}
+.cs-body .st-t{margin:0 0 var(--sp-24);font-size:var(--fs-h4);line-height:var(--lh-title);letter-spacing:var(--ls-h4)}
+.st-us{background:var(--surf);border-radius:var(--sp-16);padding:var(--sp-24);display:grid;gap:var(--sp-8)}
+.st-us p{margin:0}
+.st-h{margin:var(--sp-32) 0 var(--sp-12);font-weight:var(--fw-bold)}
+.st ul{margin:0;padding:0;list-style:none;display:grid;gap:var(--sp-8)}
+.st li{padding:var(--sp-12) var(--sp-16);border-radius:var(--sp-12);border:2px solid transparent}
+.st li.st-key{background:var(--dg-4);border-color:var(--dg-ink)}
+@media (max-width:760px){.st{padding:var(--sp-24)}}
