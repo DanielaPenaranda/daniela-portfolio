@@ -40,6 +40,7 @@ export const work: WorkItem[] = [
     role: 'Staff Product Designer. Designed the conversation and wrote the prompts, ran the tests and the candidate research.',
     skills: ['Responsible AI','Conversational design','User research'],
     visual: 'Screenshot · AI voice agent',
+    cover: 'card-voice',
   },
   {
     kind: 'card',
@@ -97,6 +98,7 @@ export const workEs: WorkItem[] = [
     role: 'Staff Product Designer. Diseñé la conversación y escribí los prompts, e hice las pruebas y la investigación con candidatos.',
     skills: ['IA responsable','Diseño conversacional','Investigación con usuarios'],
     visual: 'Captura · Agente de voz con IA',
+    cover: 'card-voice',
   },
   {
     kind: 'card',
