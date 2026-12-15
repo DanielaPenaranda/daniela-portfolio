@@ -745,3 +745,4 @@ html:has(.subbar){scroll-padding-top:174px}
 .jr-map .jr-alt li:last-child:nth-child(even){grid-column:1/-1}
 @media (max-width:760px){.jr-c5 .jr-steps,.jr-c3 .jr-steps{grid-template-columns:1fr;row-gap:var(--sp-32)}}
 .jr-flow .jr-steps li:last-child::after,.jr-flow .jr-steps li:last-child::before{content:none}
+.cs-body>.cs-fig+.jr{margin-top:var(--sp-40)}
