@@ -40,5 +40,18 @@
     "deploymentEnabled": {
       "claude/*": false
     }
-  }
+  },
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "danielapenaranda.vercel.app"
+        }
+      ],
+      "destination": "https://danielapenaranda.com/:path*",
+      "permanent": true
+    }
+  ]
 }
