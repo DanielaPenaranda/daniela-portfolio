@@ -756,3 +756,5 @@ html:has(.subbar){scroll-padding-top:174px}
 @media (max-width:760px){.cs-boxes{grid-template-columns:1fr}}
 .cs-zoom{display:block;cursor:zoom-in;border-radius:var(--r-card)}
 .cs-hero{margin:var(--sp-40) 0 0}.cs-hero+.cs-facts{margin-top:var(--sp-24)}
+.vis-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+@media (max-width:960px){.lead-card .vis.vis-img{min-height:0;aspect-ratio:600/555}}
