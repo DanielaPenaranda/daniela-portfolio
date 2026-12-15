@@ -51,6 +51,7 @@ export const work: WorkItem[] = [
     role: 'Staff Product Designer. Started and led the accessibility practice across four squads and beyond.',
     skills: ['Accessibility strategy','Design systems','Cross-team leadership'],
     visual: 'Screenshot · Accessibility practice',
+    cover: 'card-a11y',
   },
   {
     kind: 'row',
@@ -109,6 +110,7 @@ export const workEs: WorkItem[] = [
     role: 'Staff Product Designer. Inicié y lideré la práctica de accesibilidad en cuatro squads y más allá.',
     skills: ['Estrategia de accesibilidad','Design systems','Liderazgo transversal'],
     visual: 'Captura · Práctica de accesibilidad',
+    cover: 'card-a11y',
   },
   {
     kind: 'row',
