@@ -746,3 +746,6 @@ html:has(.subbar){scroll-padding-top:174px}
 @media (max-width:760px){.jr-c5 .jr-steps,.jr-c3 .jr-steps{grid-template-columns:1fr;row-gap:var(--sp-32)}}
 .jr-flow .jr-steps li:last-child::after,.jr-flow .jr-steps li:last-child::before{content:none}
 .cs-body>.cs-fig+.jr{margin-top:var(--sp-40)}
+.jr-c4 .jr-steps{column-gap:var(--sp-24)}
+@media (min-width:761px){.jr-c4 .jr-steps li:nth-child(4n)::after,.jr-c4 .jr-steps li:nth-child(4n)::before{content:none}}
+.c .jr-flow .jr-steps li.jr-hl:nth-child(n) .jr-step{background:var(--dg-4);border:4px solid var(--dg-edge)}
