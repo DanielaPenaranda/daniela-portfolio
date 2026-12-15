@@ -10,7 +10,8 @@ export interface WorkItem {
   stat?: { value: string; label: string }; // lead card only
   role?: string;
   skills?: string[];      // cards: skills shown as tags, the role goes in the meta line
-  visual?: string;        // cards: placeholder label until the real image
+  visual?: string;
+  cover?: string;         // card cover image base name in /media (600 and 1200 webp)        // cards: placeholder label until the real image
   rowMeta?: string;       // rows: Role · Company · Sector
   linkLabel?: string;     // default "Read the case"
   external?: boolean;
@@ -28,6 +29,7 @@ export const work: WorkItem[] = [
     role: 'Staff Product Designer. Led discovery and the design of the new experience.',
     skills: ['Product strategy','Discovery','AI prototyping'],
     visual: 'Screenshot · Candidate matching',
+    cover: 'card-matching',
   },
   {
     kind: 'card',
@@ -84,6 +86,7 @@ export const workEs: WorkItem[] = [
     role: 'Staff Product Designer. Lideré la investigación y el diseño de la nueva experiencia.',
     skills: ['Estrategia de producto','Discovery','Prototipado con IA'],
     visual: 'Captura · Matching de candidatos',
+    cover: 'card-matching',
   },
   {
     kind: 'card',
