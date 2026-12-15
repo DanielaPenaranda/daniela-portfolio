@@ -2,7 +2,7 @@
    Ported from the design canvas (Direction C). Tokens: --bg, --ink, --muted, --line, --surf, --soft, --navy, --sage. */
 /* Design tokens. The only place where raw values live; every rule below reads them. */
 /* Colour. One green family (14 dic): ink is a green black, every neutral shares its temperature */
-.c{--ink:#141C16;--muted:#4D5A4F;--line-strong:#6E7B6C;--line:#D5DBCD;--sage-line:#A7B994;--sage:#E3EADB;--soft:#EEF1EA;--bg:#F5F5F5;--surf:#FFFFFF;--on-dark:#F1F4EE;--on-dark-muted:#D7DBD0;--available:#4ADE80;--available-ring:rgba(74,222,128,.28);--ph-bg:#E6E9E2;--ph-icon:var(--line-strong);--ph-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='4' width='18' height='16' rx='2'/%3E%3Ccircle cx='9' cy='9.5' r='1.75'/%3E%3Cpath d='m3.5 17.5 5-5 4 4 2.5-2.5 5.5 5.5'/%3E%3C/svg%3E");--note-bg:#FFF4C2;--note-ink:#5A4500;--dg-bg:#F6F4FD;--dg-line:#605B68;--dg-out:#FFFFFF;--dg-out-line:#8A76E8;--dg-3:#8A76E8;--dg-4:#FCF6DB;--dg-5:#7451EB;--dg-6:#5A3FD5;--dg-7:#3B2A82;--dg-8:#191024;--dg-ink:#191024;--dg-on-dark:#FFFFFF}
+.c{--ink:#141C16;--muted:#4D5A4F;--line-strong:#6E7B6C;--line:#D5DBCD;--sage-line:#A7B994;--sage:#E3EADB;--soft:#EEF1EA;--bg:#F5F5F5;--surf:#FFFFFF;--on-dark:#F1F4EE;--on-dark-muted:#D7DBD0;--available:#4ADE80;--available-ring:rgba(74,222,128,.28);--ph-bg:#E6E9E2;--ph-icon:var(--line-strong);--ph-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='4' width='18' height='16' rx='2'/%3E%3Ccircle cx='9' cy='9.5' r='1.75'/%3E%3Cpath d='m3.5 17.5 5-5 4 4 2.5-2.5 5.5 5.5'/%3E%3C/svg%3E");--note-bg:#FFF4C2;--note-ink:#5A4500;--dg-bg:#DCD3FA;--dg-bg-2:#C9BCF6;--dg-card:#EFEBFD;--dg-edge:#6A54D6;--dg-line:#605B68;--dg-out:#FFFFFF;--dg-out-line:#8A76E8;--dg-3:#8A76E8;--dg-4:#FCF6DB;--dg-5:#7451EB;--dg-6:#5A3FD5;--dg-7:#3B2A82;--dg-8:#191024;--dg-ink:#191024;--dg-on-dark:#FFFFFF}
 /* Type. One scale for every page; sizes in rem, tracking in em */
 .c{--fs-display:3.5rem;--fs-h2:2.5rem;--fs-figure:clamp(2rem,3.05vw,2.75rem);--fs-h3:2rem;--fs-h4:1.5rem;--fs-lg:1.25rem;--fs-md:1.125rem;--fs-sm:1rem;--lh-display:1.02;--lh-heading:1.1;--lh-title:1.2;--lh-ui:1.3;--lh-text:1.55;--lh-quote:1.45;--lh-sm:1.5;--ls-display:-.0215em;--ls-h2:-.0175em;--ls-h3:-.015em;--ls-h4:-.0075em;--ls-text:0;--fw-regular:400;--fw-medium:500;--fw-semibold:600;--fw-bold:700}
 /* Space and layout */
@@ -714,10 +714,13 @@ html:has(.subbar){scroll-padding-top:174px}
 .jr-steps li:not(:last-child)::after{content:"";position:absolute;background:var(--dg-line);right:auto;left:50%;top:auto;bottom:calc(-1 * var(--sp-32) + 6px);width:2px;height:calc(var(--sp-32) - 12px)}
 .jr-steps li:not(:last-child)::before{content:"";position:absolute;z-index:1;right:auto;left:calc(50% - 4px);top:auto;bottom:calc(-1 * var(--sp-32) + 3px);border:5px solid transparent;border-top:7px solid var(--dg-line);border-bottom:0}}
 
-/* Research findings (.fd) */
-.cs-body>.fd{margin-top:var(--sp-40)}
-.fd-k{margin:0 0 var(--sp-12);font-size:var(--fs-sm);font-weight:var(--fw-semibold)}
-.fd ul{margin:0;padding:0;list-style:none;border-top:1px solid var(--line-strong)}
-.fd li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:var(--sp-24);padding:var(--sp-16) var(--sp-16);border-bottom:1px solid var(--line)}
-.fd li.fd-key{background:var(--dg-4);border:2px solid var(--dg-ink);border-radius:var(--sp-12);margin:var(--sp-8) 0}
-@media (max-width:760px){.fd li{grid-template-columns:1fr;gap:var(--sp-4)}}
+/* Funnel v2, Daniela's Figma: lavender gradient, light cards, dotted context steps */
+.jr{background:radial-gradient(120% 90% at 95% 0%,rgba(255,255,255,.45) 0 38%,transparent 38.2%),linear-gradient(180deg,var(--dg-bg),var(--dg-bg-2))}
+.jr-steps{align-items:stretch}
+.c .jr-steps li:nth-child(n) .jr-step{min-height:0;background:var(--dg-card);color:var(--dg-ink);border:1.5px solid var(--dg-edge);box-shadow:none}
+.c .jr-steps li:not(.jr-in):nth-child(n) .jr-step{background:var(--surf);border:2px dotted var(--dg-edge)}
+.c .jr-steps li:nth-child(4) .jr-step{background:var(--dg-4);border:4px solid var(--dg-edge)}
+.jr-steps li:not(:nth-child(4n))::after{background:var(--dg-edge)}
+.jr-steps li:not(:nth-child(4n))::before{border-left-color:var(--dg-edge)}
+.jr-key{background:var(--dg-edge)}
+@media (max-width:760px){.jr-steps li:not(:last-child)::after{background:var(--dg-edge)}.jr-steps li:not(:last-child)::before{border-top-color:var(--dg-edge);border-left-color:transparent}}
