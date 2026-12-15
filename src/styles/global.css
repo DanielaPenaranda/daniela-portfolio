@@ -750,3 +750,4 @@ html:has(.subbar){scroll-padding-top:174px}
 @media (min-width:761px){.jr-c4 .jr-steps li:nth-child(4n)::after,.jr-c4 .jr-steps li:nth-child(4n)::before{content:none}}
 .c .jr-flow .jr-steps li.jr-hl:nth-child(n) .jr-step{background:var(--dg-4);border:4px solid var(--dg-edge)}
 .cs-video{display:block;width:100%;height:auto;background:var(--surf)}
+.jr-flow .jr-hl .jr-key{background:var(--dg-edge);color:var(--dg-on-dark)}
