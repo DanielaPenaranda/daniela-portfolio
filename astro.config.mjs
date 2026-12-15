@@ -3,7 +3,7 @@ import sitemap from '@astrojs/sitemap';
 
 // Change `site` once the final domain is known: canonical URLs, Open Graph and the sitemap use it.
 export default defineConfig({
-  site: 'https://danielapenaranda.vercel.app',
+  site: 'https://danielapenaranda.com',
   trailingSlash: 'always',
   integrations: [sitemap()],
   build: { inlineStylesheets: 'auto' },
