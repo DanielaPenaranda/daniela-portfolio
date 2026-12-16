@@ -15,7 +15,7 @@ export interface WorkItem {
   rowMeta?: string;       // rows: Role · Company · Sector
   linkLabel?: string;     // default "Read the case"
   external?: boolean;
-  lang?: { code: string; name: string };
+  lang?: { code: string; name?: string };
 }
 
 export const work: WorkItem[] = [
@@ -63,16 +63,16 @@ export const work: WorkItem[] = [
     kind: 'row',
     title: 'From 10 to 80 clients, building the design foundations for growth',
     href: '/work/publisher-dashboard/',
-    rowMeta: 'Head of Design · Poool · Media SaaS',
+    rowMeta: 'Head of Design · Poool · Media\u00A0SaaS',
   },
   {
     kind: 'row',
     title: 'How we built Junipero, our open source design system',
     href: 'https://medium.com/uxenespanol/c%C3%B3mo-dise%C3%B1ar-un-design-system-as%C3%AD-creamos-nosotros-junipero-f0430548b394',
-    rowMeta: 'Head of Design · Poool · Media SaaS',
-    linkLabel: 'Read on Medium',
+    rowMeta: 'Head of Design · Poool · Media\u00A0SaaS',
+    linkLabel: 'Read on Medium in Spanish',
     external: true,
-    lang: { code: 'es', name: 'Spanish' },
+    lang: { code: 'es' },
   },
 ];
 
