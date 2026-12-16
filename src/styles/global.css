@@ -785,3 +785,10 @@ html:has(.subbar){scroll-padding-top:174px}
 .nowrap{white-space:nowrap}
 .c .cell-row .li .more{order:1}
 .c .cell-row .li .row-tags{grid-row:3;margin-top:var(--sp-12)}@media (max-width:960px){.c .cell-row .li .row-tags{grid-column:1}.c .cell-row .li:has(.row-tags) .more{grid-row:4}}
+.cs-body>.cs-h3+:is(.cs-fig,.jr,figure,.cs-img,.cs-boxes,.pg-grid2,.pg-grid3){margin-top:var(--sp-16)}
+.jr-c2 .jr-steps{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--sp-48)}
+@media (min-width:761px){.jr-c2 .jr-steps li.jr-in::after{right:calc(-1 * var(--sp-48) + 8px);width:calc(var(--sp-48) - 16px)}.jr-c2 .jr-steps li.jr-in::before{right:calc(-1 * var(--sp-48) + 6px)}}
+.jr-step ul{margin:var(--sp-8) 0 0;padding-left:1.2em;font-size:var(--fs-md);line-height:var(--lh-text)}
+.jr-steps .jr-step ul li{display:list-item;position:static}
+.jr-steps .jr-step ul li::before,.jr-steps .jr-step ul li::after{content:none!important}
+@media (max-width:760px){.jr-c2 .jr-steps{grid-template-columns:1fr;row-gap:var(--sp-32)}}
