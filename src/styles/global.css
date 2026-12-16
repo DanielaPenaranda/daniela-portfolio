@@ -778,9 +778,10 @@ html:has(.subbar){scroll-padding-top:174px}
 
 /* Home hero: stronger sage tags, and a one-time wink of the logo smile on load (and on hover) */
 .c .hero .tags li{background:var(--sage-strong)}
-@media (prefers-reduced-motion:no-preference){.c:has(.hero) .logo-full .lg-arc{animation:lg-wink .9s cubic-bezier(.3,.7,.3,1) .5s 1}
-.c .logo:hover .logo-full .lg-arc{animation:lg-wink-h .9s cubic-bezier(.3,.7,.3,1) 1}
-@keyframes lg-wink{0%,100%{transform:none}35%{transform:scaleY(.25)}60%{transform:scaleY(1.15)}}
-@keyframes lg-wink-h{0%,100%{transform:none}35%{transform:scaleY(.25)}60%{transform:scaleY(1.15)}}}
+@media (prefers-reduced-motion:no-preference){.c:has(.hero) .logo-full .lg-arc{animation:lg-wink 2.6s ease-in-out .4s 2}
+.c .logo:hover .logo-full .lg-arc{animation:lg-wink-h 1s ease-in-out 1}
+@keyframes lg-wink{0%,55%,100%{scale:1 1}68%{scale:1 .15}80%{scale:1 1.2}90%{scale:1 .9}}
+@keyframes lg-wink-h{0%,100%{scale:1 1}35%{scale:1 .15}65%{scale:1 1.2}85%{scale:1 .9}}}
+.nowrap{white-space:nowrap}
 .c .cell-row .li .more{order:1}
 .c .cell-row .li .row-tags{grid-row:3;margin-top:var(--sp-12)}@media (max-width:960px){.c .cell-row .li .row-tags{grid-column:1}.c .cell-row .li:has(.row-tags) .more{grid-row:4}}
