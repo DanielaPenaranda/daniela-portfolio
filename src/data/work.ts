@@ -29,7 +29,7 @@ export const work: WorkItem[] = [
     role: 'Staff Product Designer. Led discovery and the design of the new experience.',
     skills: ['Product strategy','Discovery','AI prototyping'],
     visual: 'Screenshot · Candidate matching',
-    cover: 'card-matching-v4',
+    cover: 'card-matching-v5',
   },
   {
     kind: 'card',
@@ -92,7 +92,7 @@ export const workEs: WorkItem[] = [
     role: 'Staff Product Designer. Lideré la investigación y el diseño de la nueva experiencia.',
     skills: ['Estrategia de producto','Discovery','Prototipado con IA'],
     visual: 'Captura · Matching de candidatos',
-    cover: 'card-matching-v4',
+    cover: 'card-matching-v5',
   },
   {
     kind: 'card',
