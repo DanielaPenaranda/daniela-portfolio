@@ -66,7 +66,7 @@ export const work: WorkItem[] = [
     href: '/work/publisher-dashboard/',
     rowMeta: 'Head of Design · Poool · Media\u00A0SaaS',
 
-    skills: ['Design systems','Design leadership','B2B SaaS'],
+    skills: ['Design leadership','User research','B2B SaaS'],
   },
   {
     kind: 'row',
@@ -76,6 +76,7 @@ export const work: WorkItem[] = [
     linkLabel: 'Read on Medium in Spanish',
     external: true,
     lang: { code: 'es' },
+    skills: ['Design systems','Design leadership','Design Ops'],
   },
 ];
 
@@ -128,7 +129,7 @@ export const workEs: WorkItem[] = [
     href: '/es/proyectos/publisher-dashboard/',
     rowMeta: 'Head of Design · Poool · SaaS para medios',
 
-    skills: ['Design systems','Liderazgo de diseño','SaaS B2B'],
+    skills: ['Liderazgo de diseño','Investigación con usuarios','SaaS B2B'],
   },
   {
     kind: 'row',
@@ -137,5 +138,6 @@ export const workEs: WorkItem[] = [
     rowMeta: 'Head of Design · Poool · SaaS para medios',
     linkLabel: 'Leer en Medium',
     external: true,
+    skills: ['Design systems','Liderazgo de diseño','Design Ops'],
   },
 ];
