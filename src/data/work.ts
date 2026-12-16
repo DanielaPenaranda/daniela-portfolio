@@ -58,12 +58,15 @@ export const work: WorkItem[] = [
     title: 'Redesigning the information system behind 1,000+ daily orders',
     href: '/work/real-time-tracking/',
     rowMeta: 'Lead Product Designer · Team UX for Ekino · Transport and logistics',
+    skills: ['Service design','User research','Design systems'],
   },
   {
     kind: 'row',
     title: 'From 10 to 80 clients, building the design foundations for growth',
     href: '/work/publisher-dashboard/',
     rowMeta: 'Head of Design · Poool · Media\u00A0SaaS',
+
+    skills: ['Design systems','Design leadership','B2B SaaS'],
   },
   {
     kind: 'row',
@@ -117,12 +120,15 @@ export const workEs: WorkItem[] = [
     title: 'Rediseñar el sistema de información detrás de más de 1.000 pedidos diarios',
     href: '/es/proyectos/real-time-tracking/',
     rowMeta: 'Lead Product Designer · Team UX para Ekino · Transporte y logística',
+    skills: ['Diseño de servicios','Investigación con usuarios','Design systems'],
   },
   {
     kind: 'row',
     title: 'De 10 a 80 clientes, construir las bases de diseño para crecer',
     href: '/es/proyectos/publisher-dashboard/',
     rowMeta: 'Head of Design · Poool · SaaS para medios',
+
+    skills: ['Design systems','Liderazgo de diseño','SaaS B2B'],
   },
   {
     kind: 'row',
