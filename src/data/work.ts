@@ -21,7 +21,7 @@ export interface WorkItem {
 export const work: WorkItem[] = [
   {
     kind: 'lead',
-    title: 'From sending more applications to giving people back control',
+    title: 'From sending more applications to giving candidates back control',
     href: '/work/candidate-matching/',
     meta: 'Staff Product Designer · OpenClassrooms · EdTech',
     summary: 'More automatic applications did not give students more opportunities. I led the team to question them.',
